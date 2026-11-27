@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo noupdate="1">
+    <record id="mail_template_invoice_auto_send" model="mail.template">
+        <field name="name">Invoice: automatic sending</field>
+        <field name="model_id" ref="account.model_account_move" />
+        <field
+            name="email_from"
+        >{{ (object.invoice_user_id.email_formatted or object.company_id.email_formatted or user.email_formatted) }}</field>
+        <field
+            name="subject"
+        >{{ object.company_id.name }} - Invoice {{ object.name or 'n/a' }}</field>
+        <field
+            name="report_template_ids"
+            eval="[(4, ref('account.account_invoices'))]"
+        />
+        <field name="description">Sent automatically when the invoice is posted</field>
+        <field name="body_html" type="html">
+            <div style="margin: 0px; padding: 0px;">
+                <p style="margin: 0px; padding: 0px; font-size: 13px;">
+                    Hello <t t-out="object._get_billing_contact().name or ''" />,
+                    <br /><br />
+                    Please find attached the invoice
+                    <strong t-out="object.name or ''" />
+                    <t t-if="object.operational_date">
+                        for the period <t
+                    t-out="format_date(object.operational_date)"
+                />
+                    </t>
+                    amounting to
+                    <strong
+                    t-out="format_amount(object.amount_total, object.currency_id) or ''"
+                />, due on <t t-out="format_date(object.invoice_date_due)" />.
+                    <br /><br />
+                    The boleto is sent in a separate message.
+                    <br /><br />
+                    Best regards,
+                    <br /><t t-out="object.company_id.name or ''" />
+                </p>
+            </div>
+        </field>
+        <field name="lang">{{ object._get_billing_contact().lang }}</field>
+        <field name="auto_delete" eval="False" />
+    </record>
+
+    <record id="mail_template_boleto_auto_send" model="mail.template">
+        <field name="name">Invoice: boleto sending</field>
+        <field name="model_id" ref="account.model_account_move" />
+        <field
+            name="email_from"
+        >{{ (object.invoice_user_id.email_formatted or object.company_id.email_formatted or user.email_formatted) }}</field>
+        <field
+            name="subject"
+        >{{ object.company_id.name }} - Boleto of invoice {{ object.name or 'n/a' }}</field>
+        <field
+            name="description"
+        >Sent when the payment order is uploaded to the bank</field>
+        <field name="body_html" type="html">
+            <div style="margin: 0px; padding: 0px;">
+                <p style="margin: 0px; padding: 0px; font-size: 13px;">
+                    Hello <t t-out="object._get_billing_contact().name or ''" />,
+                    <br /><br />
+                    Please find attached the boleto of the invoice
+                    <strong t-out="object.name or ''" />, amounting to
+                    <strong
+                    t-out="format_amount(object.amount_residual, object.currency_id) or ''"
+                />, due on <t t-out="format_date(object.invoice_date_due)" />.
+                    <t t-if="object.payment_mode_id">
+                        <br />Bank: <t t-out="object.payment_mode_id.name" />
+                    </t>
+                    <br /><br />
+                    Best regards,
+                    <br /><t t-out="object.company_id.name or ''" />
+                </p>
+            </div>
+        </field>
+        <field name="lang">{{ object._get_billing_contact().lang }}</field>
+        <field name="auto_delete" eval="False" />
+    </record>
+</odoo>

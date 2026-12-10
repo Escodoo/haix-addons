@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<!--
+    Payment reminders (F9): 1 day before the due date, then 1, 5 and 10 days
+    after it, sent to the billing contact of the invoice.
+
+    The steps are scheduled from the due date, in hours, so that the mail goes
+    out at 09:00 (Brasília) of the right day: the due date is read as 00:00 UTC.
+    The domain of each step is checked again when it runs, so a paid invoice
+    gets no more reminders, and an invoice that enters the workflow already
+    overdue gets only the latest reminder instead of all of them at once.
+
+    The automation is created in draft: the finance team starts it after
+    reviewing the texts. Its names are in Portuguese because automation_oca
+    does not translate them, and the step name goes to the chatter history.
+-->
+<odoo noupdate="1">
+    <record id="mail_template_payment_reminder_before" model="mail.template">
+        <field name="name">Payment reminder: due tomorrow</field>
+        <field name="model_id" ref="account.model_account_move" />
+        <field
+            name="email_from"
+        >{{ (object.company_id.email_formatted or user.email_formatted) }}</field>
+        <field name="partner_to">{{ object._get_billing_contact().id }}</field>
+        <field
+            name="subject"
+        >{{ object.company_id.name }} - Invoice {{ object.name }} is due tomorrow</field>
+        <field
+            name="description"
+        >Payment reminder sent 1 day before the due date</field>
+        <field name="body_html" type="html">
+            <div style="margin: 0px; padding: 0px; font-size: 13px;">
+                <p>Hello <t t-out="object._get_billing_contact().name or ''" />,</p>
+                <p>
+                    Your invoice is due tomorrow and we just want to remind you.
+                    If you have not received the boleto yet, please contact our
+                    finance team.
+                </p>
+                <ul>
+                    <li>Invoice: <strong t-out="object.name or ''" /></li>
+                    <li>Due date: <t
+                        t-out="format_date(object.invoice_date_due)"
+                    /></li>
+                    <li>Amount: <strong
+                        t-out="format_amount(object.amount_residual, object.currency_id)"
+                    /></li>
+                </ul>
+                <p>Best regards,<br /><t t-out="object.company_id.name or ''" /></p>
+            </div>
+        </field>
+        <field name="lang">{{ object._get_billing_contact().lang }}</field>
+        <field name="auto_delete" eval="False" />
+    </record>
+
+    <record id="mail_template_payment_reminder_1" model="mail.template">
+        <field name="name">Payment reminder: 1 day overdue</field>
+        <field name="model_id" ref="account.model_account_move" />
+        <field
+            name="email_from"
+        >{{ (object.company_id.email_formatted or user.email_formatted) }}</field>
+        <field name="partner_to">{{ object._get_billing_contact().id }}</field>
+        <field
+            name="subject"
+        >{{ object.company_id.name }} - Invoice {{ object.name }} is overdue</field>
+        <field name="description">Payment reminder sent 1 day after the due date</field>
+        <field name="body_html" type="html">
+            <div style="margin: 0px; padding: 0px; font-size: 13px;">
+                <p>Hello <t t-out="object._get_billing_contact().name or ''" />,</p>
+                <p>
+                    We have not identified the payment of the invoice below.
+                    If you have already paid it, could you send us the receipt?
+                    We may not have identified it on our side.
+                </p>
+                <ul>
+                    <li>Invoice: <strong t-out="object.name or ''" /></li>
+                    <li>Due date: <t
+                        t-out="format_date(object.invoice_date_due)"
+                    /></li>
+                    <li>Open amount: <strong
+                        t-out="format_amount(object.amount_residual, object.currency_id)"
+                    /></li>
+                </ul>
+                <p>Best regards,<br /><t t-out="object.company_id.name or ''" /></p>
+            </div>
+        </field>
+        <field name="lang">{{ object._get_billing_contact().lang }}</field>
+        <field name="auto_delete" eval="False" />
+    </record>
+
+    <record id="mail_template_payment_reminder_5" model="mail.template">
+        <field name="name">Payment reminder: 5 days overdue</field>
+        <field name="model_id" ref="account.model_account_move" />
+        <field
+            name="email_from"
+        >{{ (object.company_id.email_formatted or user.email_formatted) }}</field>
+        <field name="partner_to">{{ object._get_billing_contact().id }}</field>
+        <field
+            name="subject"
+        >{{ object.company_id.name }} - Invoice {{ object.name }} is still open</field>
+        <field
+            name="description"
+        >Payment reminder sent 5 days after the due date</field>
+        <field name="body_html" type="html">
+            <div style="margin: 0px; padding: 0px; font-size: 13px;">
+                <p>Hello <t t-out="object._get_billing_contact().name or ''" />,</p>
+                <p>
+                    The invoice below is still open. Without its settlement, it
+                    will follow to the collection measures.
+                </p>
+                <ul>
+                    <li>Invoice: <strong t-out="object.name or ''" /></li>
+                    <li>Due date: <t
+                        t-out="format_date(object.invoice_date_due)"
+                    /></li>
+                    <li>Open amount: <strong
+                        t-out="format_amount(object.amount_residual, object.currency_id)"
+                    /></li>
+                </ul>
+                <p>Best regards,<br /><t t-out="object.company_id.name or ''" /></p>
+            </div>
+        </field>
+        <field name="lang">{{ object._get_billing_contact().lang }}</field>
+        <field name="auto_delete" eval="False" />
+    </record>
+
+    <record id="mail_template_payment_reminder_10" model="mail.template">
+        <field name="name">Payment reminder: 10 days overdue</field>
+        <field name="model_id" ref="account.model_account_move" />
+        <field
+            name="email_from"
+        >{{ (object.company_id.email_formatted or user.email_formatted) }}</field>
+        <field name="partner_to">{{ object._get_billing_contact().id }}</field>
+        <field
+            name="subject"
+        >{{ object.company_id.name }} - Invoice {{ object.name }} open for 10 days</field>
+        <field
+            name="description"
+        >Payment reminder sent 10 days after the due date</field>
+        <field name="body_html" type="html">
+            <div style="margin: 0px; padding: 0px; font-size: 13px;">
+                <p>Hello <t t-out="object._get_billing_contact().name or ''" />,</p>
+                <p>
+                    The invoice below has been open for 10 days and will be sent
+                    to the credit protection agencies.
+                </p>
+                <ul>
+                    <li>Invoice: <strong t-out="object.name or ''" /></li>
+                    <li>Due date: <t
+                        t-out="format_date(object.invoice_date_due)"
+                    /></li>
+                    <li>Open amount: <strong
+                        t-out="format_amount(object.amount_residual, object.currency_id)"
+                    /></li>
+                </ul>
+                <p>Best regards,<br /><t t-out="object.company_id.name or ''" /></p>
+            </div>
+        </field>
+        <field name="lang">{{ object._get_billing_contact().lang }}</field>
+        <field name="auto_delete" eval="False" />
+    </record>
+
+    <record id="automation_payment_reminder" model="automation.configuration">
+        <field name="name">Régua de cobrança</field>
+        <field name="model_id" ref="account.model_account_move" />
+        <field name="is_periodic" eval="True" />
+        <field
+            name="editable_domain"
+        >[("move_type", "=", "out_invoice"), ("state", "=", "posted"), ("payment_state", "in", ["not_paid", "partial"]), ("invoice_date_due", "!=", False)]</field>
+    </record>
+
+    <record
+        id="automation_payment_reminder_before"
+        model="automation.configuration.step"
+    >
+        <field name="name">Lembrete: vence amanhã</field>
+        <field name="configuration_id" ref="automation_payment_reminder" />
+        <field name="step_type">mail</field>
+        <field name="trigger_type">start</field>
+        <field name="trigger_date_kind">date</field>
+        <field
+            name="trigger_date_field_id"
+            ref="account.field_account_move__invoice_date_due"
+        />
+        <field name="trigger_interval">-12</field>
+        <field name="trigger_interval_type">hours</field>
+        <field
+            name="domain"
+        >[("invoice_date_due", "&gt;", datetime.date.today().strftime("%Y-%m-%d"))]</field>
+        <field name="mail_author_id" ref="base.main_partner" />
+        <field name="mail_template_id" ref="mail_template_payment_reminder_before" />
+    </record>
+
+    <record id="automation_payment_reminder_1" model="automation.configuration.step">
+        <field name="name">1º aviso: 1 dia vencido</field>
+        <field name="configuration_id" ref="automation_payment_reminder" />
+        <field name="step_type">mail</field>
+        <field name="trigger_type">start</field>
+        <field name="trigger_date_kind">date</field>
+        <field
+            name="trigger_date_field_id"
+            ref="account.field_account_move__invoice_date_due"
+        />
+        <field name="trigger_interval">36</field>
+        <field name="trigger_interval_type">hours</field>
+        <field
+            name="domain"
+        >[("invoice_date_due", "&gt;", (datetime.date.today() - datetime.timedelta(days=5)).strftime("%Y-%m-%d"))]</field>
+        <field name="mail_author_id" ref="base.main_partner" />
+        <field name="mail_template_id" ref="mail_template_payment_reminder_1" />
+    </record>
+
+    <record id="automation_payment_reminder_5" model="automation.configuration.step">
+        <field name="name">2º aviso: 5 dias vencido</field>
+        <field name="configuration_id" ref="automation_payment_reminder" />
+        <field name="step_type">mail</field>
+        <field name="trigger_type">start</field>
+        <field name="trigger_date_kind">date</field>
+        <field
+            name="trigger_date_field_id"
+            ref="account.field_account_move__invoice_date_due"
+        />
+        <field name="trigger_interval">132</field>
+        <field name="trigger_interval_type">hours</field>
+        <field
+            name="domain"
+        >[("invoice_date_due", "&gt;", (datetime.date.today() - datetime.timedelta(days=10)).strftime("%Y-%m-%d"))]</field>
+        <field name="mail_author_id" ref="base.main_partner" />
+        <field name="mail_template_id" ref="mail_template_payment_reminder_5" />
+    </record>
+
+    <record id="automation_payment_reminder_10" model="automation.configuration.step">
+        <field name="name">3º aviso: 10 dias vencido</field>
+        <field name="configuration_id" ref="automation_payment_reminder" />
+        <field name="step_type">mail</field>
+        <field name="trigger_type">start</field>
+        <field name="trigger_date_kind">date</field>
+        <field
+            name="trigger_date_field_id"
+            ref="account.field_account_move__invoice_date_due"
+        />
+        <field name="trigger_interval">252</field>
+        <field name="trigger_interval_type">hours</field>
+        <field name="mail_author_id" ref="base.main_partner" />
+        <field name="mail_template_id" ref="mail_template_payment_reminder_10" />
+    </record>
+
+    <record id="automation_payment_reminder_call" model="automation.configuration.step">
+        <field name="name">Ligar para o cliente</field>
+        <field name="configuration_id" ref="automation_payment_reminder" />
+        <field name="parent_id" ref="automation_payment_reminder_10" />
+        <field name="step_type">activity</field>
+        <field name="trigger_type">mail_not_open</field>
+        <field name="trigger_interval">2</field>
+        <field name="trigger_interval_type">days</field>
+        <field name="activity_type_id" ref="mail.mail_activity_data_call" />
+        <field
+            name="activity_summary"
+        >Ligar para o cliente: o 3º aviso de cobrança não foi aberto</field>
+        <field name="activity_date_deadline_range">1</field>
+        <field name="activity_date_deadline_range_type">days</field>
+        <field name="activity_user_type">generic</field>
+        <field
+            name="activity_user_field_id"
+            ref="account.field_account_move__invoice_user_id"
+        />
+    </record>
+</odoo>

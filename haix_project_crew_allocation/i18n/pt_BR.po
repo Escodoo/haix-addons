@@ -1,0 +1,668 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* haix_project_crew_allocation
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 16:27+0000\n"
+"PO-Revision-Date: 2026-12-11 16:27+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/project_task_allocation_cost.py:0
+msgid "%(costs)s costs sent to finance in %(bills)s draft bills."
+msgstr ""
+"%(costs)s custos enviados ao financeiro em %(bills)s faturas em rascunho."
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/project_task_allocation_cost.py:0
+msgid "%(employee)s already has %(type)s on %(day)s."
+msgstr "%(employee)s já tem %(type)s em %(day)s."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model,name:haix_project_crew_allocation.model_ir_actions_act_window
+msgid "Action Window"
+msgstr "Janela de ação"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_attribute__active
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__active
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__active
+msgid "Active"
+msgstr "Ativo"
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/project_task.py:0
+#: code:addons/haix_project_crew_allocation/wizards/allocation_availability_wizard.py:0
+#: code:addons/haix_project_crew_allocation/wizards/task_allocation_wizard.py:0
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_view_form
+msgid "Allocate People"
+msgstr "Alocar pessoas"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model,name:haix_project_crew_allocation.model_project_task_allocation_wizard
+msgid "Allocate Team"
+msgstr "Alocar equipe"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model,name:haix_project_crew_allocation.model_project_task_allocation_wizard_line
+msgid "Allocate Team Line"
+msgstr "Linha de alocação de equipe"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__allocation_id
+msgid "Allocation"
+msgstr "Alocação"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model,name:haix_project_crew_allocation.model_project_allocation_attribute
+msgid "Allocation Attribute"
+msgstr "Atributo da alocação"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model,name:haix_project_crew_allocation.model_project_task_allocation_cost
+msgid "Allocation Cost"
+msgstr "Custo da alocação"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model,name:haix_project_crew_allocation.model_project_allocation_cost_type
+msgid "Allocation Cost Type"
+msgstr "Tipo de custo da alocação"
+
+#. module: haix_project_crew_allocation
+#: model:ir.actions.act_window,name:haix_project_crew_allocation.project_task_allocation_cost_action
+#: model:ir.ui.menu,name:haix_project_crew_allocation.menu_allocation_costs
+msgid "Allocation Costs"
+msgstr "Custos da alocação"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__allocation_count
+msgid "Allocation Count"
+msgstr "Quantidade de alocações"
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/project_task_allocation_cost.py:0
+msgid "Allocation costs - %s"
+msgstr "Custos da alocação - %s"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__allocation_ids
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_wizard_view_form
+msgid "Allocations"
+msgstr "Alocações"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__amount
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__amount
+msgid "Amount"
+msgstr "Valor"
+
+#. module: haix_project_crew_allocation
+#: model:ir.actions.act_window,name:haix_project_crew_allocation.project_allocation_attribute_action
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation__attribute_ids
+#: model:ir.ui.menu,name:haix_project_crew_allocation.menu_allocation_attribute
+msgid "Attributes"
+msgstr "Atributos"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model,name:haix_project_crew_allocation.model_project_allocation_availability_wizard
+msgid "Available in Period"
+msgstr "Disponíveis no período"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__move_id
+msgid "Bill"
+msgstr "Fatura"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__move_line_id
+msgid "Bill Line"
+msgstr "Linha da fatura"
+
+#. module: haix_project_crew_allocation
+#: model:project.allocation.cost.type,name:haix_project_crew_allocation.cost_type_breakfast
+msgid "Breakfast"
+msgstr "Café da manhã"
+
+#. module: haix_project_crew_allocation
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_wizard_view_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_hr_resume_line__proof_attachment_ids
+msgid "Certificate or other document that proves the certification."
+msgstr "Certificado ou outro documento que comprova a certificação."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_wizard__certification_ids
+msgid "Certifications"
+msgstr "Certificações"
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/hr_resume_line.py:0
+msgid "Choose the certification of %(name)s."
+msgstr "Escolha a certificação de %(name)s."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_attribute__color
+msgid "Color"
+msgstr "Cor"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__company_id
+msgid "Company"
+msgstr "Empresa"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_task_allocation_cost__company_id
+msgid ""
+"Company of the task or, for tasks shared between companies, of the employee."
+msgstr ""
+"Empresa da tarefa ou, nas tarefas compartilhadas entre empresas, do "
+"funcionário."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_task_allocation__attribute_ids
+msgid ""
+"Conditions of the allocation for HR, such as hazard pay or transfer "
+"allowance."
+msgstr ""
+"Condições da alocação para o RH, como periculosidade ou adicional de "
+"transferência."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation__cost_amount
+msgid "Cost"
+msgstr "Custo"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__cost_type_id
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__cost_type_id
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_view_search
+msgid "Cost Type"
+msgstr "Tipo de custo"
+
+#. module: haix_project_crew_allocation
+#: model:ir.actions.act_window,name:haix_project_crew_allocation.project_allocation_cost_type_action
+#: model:ir.ui.menu,name:haix_project_crew_allocation.menu_allocation_cost_type
+msgid "Cost Types"
+msgstr "Tipos de custo"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation__cost_ids
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_view_form
+msgid "Costs"
+msgstr "Custos"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_task_allocation__day_cost_ids
+msgid ""
+"Costs of the same employee on the same day, registered on other shifts."
+msgstr "Custos do mesmo funcionário no mesmo dia, lançados em outros turnos."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_attribute__create_uid
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__create_uid
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__create_uid
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_attribute__create_date
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__create_date
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__create_date
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation__currency_id
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__currency_id
+msgid "Currency"
+msgstr "Moeda"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__allocation_date
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_view_search
+msgid "Day"
+msgstr "Dia"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__default_amount
+msgid "Default Amount"
+msgstr "Valor sugerido"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__name
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__name
+msgid "Description"
+msgstr "Descrição"
+
+#. module: haix_project_crew_allocation
+#: model:project.allocation.cost.type,name:haix_project_crew_allocation.cost_type_dinner
+msgid "Dinner"
+msgstr "Jantar"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_attribute__display_name
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__display_name
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__display_name
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__display_name
+msgid "Display Name"
+msgstr "Nome exibido"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__employee_id
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_view_search
+msgid "Employee"
+msgstr "Funcionário"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__employee_ids
+msgid "Employees"
+msgstr "Funcionários"
+
+#. module: haix_project_crew_allocation
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.resume_survey_line_view_form
+msgid "End Date"
+msgstr "Data de término"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_task_allocation_cost__partner_id
+msgid "For example, the hotel or the transport app."
+msgstr "Por exemplo, o hotel ou o aplicativo de transporte."
+
+#. module: haix_project_crew_allocation
+#: model:project.allocation.attribute,name:haix_project_crew_allocation.attribute_hazard
+msgid "Hazard Pay"
+msgstr "Periculosidade"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_attribute__id
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__id
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__id
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__id
+msgid "ID"
+msgstr "ID"
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/project_task_allocation_cost.py:0
+msgid ""
+"Inform the supplier before sending to finance:\n"
+"%s"
+msgstr ""
+"Informe o fornecedor antes de enviar ao financeiro:\n"
+"%s"
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/project_task_allocation_cost.py:0
+msgid "Inform the supplier of the cost %s."
+msgstr "Informe o fornecedor do custo %s."
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/wizards/allocation_cost_wizard.py:0
+msgid "Inform the supplier."
+msgstr "Informe o fornecedor."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation__job_id
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_wizard_line__job_id
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_view_search
+msgid "Job Position"
+msgstr "Cargo"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_attribute__write_uid
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__write_uid
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__write_uid
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Última atualização por"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_attribute__write_date
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__write_date
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__write_date
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__write_date
+msgid "Last Updated on"
+msgstr "Última atualização em"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__shift_ids
+msgid ""
+"Leave empty for all shifts. For example, choose the night shift to register "
+"the dinner."
+msgstr ""
+"Deixe vazio para todos os turnos. Por exemplo, escolha o turno da noite para"
+" lançar o jantar."
+
+#. module: haix_project_crew_allocation
+#: model:project.allocation.cost.type,name:haix_project_crew_allocation.cost_type_lodging
+msgid "Lodging"
+msgstr "Hospedagem"
+
+#. module: haix_project_crew_allocation
+#: model:project.allocation.cost.type,name:haix_project_crew_allocation.cost_type_lunch
+msgid "Lunch"
+msgstr "Almoço"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_attribute__name
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: haix_project_crew_allocation
+#: model:project.allocation.attribute,name:haix_project_crew_allocation.attribute_night
+msgid "Night Shift Allowance"
+msgstr "Adicional noturno"
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/wizards/allocation_cost_wizard.py:0
+msgid "No allocation to register: they already have this cost."
+msgstr "Nenhuma alocação para lançar: todas já têm este custo."
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/project_task_allocation_cost.py:0
+msgid ""
+"Nothing to send: the selected costs were already sent to finance or their "
+"allocations are archived."
+msgstr ""
+"Nada a enviar: os custos selecionados já foram enviados ao financeiro ou "
+"as alocações deles estão arquivadas."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields.selection,name:haix_project_crew_allocation.selection__project_allocation_cost_type__rule__day
+msgid "Once a day"
+msgstr "Uma vez por dia"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_allocation_cost_type__rule
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__rule
+msgid ""
+"Once a day: one cost per employee and day, whatever the shifts (for example,"
+" lodging). Per shift: one cost per allocation (for example, a dinner on the "
+"night shift). One-off: registered once (for example, a ride)."
+msgstr ""
+"Uma vez por dia: um custo por funcionário e dia, em qualquer turno (por "
+"exemplo, hospedagem). Por turno: um custo por alocação (por exemplo, jantar "
+"no turno da noite). Avulso: lançado uma vez (por exemplo, uma corrida)."
+
+#. module: haix_project_crew_allocation
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_wizard_view_form
+msgid "One cost per allocation."
+msgstr "Um custo por alocação."
+
+#. module: haix_project_crew_allocation
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_wizard_view_form
+msgid "One cost per employee and day, on the first shift of the day."
+msgstr "Um custo por funcionário e dia, no primeiro turno do dia."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields.selection,name:haix_project_crew_allocation.selection__project_allocation_cost_type__rule__single
+msgid "One-off"
+msgstr "Avulso"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_task_allocation_wizard__certification_ids
+msgid ""
+"Only employees with all these certifications valid for the whole period are "
+"listed."
+msgstr ""
+"Lista apenas os funcionários que têm todas estas certificações válidas "
+"durante todo o período."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__employee_ids
+msgid "Only the allocations of these employees receive the cost."
+msgstr "Só as alocações destes funcionários recebem o custo."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation__day_cost_ids
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_view_form
+msgid "Other Costs of the Day"
+msgstr "Outros custos do dia"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_task_allocation_cost__reimbursement
+msgid ""
+"Paid by the employee: the bill goes to the employee, who must send the "
+"receipt through the portal."
+msgstr ""
+"Pago pelo funcionário: a conta vai para o funcionário, que precisa enviar a "
+"nota pelo portal."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__reimbursement
+msgid "Paid by the employee: the bill goes to the employee."
+msgstr "Pago pelo funcionário: a conta vai para o funcionário."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields.selection,name:haix_project_crew_allocation.selection__project_allocation_cost_type__rule__shift
+msgid "Per shift"
+msgstr "Por turno"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__product_id
+msgid "Product"
+msgstr "Produto"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_allocation_cost_type__product_id
+msgid ""
+"Product of the vendor bill line, which sets the expense account. Leave empty"
+" to use the default account of the purchase journal."
+msgstr ""
+"Produto da linha da fatura de fornecedor, que define a conta de despesa. "
+"Deixe vazio para usar a conta padrão do diário de compras."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__project_id
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_view_search
+msgid "Project"
+msgstr "Projeto"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_hr_resume_line__proof_attachment_ids
+msgid "Proof"
+msgstr "Comprovante"
+
+#. module: haix_project_crew_allocation
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_wizard_view_form
+msgid "Register"
+msgstr "Lançar"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model,name:haix_project_crew_allocation.model_project_task_allocation_cost_wizard
+msgid "Register Allocation Costs"
+msgstr "Lançar custos da alocação"
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/project_task_allocation.py:0
+#: model:ir.actions.server,name:haix_project_crew_allocation.action_server_register_allocation_costs
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_wizard_view_form
+msgid "Register Costs"
+msgstr "Lançar custos"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__reimbursement
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__reimbursement
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_view_search
+msgid "Reimbursement"
+msgstr "Reembolso"
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/project_task_allocation_cost.py:0
+msgid "Reimbursement - %s"
+msgstr "Reembolso - %s"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__partner_required
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__partner_required
+msgid "Requires Supplier"
+msgstr "Exige fornecedor"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model,name:haix_project_crew_allocation.model_hr_resume_line
+msgid "Resume line of an employee"
+msgstr "Linha de currículo de um funcionário"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__rule
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__rule
+msgid "Rule"
+msgstr "Regra"
+
+#. module: haix_project_crew_allocation
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_view_list
+msgid "Send to Finance"
+msgstr "Enviar ao financeiro"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields.selection,name:haix_project_crew_allocation.selection__project_task_allocation_cost__state__sent
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_view_search
+msgid "Sent to Finance"
+msgstr "Enviado ao financeiro"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_allocation_cost_type__sequence
+msgid "Sequence"
+msgstr "Sequência"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__shift_id
+msgid "Shift"
+msgstr "Turno"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__shift_ids
+msgid "Shifts"
+msgstr "Turnos"
+
+#. module: haix_project_crew_allocation
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.resume_survey_line_view_form
+msgid "Start Date"
+msgstr "Data de início"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__state
+msgid "State"
+msgstr "Situação"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_allocation_cost_type__default_amount
+msgid "Suggested amount, which can be changed on each cost."
+msgstr "Valor sugerido, que pode ser alterado em cada custo."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__partner_id
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__partner_id
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_view_search
+msgid "Supplier"
+msgstr "Fornecedor"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model,name:haix_project_crew_allocation.model_project_task
+#: model:ir.model.fields,field_description:haix_project_crew_allocation.field_project_task_allocation_cost__task_id
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_view_search
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_view_search
+msgid "Task"
+msgstr "Tarefa"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model,name:haix_project_crew_allocation.model_project_task_allocation
+msgid "Task Allocation"
+msgstr "Alocação de tarefa"
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_allocation_cost_type__partner_required
+#: model:ir.model.fields,help:haix_project_crew_allocation.field_project_task_allocation_cost_wizard__partner_required
+msgid "The supplier (for example, the hotel) must be informed."
+msgstr "O fornecedor (por exemplo, o hotel) precisa ser informado."
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/project_task_allocation_cost.py:0
+msgid ""
+"These employees have no work contact to receive the reimbursement:\n"
+"%s"
+msgstr ""
+"Estes funcionários não têm contato de trabalho para receber o reembolso:\n"
+"%s"
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/project_task_allocation.py:0
+msgid ""
+"This allocation has costs already sent to finance. To change the employee, "
+"day or task, or to archive or delete the allocation, the finance team must "
+"first remove these costs from the draft bill."
+msgstr ""
+"Esta alocação tem custos já enviados ao financeiro. Para trocar o "
+"funcionário, o dia ou a tarefa, ou para arquivar ou excluir a alocação, o "
+"financeiro precisa antes tirar esses custos da fatura em rascunho."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.constraint,message:haix_project_crew_allocation.constraint_project_allocation_attribute_name_uniq
+msgid "This attribute already exists."
+msgstr "Este atributo já existe."
+
+#. module: haix_project_crew_allocation
+#. odoo-python
+#: code:addons/haix_project_crew_allocation/models/project_task_allocation_cost.py:0
+msgid ""
+"This cost was already sent to finance. To change it, the finance team must "
+"first remove its line from the draft bill."
+msgstr ""
+"Este custo já foi enviado ao financeiro. Para alterá-lo, o financeiro "
+"precisa antes tirar a linha dele da fatura em rascunho."
+
+#. module: haix_project_crew_allocation
+#: model:ir.model.fields.selection,name:haix_project_crew_allocation.selection__project_task_allocation_cost__state__draft
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_view_search
+msgid "To Send"
+msgstr "A enviar"
+
+#. module: haix_project_crew_allocation
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_cost_view_list
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_view_form
+#: model_terms:ir.ui.view,arch_db:haix_project_crew_allocation.project_task_allocation_view_list
+msgid "Total"
+msgstr "Total"
+
+#. module: haix_project_crew_allocation
+#: model:project.allocation.attribute,name:haix_project_crew_allocation.attribute_transfer
+msgid "Transfer Allowance"
+msgstr "Adicional de transferência"
+
+#. module: haix_project_crew_allocation
+#: model:project.allocation.cost.type,name:haix_project_crew_allocation.cost_type_transport
+msgid "Transport"
+msgstr "Transporte"
+
+#. module: haix_project_crew_allocation
+#: model:project.allocation.attribute,name:haix_project_crew_allocation.attribute_unhealthy
+msgid "Unhealthy Work Pay"
+msgstr "Insalubridade"

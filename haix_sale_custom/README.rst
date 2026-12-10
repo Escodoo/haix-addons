@@ -49,10 +49,12 @@ No Pedido de Venda, preencha o novo grupo "Contract and Invoicing":
 - Escolha o Tipo de Faturamento (Antecipado/Medição) e, para faturamento
   antecipado, a Data de Corte que orientará o ciclo de cobrança.
 
+A confirmação do pedido (botão "Confirm") é bloqueada enquanto o campo
+Contrato Assinado estiver vazio.
+
 Known issues / Roadmap
 ======================
 
-- Tornar o Contrato Assinado obrigatório antes do faturamento.
 - Gerar automaticamente novas linhas de locação por ciclo de
   faturamento, com base na Data de Corte.
 - Bloquear a edição de linhas de pedido já faturadas.

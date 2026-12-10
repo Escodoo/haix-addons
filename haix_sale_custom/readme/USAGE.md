@@ -7,3 +7,6 @@ No Pedido de Venda, preencha o novo grupo "Contract and Invoicing":
 - Escolha o Tipo de Faturamento (Antecipado/Medição) e, para
   faturamento antecipado, a Data de Corte que orientará o ciclo de
   cobrança.
+
+A confirmação do pedido (botão "Confirm") é bloqueada enquanto o campo
+Contrato Assinado estiver vazio.

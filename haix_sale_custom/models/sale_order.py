@@ -1,7 +1,8 @@
 # Copyright 2026 Escodoo
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import fields, models
+from odoo import _, fields, models
+from odoo.exceptions import UserError
 
 
 class SaleOrder(models.Model):
@@ -35,3 +36,15 @@ class SaleOrder(models.Model):
             ("measurement", "Measurement"),
         ],
     )
+
+    def action_confirm(self):
+        for order in self:
+            if not order.signed_contract:
+                raise UserError(
+                    _(
+                        "You cannot confirm order %(name)s without "
+                        "attaching the Signed Contract.",
+                        name=order.name,
+                    )
+                )
+        return super().action_confirm()

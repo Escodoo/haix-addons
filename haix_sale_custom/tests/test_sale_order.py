@@ -3,6 +3,7 @@
 
 import base64
 
+from odoo.exceptions import UserError
 from odoo.tests.common import TransactionCase
 
 
@@ -12,9 +13,20 @@ class TestSaleOrder(TransactionCase):
         super().setUpClass()
         cls.customer = cls.env["res.partner"].create({"name": "Test Customer"})
         cls.contractor = cls.env["res.partner"].create({"name": "Test Contractor"})
+        cls.product = cls.env["product.product"].create({"name": "Test Product"})
         cls.order = cls.env["sale.order"].create(
             {
                 "partner_id": cls.customer.id,
+                "order_line": [
+                    (
+                        0,
+                        0,
+                        {
+                            "product_id": cls.product.id,
+                            "product_uom_qty": 1,
+                        },
+                    )
+                ],
             }
         )
 
@@ -32,3 +44,12 @@ class TestSaleOrder(TransactionCase):
         self.assertEqual(self.order.invoicing_type, "advance")
         self.assertTrue(self.order.signed_contract)
         self.assertEqual(self.order.signed_contract_filename, "contract.pdf")
+
+    def test_action_confirm_requires_signed_contract(self):
+        with self.assertRaises(UserError):
+            self.order.action_confirm()
+
+    def test_action_confirm_with_signed_contract(self):
+        self.order.signed_contract = base64.b64encode(b"dummy content")
+        self.order.action_confirm()
+        self.assertEqual(self.order.state, "sale")

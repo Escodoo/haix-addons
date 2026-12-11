@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Escodoo
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="project_allocation_cost_type_view_list" model="ir.ui.view">
+        <field name="name">project.allocation.cost.type.list</field>
+        <field name="model">project.allocation.cost.type</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="sequence" widget="handle" />
+                <field name="name" />
+                <field name="rule" />
+                <field name="partner_required" />
+                <field name="default_amount" />
+                <field name="product_id" optional="show" />
+                <field name="active" column_invisible="True" />
+            </list>
+        </field>
+    </record>
+
+    <record id="project_allocation_cost_type_action" model="ir.actions.act_window">
+        <field name="name">Cost Types</field>
+        <field name="res_model">project.allocation.cost.type</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <record id="project_allocation_attribute_view_list" model="ir.ui.view">
+        <field name="name">project.allocation.attribute.list</field>
+        <field name="model">project.allocation.attribute</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="name" />
+                <field name="color" widget="color_picker" />
+                <field name="active" column_invisible="True" />
+            </list>
+        </field>
+    </record>
+
+    <record id="project_allocation_attribute_action" model="ir.actions.act_window">
+        <field name="name">Attributes</field>
+        <field name="res_model">project.allocation.attribute</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

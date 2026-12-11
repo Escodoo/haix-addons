@@ -1,0 +1,1 @@
+odoo-addon-project_crew_allocation @ git+https://github.com/Escodoo/project-addons.git@refs/pull/28/head#subdirectory=project_crew_allocation

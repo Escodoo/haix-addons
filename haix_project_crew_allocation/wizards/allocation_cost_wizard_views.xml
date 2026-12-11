@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Escodoo
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="project_task_allocation_cost_wizard_view_form" model="ir.ui.view">
+        <field name="name">project.task.allocation.cost.wizard.form</field>
+        <field name="model">project.task.allocation.cost.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Register Costs">
+                <field name="allocation_ids" invisible="1" />
+                <field name="rule" invisible="1" />
+                <field name="partner_required" invisible="1" />
+                <group>
+                    <group>
+                        <field name="cost_type_id" options="{'no_create': True}" />
+                        <field name="reimbursement" />
+                        <field
+                            name="partner_id"
+                            required="partner_required and not reimbursement"
+                        />
+                        <field name="name" />
+                        <field name="amount" />
+                    </group>
+                    <group>
+                        <field name="employee_ids" widget="many2many_tags" />
+                        <field
+                            name="shift_ids"
+                            widget="many2many_tags"
+                            options="{'no_create': True}"
+                        />
+                        <field name="allocation_count" string="Allocations" />
+                    </group>
+                </group>
+                <div class="text-muted" invisible="rule != 'day'">
+                    One cost per employee and day, on the first shift of the day.
+                </div>
+                <div class="text-muted" invisible="rule == 'day'">
+                    One cost per allocation.
+                </div>
+                <footer>
+                    <button
+                        name="action_register_costs"
+                        type="object"
+                        string="Register"
+                        class="btn-primary"
+                    />
+                    <button string="Cancel" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_server_register_allocation_costs" model="ir.actions.server">
+        <field name="name">Register Costs</field>
+        <field
+            name="model_id"
+            ref="project_crew_allocation.model_project_task_allocation"
+        />
+        <field
+            name="binding_model_id"
+            ref="project_crew_allocation.model_project_task_allocation"
+        />
+        <field name="binding_view_types">list</field>
+        <field name="state">code</field>
+        <field name="code">action = records.action_open_cost_wizard()</field>
+    </record>
+</odoo>

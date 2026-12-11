@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Escodoo
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <!-- Cost report for the finance team -->
+    <record id="project_task_allocation_cost_view_list" model="ir.ui.view">
+        <field name="name">project.task.allocation.cost.list</field>
+        <field name="model">project.task.allocation.cost</field>
+        <field name="arch" type="xml">
+            <list create="0" decoration-muted="state == 'sent'">
+                <header>
+                    <button
+                        name="action_send_to_finance"
+                        type="object"
+                        string="Send to Finance"
+                        class="btn-primary"
+                    />
+                </header>
+                <field name="allocation_date" />
+                <field name="employee_id" />
+                <field name="project_id" />
+                <field name="task_id" optional="show" />
+                <field name="shift_id" optional="show" />
+                <field name="cost_type_id" />
+                <field name="partner_id" />
+                <field name="reimbursement" optional="show" />
+                <field name="name" optional="show" />
+                <field name="currency_id" column_invisible="True" />
+                <field name="amount" sum="Total" />
+                <field
+                    name="state"
+                    widget="badge"
+                    decoration-warning="state == 'draft'"
+                    decoration-success="state == 'sent'"
+                />
+                <field name="move_id" optional="show" />
+                <field
+                    name="company_id"
+                    groups="base.group_multi_company"
+                    optional="hide"
+                />
+            </list>
+        </field>
+    </record>
+
+    <record id="project_task_allocation_cost_view_pivot" model="ir.ui.view">
+        <field name="name">project.task.allocation.cost.pivot</field>
+        <field name="model">project.task.allocation.cost</field>
+        <field name="arch" type="xml">
+            <pivot>
+                <field name="project_id" type="row" />
+                <field name="cost_type_id" type="col" />
+                <field name="amount" type="measure" />
+            </pivot>
+        </field>
+    </record>
+
+    <record id="project_task_allocation_cost_view_search" model="ir.ui.view">
+        <field name="name">project.task.allocation.cost.search</field>
+        <field name="model">project.task.allocation.cost</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="employee_id" />
+                <field name="project_id" />
+                <field name="task_id" />
+                <field name="cost_type_id" />
+                <field name="partner_id" />
+                <filter
+                    name="to_send"
+                    string="To Send"
+                    domain="[('state', '=', 'draft')]"
+                />
+                <filter
+                    name="sent"
+                    string="Sent to Finance"
+                    domain="[('state', '=', 'sent')]"
+                />
+                <filter
+                    name="reimbursement"
+                    string="Reimbursement"
+                    domain="[('reimbursement', '=', True)]"
+                />
+                <separator />
+                <filter name="date" string="Day" date="allocation_date" />
+                <group>
+                    <filter
+                        name="group_project"
+                        string="Project"
+                        context="{'group_by': 'project_id'}"
+                    />
+                    <filter
+                        name="group_task"
+                        string="Task"
+                        context="{'group_by': 'task_id'}"
+                    />
+                    <filter
+                        name="group_employee"
+                        string="Employee"
+                        context="{'group_by': 'employee_id'}"
+                    />
+                    <filter
+                        name="group_cost_type"
+                        string="Cost Type"
+                        context="{'group_by': 'cost_type_id'}"
+                    />
+                    <filter
+                        name="group_partner"
+                        string="Supplier"
+                        context="{'group_by': 'partner_id'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="project_task_allocation_cost_action" model="ir.actions.act_window">
+        <field name="name">Allocation Costs</field>
+        <field name="res_model">project.task.allocation.cost</field>
+        <field name="view_mode">list,pivot</field>
+    </record>
+</odoo>

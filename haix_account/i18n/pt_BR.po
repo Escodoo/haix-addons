@@ -1,0 +1,664 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* haix_account
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+#. module: haix_account
+#: model:mail.template,body_html:haix_account.mail_template_payment_reminder_10
+msgid ""
+"<div style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                <p>Hello <t t-out=\"object._get_billing_contact().name or ''\"/>,</p>\n"
+"                <p>\n"
+"                    The invoice below has been open for 10 days and will be sent\n"
+"                    to the credit protection agencies.\n"
+"                </p>\n"
+"                <ul>\n"
+"                    <li>Invoice: <strong t-out=\"object.name or ''\"/></li>\n"
+"                    <li>Due date: <t t-out=\"format_date(object.invoice_date_due)\"/></li>\n"
+"                    <li>Open amount: <strong t-out=\"format_amount(object.amount_residual, object.currency_id)\"/></li>\n"
+"                </ul>\n"
+"                <p>Best regards,<br/><t t-out=\"object.company_id.name or ''\"/></p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                <p>Olá <t t-out=\"object._get_billing_contact().name or ''\"/>,</p>\n"
+"                <p>\n"
+"                    O título abaixo segue em aberto há 10 dias e será encaminhado\n"
+"                    aos órgãos de proteção ao crédito.\n"
+"                </p>\n"
+"                <ul>\n"
+"                    <li>Fatura: <strong t-out=\"object.name or ''\"/></li>\n"
+"                    <li>Vencimento: <t t-out=\"format_date(object.invoice_date_due)\"/></li>\n"
+"                    <li>Valor em aberto: <strong t-out=\"format_amount(object.amount_residual, object.currency_id)\"/></li>\n"
+"                </ul>\n"
+"                <p>Atenciosamente,<br/><t t-out=\"object.company_id.name or ''\"/></p>\n"
+"            </div>\n"
+"        "
+
+#. module: haix_account
+#: model:mail.template,body_html:haix_account.mail_template_payment_reminder_5
+msgid ""
+"<div style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                <p>Hello <t t-out=\"object._get_billing_contact().name or ''\"/>,</p>\n"
+"                <p>\n"
+"                    The invoice below is still open. Without its settlement, it\n"
+"                    will follow to the collection measures.\n"
+"                </p>\n"
+"                <ul>\n"
+"                    <li>Invoice: <strong t-out=\"object.name or ''\"/></li>\n"
+"                    <li>Due date: <t t-out=\"format_date(object.invoice_date_due)\"/></li>\n"
+"                    <li>Open amount: <strong t-out=\"format_amount(object.amount_residual, object.currency_id)\"/></li>\n"
+"                </ul>\n"
+"                <p>Best regards,<br/><t t-out=\"object.company_id.name or ''\"/></p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                <p>Olá <t t-out=\"object._get_billing_contact().name or ''\"/>,</p>\n"
+"                <p>\n"
+"                    O título abaixo continua em aberto. Sem a regularização, ele\n"
+"                    seguirá para as medidas de cobrança.\n"
+"                </p>\n"
+"                <ul>\n"
+"                    <li>Fatura: <strong t-out=\"object.name or ''\"/></li>\n"
+"                    <li>Vencimento: <t t-out=\"format_date(object.invoice_date_due)\"/></li>\n"
+"                    <li>Valor em aberto: <strong t-out=\"format_amount(object.amount_residual, object.currency_id)\"/></li>\n"
+"                </ul>\n"
+"                <p>Atenciosamente,<br/><t t-out=\"object.company_id.name or ''\"/></p>\n"
+"            </div>\n"
+"        "
+
+#. module: haix_account
+#: model:mail.template,body_html:haix_account.mail_template_payment_reminder_1
+msgid ""
+"<div style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                <p>Hello <t t-out=\"object._get_billing_contact().name or ''\"/>,</p>\n"
+"                <p>\n"
+"                    We have not identified the payment of the invoice below.\n"
+"                    If you have already paid it, could you send us the receipt?\n"
+"                    We may not have identified it on our side.\n"
+"                </p>\n"
+"                <ul>\n"
+"                    <li>Invoice: <strong t-out=\"object.name or ''\"/></li>\n"
+"                    <li>Due date: <t t-out=\"format_date(object.invoice_date_due)\"/></li>\n"
+"                    <li>Open amount: <strong t-out=\"format_amount(object.amount_residual, object.currency_id)\"/></li>\n"
+"                </ul>\n"
+"                <p>Best regards,<br/><t t-out=\"object.company_id.name or ''\"/></p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                <p>Olá <t t-out=\"object._get_billing_contact().name or ''\"/>,</p>\n"
+"                <p>\n"
+"                    Não identificamos o pagamento do título abaixo.\n"
+"                    Se já pagou, pode nos mandar o comprovante?\n"
+"                    Pode ser que não tenhamos identificado aqui.\n"
+"                </p>\n"
+"                <ul>\n"
+"                    <li>Fatura: <strong t-out=\"object.name or ''\"/></li>\n"
+"                    <li>Vencimento: <t t-out=\"format_date(object.invoice_date_due)\"/></li>\n"
+"                    <li>Valor em aberto: <strong t-out=\"format_amount(object.amount_residual, object.currency_id)\"/></li>\n"
+"                </ul>\n"
+"                <p>Atenciosamente,<br/><t t-out=\"object.company_id.name or ''\"/></p>\n"
+"            </div>\n"
+"        "
+
+#. module: haix_account
+#: model:mail.template,body_html:haix_account.mail_template_payment_reminder_before
+msgid ""
+"<div style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                <p>Hello <t t-out=\"object._get_billing_contact().name or ''\"/>,</p>\n"
+"                <p>\n"
+"                    Your invoice is due tomorrow and we just want to remind you.\n"
+"                    If you have not received the boleto yet, please contact our\n"
+"                    finance team.\n"
+"                </p>\n"
+"                <ul>\n"
+"                    <li>Invoice: <strong t-out=\"object.name or ''\"/></li>\n"
+"                    <li>Due date: <t t-out=\"format_date(object.invoice_date_due)\"/></li>\n"
+"                    <li>Amount: <strong t-out=\"format_amount(object.amount_residual, object.currency_id)\"/></li>\n"
+"                </ul>\n"
+"                <p>Best regards,<br/><t t-out=\"object.company_id.name or ''\"/></p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                <p>Olá <t t-out=\"object._get_billing_contact().name or ''\"/>,</p>\n"
+"                <p>\n"
+"                    Olá, tudo bem? O seu título vence amanhã e só queremos lembrar.\n"
+"                    Se ainda não recebeu o boleto, fale com o nosso\n"
+"                    financeiro.\n"
+"                </p>\n"
+"                <ul>\n"
+"                    <li>Fatura: <strong t-out=\"object.name or ''\"/></li>\n"
+"                    <li>Vencimento: <t t-out=\"format_date(object.invoice_date_due)\"/></li>\n"
+"                    <li>Valor: <strong t-out=\"format_amount(object.amount_residual, object.currency_id)\"/></li>\n"
+"                </ul>\n"
+"                <p>Atenciosamente,<br/><t t-out=\"object.company_id.name or ''\"/></p>\n"
+"            </div>\n"
+"        "
+
+#. module: haix_account
+#: model:mail.template,body_html:haix_account.mail_template_boleto_auto_send
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                    Hello <t t-out=\"object._get_billing_contact().name or ''\"/>,\n"
+"                    <br/><br/>\n"
+"                    Please find attached the boleto of the invoice\n"
+"                    <strong t-out=\"object.name or ''\"/>, amounting to\n"
+"                    <strong t-out=\"format_amount(object.amount_residual, object.currency_id) or ''\"/>, due on <t t-out=\"format_date(object.invoice_date_due)\"/>.\n"
+"                    <t t-if=\"object.payment_mode_id\">\n"
+"                        <br/>Bank: <t t-out=\"object.payment_mode_id.name\"/>\n"
+"                    </t>\n"
+"                    <br/><br/>\n"
+"                    Best regards,\n"
+"                    <br/><t t-out=\"object.company_id.name or ''\"/>\n"
+"                </p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                    Olá, <t t-out=\"object._get_billing_contact().name or ''\"/>,\n"
+"                    <br/><br/>\n"
+"                    Segue em anexo o boleto da fatura\n"
+"                    <strong t-out=\"object.name or ''\"/>, no valor de\n"
+"                    <strong t-out=\"format_amount(object.amount_residual, object.currency_id) or ''\"/>, com vencimento em <t t-out=\"format_date(object.invoice_date_due)\"/>.\n"
+"                    <t t-if=\"object.payment_mode_id\">\n"
+"                        <br/>Banco: <t t-out=\"object.payment_mode_id.name\"/>\n"
+"                    </t>\n"
+"                    <br/><br/>\n"
+"                    Atenciosamente,\n"
+"                    <br/><t t-out=\"object.company_id.name or ''\"/>\n"
+"                </p>\n"
+"            </div>\n"
+"        "
+
+#. module: haix_account
+#: model:mail.template,body_html:haix_account.mail_template_invoice_auto_send
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                    Hello <t t-out=\"object._get_billing_contact().name or ''\"/>,\n"
+"                    <br/><br/>\n"
+"                    Please find attached the invoice\n"
+"                    <strong t-out=\"object.name or ''\"/>\n"
+"                    <t t-if=\"object.operational_date\">\n"
+"                        for the period <t t-out=\"format_date(object.operational_date)\"/>\n"
+"                    </t>\n"
+"                    amounting to\n"
+"                    <strong t-out=\"format_amount(object.amount_total, object.currency_id) or ''\"/>, due on <t t-out=\"format_date(object.invoice_date_due)\"/>.\n"
+"                    <br/><br/>\n"
+"                    The boleto is sent in a separate message.\n"
+"                    <br/><br/>\n"
+"                    Best regards,\n"
+"                    <br/><t t-out=\"object.company_id.name or ''\"/>\n"
+"                </p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                    Olá, <t t-out=\"object._get_billing_contact().name or ''\"/>,\n"
+"                    <br/><br/>\n"
+"                    Segue em anexo a fatura\n"
+"                    <strong t-out=\"object.name or ''\"/>\n"
+"                    <t t-if=\"object.operational_date\">\n"
+"                        referente à competência <t t-out=\"format_date(object.operational_date)\"/>\n"
+"                    </t>\n"
+"                    no valor de\n"
+"                    <strong t-out=\"format_amount(object.amount_total, object.currency_id) or ''\"/>, com vencimento em <t t-out=\"format_date(object.invoice_date_due)\"/>.\n"
+"                    <br/><br/>\n"
+"                    O boleto será enviado em uma mensagem separada.\n"
+"                    <br/><br/>\n"
+"                    Atenciosamente,\n"
+"                    <br/><t t-out=\"object.company_id.name or ''\"/>\n"
+"                </p>\n"
+"            </div>\n"
+"        "
+
+#. module: haix_account
+#: model:ir.model,name:haix_account.model_automation_record_step
+msgid "Activities done on the record"
+msgstr "Atividades feitas no registro"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_journal__allow_bill_without_purchase
+msgid "Allow Vendor Bills without Purchase Order"
+msgstr "Permitir Faturas de Fornecedor sem Pedido de Compra"
+
+#. module: haix_account
+#: model:ir.model.fields,help:haix_account.field_account_move_line__invoice_analytic_account_ids
+msgid ""
+"Analytic accounts (job sheet, department) of the invoice lines, shown on the"
+" receivable and payable lines so the installments can be filtered by them. "
+"The accounting entry keeps the analytic distribution on the income and "
+"expense lines only."
+msgstr ""
+"Contas analíticas (ficha e departamento) das linhas da fatura, mostradas nas"
+" parcelas a receber e a pagar para que possam ser filtradas por elas. O "
+"lançamento contábil continua com a distribuição analítica só nas linhas de "
+"receita e despesa."
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_bank_statement_line__billing_partner_id
+#: model:ir.model.fields,field_description:haix_account.field_account_move__billing_partner_id
+#: model:ir.model.fields,field_description:haix_account.field_sale_order__billing_partner_id
+msgid "Billing Contact"
+msgstr "Contato de Faturamento e Cobrança"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_bank_statement_line__boleto_auto_sent
+#: model:ir.model.fields,field_description:haix_account.field_account_move__boleto_auto_sent
+msgid "Boleto Sent Automatically"
+msgstr "Boleto Enviado Automaticamente"
+
+#. module: haix_account
+#: model_terms:ir.ui.view,arch_db:haix_account.account_move_line_reschedule_form_view
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: haix_account
+#: model:ir.model.fields,help:haix_account.field_sale_order__measurement_partner_id
+msgid ""
+"Contact at the job site who receives and approves the measurement report."
+msgstr "Contato da obra que recebe e aprova o boletim de medição."
+
+#. module: haix_account
+#: model:ir.model.fields,help:haix_account.field_sale_order__billing_partner_id
+msgid ""
+"Contact who receives the invoice and the payment reminders. It can belong to"
+" a company other than the customer of the job site."
+msgstr ""
+"Contato que recebe a fatura e as cobranças. Pode ser de outra empresa, "
+"diferente do cliente da obra."
+
+#. module: haix_account
+#: model:ir.model.fields,help:haix_account.field_account_bank_statement_line__billing_partner_id
+#: model:ir.model.fields,help:haix_account.field_account_move__billing_partner_id
+msgid ""
+"Contact who receives the invoice, the boleto and the payment reminders. It "
+"comes from the sale order and can be changed."
+msgstr ""
+"Contato que recebe a fatura, o boleto e os avisos de cobrança. Vem do pedido"
+" de venda e pode ser alterado."
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line_reschedule__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line_reschedule__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: haix_account
+#: model:ir.model.fields,help:haix_account.field_account_journal__auto_send_invoice
+msgid ""
+"Customer invoices of this journal are sent by email to the billing contact "
+"as soon as they are posted. Invoices with an electronic fiscal document wait"
+" for its authorization."
+msgstr ""
+"As faturas de cliente deste diário são enviadas por e-mail ao contato de "
+"cobrança assim que são lançadas. Faturas com documento fiscal eletrônico "
+"aguardam a autorização."
+
+#. module: haix_account
+#: model:ir.model.fields,help:haix_account.field_account_move_line__expected_payment_date
+msgid ""
+"Date the payment is expected. It starts as the due date and can be "
+"rescheduled without changing the original due date. The cash flow forecast "
+"uses this date."
+msgstr ""
+"Data em que o pagamento é esperado. Começa igual ao vencimento e pode ser "
+"reprogramada sem alterar o vencimento original. O fluxo de caixa previsto "
+"usa esta data."
+
+#. module: haix_account
+#: model:ir.model.fields,help:haix_account.field_account_bank_statement_line__operational_date
+#: model:ir.model.fields,help:haix_account.field_account_move__operational_date
+#: model:ir.model.fields,help:haix_account.field_account_move_line__operational_date
+msgid ""
+"Date the service or the rental was actually performed (the operational "
+"accrual period). It is independent from the accounting date and from the due"
+" date."
+msgstr ""
+"Data em que o serviço ou a locação foi de fato executado (competência "
+"operacional). É independente da data contábil e do vencimento."
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line_reschedule__display_name
+msgid "Display Name"
+msgstr "Nome exibido"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line__expected_payment_date
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line_reschedule__expected_payment_date
+#: model_terms:ir.ui.view,arch_db:haix_account.view_payments_filter
+msgid "Expected Payment Date"
+msgstr "Data Prevista de Pagamento"
+
+#. module: haix_account
+#. odoo-python
+#: code:addons/haix_account/wizards/account_move_line_reschedule.py:0
+msgid ""
+"Expected payment date rescheduled: %(old)s → %(new)s (original due date "
+"%(due)s)."
+msgstr ""
+"Data prevista de pagamento reprogramada: %(old)s → %(new)s (vencimento "
+"original %(due)s)."
+
+#. module: haix_account
+#: model_terms:ir.ui.view,arch_db:haix_account.view_account_journal_form
+msgid "Haix"
+msgstr ""
+
+#. module: haix_account
+#: model:ir.actions.server,name:haix_account.ir_cron_send_boletos_ir_actions_server
+msgid "Haix: send boletos of uploaded payment orders"
+msgstr "Haix: enviar os boletos das ordens de cobrança enviadas ao banco"
+
+#. module: haix_account
+#: model:ir.actions.server,name:haix_account.ir_cron_send_invoices_ir_actions_server
+msgid "Haix: send posted invoices to the billing contact"
+msgstr "Haix: enviar as faturas lançadas ao contato de cobrança"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line_reschedule__id
+msgid "ID"
+msgstr ""
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line__invoice_analytic_account_ids
+msgid "Invoice Analytic Accounts"
+msgstr "Fichas e Departamentos da Fatura"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_bank_statement_line__invoice_auto_sent
+#: model:ir.model.fields,field_description:haix_account.field_account_move__invoice_auto_sent
+msgid "Invoice Sent Automatically"
+msgstr "Fatura Enviada Automaticamente"
+
+#. module: haix_account
+#: model:mail.template,name:haix_account.mail_template_invoice_auto_send
+msgid "Invoice: automatic sending"
+msgstr "Fatura: envio automático"
+
+#. module: haix_account
+#: model:mail.template,name:haix_account.mail_template_boleto_auto_send
+msgid "Invoice: boleto sending"
+msgstr "Fatura: envio do boleto"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line__is_rescheduled
+msgid "Is Rescheduled"
+msgstr "Reprogramado"
+
+#. module: haix_account
+#: model:ir.model,name:haix_account.model_account_journal
+msgid "Journal"
+msgstr "Diário"
+
+#. module: haix_account
+#: model:ir.model,name:haix_account.model_account_move
+msgid "Journal Entry"
+msgstr "Lançamento de Diário"
+
+#. module: haix_account
+#: model:ir.model,name:haix_account.model_account_move_line
+msgid "Journal Item"
+msgstr "Item de Diário"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line_reschedule__write_uid
+msgid "Last Updated by"
+msgstr "Última atualização por"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line_reschedule__write_date
+msgid "Last Updated on"
+msgstr "Última atualização em"
+
+#. module: haix_account
+#: model:ir.model,name:haix_account.model_mis_cash_flow
+msgid "MIS Cash Flow"
+msgstr "Fluxo de Caixa do SIG"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_sale_order__measurement_partner_id
+msgid "Measurement Approver"
+msgstr "Aprovador da Medição"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_bank_statement_line__operational_date
+#: model:ir.model.fields,field_description:haix_account.field_account_move__operational_date
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line__operational_date
+#: model_terms:ir.ui.view,arch_db:haix_account.view_account_invoice_filter
+#: model_terms:ir.ui.view,arch_db:haix_account.view_payments_filter
+msgid "Operational Period"
+msgstr "Competência"
+
+#. module: haix_account
+#. odoo-python
+#: code:addons/haix_account/models/account_move.py:0
+msgid ""
+"Payment reminder \"%(reminder)s\" sent to %(contact)s: invoice %(invoice)s, "
+"due on %(date)s, open amount %(amount)s."
+msgstr "Aviso de cobrança \"%(reminder)s\" enviado para %(contact)s: fatura %(invoice)s, vencimento em %(date)s, valor em aberto %(amount)s."
+
+#. module: haix_account
+#: model:mail.template,description:haix_account.mail_template_payment_reminder_1
+msgid "Payment reminder sent 1 day after the due date"
+msgstr "Aviso de cobrança enviado 1 dia depois do vencimento"
+
+#. module: haix_account
+#: model:mail.template,description:haix_account.mail_template_payment_reminder_before
+msgid "Payment reminder sent 1 day before the due date"
+msgstr "Lembrete enviado 1 dia antes do vencimento"
+
+#. module: haix_account
+#: model:mail.template,description:haix_account.mail_template_payment_reminder_10
+msgid "Payment reminder sent 10 days after the due date"
+msgstr "Aviso de cobrança enviado 10 dias depois do vencimento"
+
+#. module: haix_account
+#: model:mail.template,description:haix_account.mail_template_payment_reminder_5
+msgid "Payment reminder sent 5 days after the due date"
+msgstr "Aviso de cobrança enviado 5 dias depois do vencimento"
+
+#. module: haix_account
+#: model:mail.template,name:haix_account.mail_template_payment_reminder_1
+msgid "Payment reminder: 1 day overdue"
+msgstr "Cobrança: 1 dia vencido"
+
+#. module: haix_account
+#: model:mail.template,name:haix_account.mail_template_payment_reminder_10
+msgid "Payment reminder: 10 days overdue"
+msgstr "Cobrança: 10 dias vencido"
+
+#. module: haix_account
+#: model:mail.template,name:haix_account.mail_template_payment_reminder_5
+msgid "Payment reminder: 5 days overdue"
+msgstr "Cobrança: 5 dias vencido"
+
+#. module: haix_account
+#: model:mail.template,name:haix_account.mail_template_payment_reminder_before
+msgid "Payment reminder: due tomorrow"
+msgstr "Cobrança: vence amanhã"
+
+#. module: haix_account
+#: model:res.groups,name:haix_account.group_vendor_bill_without_purchase
+msgid "Post vendor bills without a purchase order"
+msgstr "Lançar contas a pagar sem pedido de compra"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line_reschedule__reason
+msgid "Reason"
+msgstr "Motivo"
+
+#. module: haix_account
+#. odoo-python
+#: code:addons/haix_account/wizards/account_move_line_reschedule.py:0
+msgid "Reason: %(reason)s"
+msgstr "Motivo: %(reason)s"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_move_line_reschedule__line_ids
+msgid "Receivables and Payables"
+msgstr "Títulos a Receber e a Pagar"
+
+#. module: haix_account
+#: model_terms:ir.ui.view,arch_db:haix_account.account_move_line_reschedule_form_view
+msgid "Reschedule"
+msgstr "Reprogramar"
+
+#. module: haix_account
+#: model:ir.actions.act_window,name:haix_account.account_move_line_reschedule_action
+#: model:ir.model,name:haix_account.model_account_move_line_reschedule
+msgid "Reschedule Expected Payment Date"
+msgstr "Reprogramar Data Prevista de Pagamento"
+
+#. module: haix_account
+#: model_terms:ir.ui.view,arch_db:haix_account.view_payments_filter
+msgid "Rescheduled"
+msgstr "Reprogramados"
+
+#. module: haix_account
+#: model:ir.model,name:haix_account.model_sale_order
+msgid "Sales Order"
+msgstr "Pedido de Venda"
+
+#. module: haix_account
+#. odoo-python
+#: code:addons/haix_account/wizards/account_move_line_reschedule.py:0
+msgid "Select open receivables or payables of posted entries."
+msgstr "Selecione títulos em aberto de lançamentos confirmados."
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_journal__auto_send_boleto
+msgid "Send Boletos Automatically"
+msgstr "Enviar Boletos Automaticamente"
+
+#. module: haix_account
+#: model:ir.model.fields,field_description:haix_account.field_account_journal__auto_send_invoice
+msgid "Send Invoices Automatically"
+msgstr "Enviar Faturas Automaticamente"
+
+#. module: haix_account
+#: model:mail.template,description:haix_account.mail_template_invoice_auto_send
+msgid "Sent automatically when the invoice is posted"
+msgstr "Enviado automaticamente quando a fatura é lançada"
+
+#. module: haix_account
+#: model:mail.template,description:haix_account.mail_template_boleto_auto_send
+msgid "Sent when the payment order is uploaded to the bank"
+msgstr "Enviado quando a ordem de cobrança é enviada ao banco"
+
+#. module: haix_account
+#. odoo-python
+#: code:addons/haix_account/models/account_move.py:0
+msgid ""
+"The document was not sent: the billing contact %(contact)s has no email."
+msgstr ""
+"O documento não foi enviado: o contato de cobrança %(contact)s não tem "
+"e-mail."
+
+#. module: haix_account
+#. odoo-python
+#: code:addons/haix_account/models/account_move_line.py:0
+msgid ""
+"The due date of %(line)s cannot be changed after the entry is posted. "
+"Reschedule the expected payment date instead."
+msgstr ""
+"O vencimento de %(line)s não pode ser alterado depois que o lançamento é "
+"confirmado. Reprograme a data prevista de pagamento."
+
+#. module: haix_account
+#: model:ir.model.fields,help:haix_account.field_account_move_line__is_rescheduled
+msgid "The expected payment date differs from the original due date."
+msgstr "A data prevista de pagamento é diferente do vencimento original."
+
+#. module: haix_account
+#. odoo-python
+#: code:addons/haix_account/models/account_move.py:0
+msgid ""
+"The vendor bill %(bill)s is not linked to a purchase order. Create the bill "
+"from the purchase order or ask a user allowed to post vendor bills without a"
+" purchase order."
+msgstr ""
+"A fatura de fornecedor %(bill)s não está vinculada a um pedido de compra. "
+"Crie a fatura a partir do pedido de compra ou peça a um usuário autorizado a"
+" lançar contas a pagar sem pedido."
+
+#. module: haix_account
+#: model_terms:ir.ui.view,arch_db:haix_account.account_move_line_reschedule_form_view
+msgid "Total"
+msgstr ""
+
+#. module: haix_account
+#: model:ir.model.fields,help:haix_account.field_account_journal__allow_bill_without_purchase
+msgid ""
+"Vendor bills of this journal can be posted without a purchase order, as the "
+"bills generated by recurring contracts or the payroll bills."
+msgstr ""
+"As faturas de fornecedor deste diário podem ser lançadas sem pedido de "
+"compra, como as geradas pelos contratos recorrentes e as da folha de "
+"pagamento."
+
+#. module: haix_account
+#: model:ir.model.fields,help:haix_account.field_account_journal__auto_send_boleto
+msgid ""
+"When the payment order of an invoice of this journal is uploaded to the "
+"bank, the boleto is sent by email to the billing contact, apart from the "
+"invoice."
+msgstr ""
+"Quando a ordem de cobrança de uma fatura deste diário é enviada ao banco, o "
+"boleto é enviado por e-mail ao contato de cobrança, separado da fatura."
+
+#. module: haix_account
+#: model:mail.template,subject:haix_account.mail_template_boleto_auto_send
+msgid ""
+"{{ object.company_id.name }} - Boleto of invoice {{ object.name or 'n/a' }}"
+msgstr ""
+"{{ object.company_id.name }} - Boleto da fatura {{ object.name or 'n/a' }}"
+
+#. module: haix_account
+#: model:mail.template,subject:haix_account.mail_template_invoice_auto_send
+msgid "{{ object.company_id.name }} - Invoice {{ object.name or 'n/a' }}"
+msgstr "{{ object.company_id.name }} - Fatura {{ object.name or 'n/a' }}"
+
+#. module: haix_account
+#: model:mail.template,subject:haix_account.mail_template_payment_reminder_before
+msgid ""
+"{{ object.company_id.name }} - Invoice {{ object.name }} is due tomorrow"
+msgstr "{{ object.company_id.name }} - A fatura {{ object.name }} vence amanhã"
+
+#. module: haix_account
+#: model:mail.template,subject:haix_account.mail_template_payment_reminder_1
+msgid "{{ object.company_id.name }} - Invoice {{ object.name }} is overdue"
+msgstr "{{ object.company_id.name }} - A fatura {{ object.name }} está vencida"
+
+#. module: haix_account
+#: model:mail.template,subject:haix_account.mail_template_payment_reminder_5
+msgid "{{ object.company_id.name }} - Invoice {{ object.name }} is still open"
+msgstr "{{ object.company_id.name }} - A fatura {{ object.name }} continua em aberto"
+
+#. module: haix_account
+#: model:mail.template,subject:haix_account.mail_template_payment_reminder_10
+msgid ""
+"{{ object.company_id.name }} - Invoice {{ object.name }} open for 10 days"
+msgstr "{{ object.company_id.name }} - A fatura {{ object.name }} está em aberto há 10 dias"

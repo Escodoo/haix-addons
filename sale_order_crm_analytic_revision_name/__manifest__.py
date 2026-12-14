@@ -11,6 +11,6 @@
     "website": "https://github.com/Escodoo/haix-addons",
     "license": "AGPL-3",
     "installable": True,
-    "depends": ["sale_crm", "sale_order_revision"],
+    "depends": ["sale_crm", "sale_order_revision", "crm_stage_analytic_account"],
     "maintainers": ["CristianoMafraJunior"],
 }

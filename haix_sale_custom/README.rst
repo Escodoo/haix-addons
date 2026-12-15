@@ -52,13 +52,31 @@ No Pedido de Venda, preencha o novo grupo "Contract and Invoicing":
 A confirmação do pedido (botão "Confirm") é bloqueada enquanto o campo
 Contrato Assinado estiver vazio.
 
+No cadastro do Produto, marque "Is Rental" e informe "Rental Cycle Days"
+para produtos de locação (dias de um ciclo completo de faturamento, ex.:
+7, 15, 28).
+
+Nas linhas do pedido, para produtos de locação, informe as datas de
+início e fim da locação: a quantidade e os dias de locação são
+calculados automaticamente. Para serviços lançados manualmente (frete,
+hora extra etc.), use o campo "Execution Date".
+
+Diariamente, uma ação agendada gera automaticamente a próxima linha de
+cada locação em andamento, usando a Data de Corte do pedido como
+referência do fim do novo ciclo e calculando o preço pro rata quando o
+ciclo gerado não corresponder a um ciclo completo. A geração não fatura
+automaticamente: o faturamento continua manual.
+
+Linhas já faturadas (quantidade faturada maior que zero) não podem mais
+ter produto, quantidade, preço ou datas de locação alterados.
+
 Known issues / Roadmap
 ======================
 
-- Gerar automaticamente novas linhas de locação por ciclo de
-  faturamento, com base na Data de Corte.
-- Bloquear a edição de linhas de pedido já faturadas.
-- Calcular valores de pro rata para devoluções antecipadas/atrasadas.
+- Ajustar a exibição de impostos no PDF da cotação quando a reforma
+  tributária (IBS/CBS) entrar em vigor.
+- Checklist comercial estruturado (escopo a definir com a área
+  comercial).
 
 Bug Tracker
 ===========

@@ -3,6 +3,7 @@
 
 import base64
 
+from odoo import fields
 from odoo.exceptions import UserError
 from odoo.tests.common import TransactionCase
 
@@ -53,3 +54,46 @@ class TestSaleOrder(TransactionCase):
         self.order.signed_contract = base64.b64encode(b"dummy content")
         self.order.action_confirm()
         self.assertEqual(self.order.state, "sale")
+
+    def test_cron_generate_rental_cycle_lines(self):
+        rental_product = self.env["product.product"].create(
+            {
+                "name": "Rental Product",
+                "is_rental": True,
+                "rental_period_days": 15,
+                "list_price": 150.0,
+            }
+        )
+        self.order.signed_contract = base64.b64encode(b"dummy content")
+        self.order.write(
+            {
+                "invoicing_type": "advance",
+                "cutoff_date": "2027-01-31",
+                "order_line": [
+                    (
+                        0,
+                        0,
+                        {
+                            "product_id": rental_product.id,
+                            "product_uom_qty": 10,
+                            "rental_start_date": "2026-12-01",
+                            "rental_end_date": "2026-12-10",
+                            "rental_days": 10,
+                        },
+                    )
+                ],
+            }
+        )
+        self.order.action_confirm()
+        self.env["sale.order"]._cron_generate_rental_cycle_lines()
+        rental_lines = self.order.order_line.filtered(
+            lambda line: line.product_id == rental_product
+        )
+        self.assertEqual(len(rental_lines), 2)
+        new_line = rental_lines.filtered(
+            lambda line: line.rental_start_date == fields.Date.from_string("2026-12-11")
+        )
+        self.assertTrue(new_line)
+        self.assertEqual(
+            new_line.rental_end_date, fields.Date.from_string("2027-01-31")
+        )

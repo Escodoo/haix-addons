@@ -117,7 +117,7 @@ class TestRentalInvoicing(TransactionCase):
         self.assertEqual(self._invoice_type(delivery), "out_invoice")
         self.assertEqual(self._invoice_type(back), "out_refund")
 
-    def test_invoice_done_quantity(self):
+    def _setup_invoicing(self):
         company = self.env.company
         journal = self.env["account.journal"].search(
             [("type", "=", "sale"), ("company_id", "=", company.id)], limit=1
@@ -136,6 +136,15 @@ class TestRentalInvoicing(TransactionCase):
                     "company_id": company.id,
                 }
             )
+
+    def _invoice(self, picking):
+        self.env["stock.invoice.onshipping"].with_context(
+            active_model="stock.picking", active_ids=picking.ids
+        ).create({}).action_generate()
+        return picking.invoice_ids
+
+    def test_invoice_done_quantity(self):
+        self._setup_invoicing()
         self.equipment.standard_price = 100.0
         # 2 planned, 3 shipped (one extra piece added at the site)
         delivery, _back = self._rental_order(delivered=3)
@@ -146,3 +155,51 @@ class TestRentalInvoicing(TransactionCase):
         self.assertEqual(invoice.move_type, "out_invoice")
         self.assertEqual(invoice.invoice_line_ids.quantity, 3)
         self.assertEqual(invoice.invoice_line_ids.fiscal_quantity, 3)
+
+    def _price_by_indemnity(self):
+        (self.delivery_operation + self.return_operation).write(
+            {"default_price_unit": "indemnity_value"}
+        )
+
+    def test_invoice_indemnity_value(self):
+        self._setup_invoicing()
+        self._price_by_indemnity()
+        self.equipment.standard_price = 100.0
+        self.equipment.haix_indemnity_value = 2500.0
+        delivery, _back = self._rental_order(delivered=2)
+        invoice = self._invoice(delivery)
+        self.assertEqual(invoice.invoice_line_ids.price_unit, 2500.0)
+
+    def test_operation_not_set_keeps_the_cost(self):
+        # an operation that is not set to "Indemnity Value" is not affected,
+        # even on the rental route
+        self._setup_invoicing()
+        self.equipment.standard_price = 100.0
+        self.equipment.haix_indemnity_value = 2500.0
+        delivery, _back = self._rental_order(delivered=2)
+        invoice = self._invoice(delivery)
+        self.assertEqual(invoice.invoice_line_ids.price_unit, 100.0)
+
+    def test_fiscal_line_follows_the_operation(self):
+        self._price_by_indemnity()
+        self.equipment.standard_price = 100.0
+        self.equipment.haix_indemnity_value = 2500.0
+        line = self.env["l10n_br_fiscal.document.line"].new(
+            {
+                "product_id": self.equipment.id,
+                "fiscal_operation_id": self.delivery_operation.id,
+            }
+        )
+        line._compute_price_unit_fiscal()
+        self.assertEqual(line.price_unit, 2500.0)
+        self.equipment.haix_indemnity_value = 0.0
+        line._compute_price_unit_fiscal()
+        self.assertEqual(line.price_unit, 100.0)
+
+    def test_invoice_cost_without_indemnity_value(self):
+        self._setup_invoicing()
+        self._price_by_indemnity()
+        self.equipment.standard_price = 100.0
+        delivery, _back = self._rental_order(delivered=2)
+        invoice = self._invoice(delivery)
+        self.assertEqual(invoice.invoice_line_ids.price_unit, 100.0)

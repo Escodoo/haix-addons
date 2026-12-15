@@ -37,6 +37,12 @@ Brazilian fiscal documents for rental deliveries and returns
    matching fiscal quantity), so a delivery or return with more or fewer
    pieces than planned is invoiced as it was done. Cancelled moves are
    not invoiced.
+-  New option **Indemnity Value** in the "Default Price Unit" of the
+   fiscal operation. A document made with such an operation carries the
+   **indemnity value** of the item (from the product form,
+   ``haix_stock``) instead of its cost. Items without an indemnity value
+   keep the cost. Set it on the rental shipping and return operations
+   only, so other shipments are not affected.
 
 **Table of contents**
 

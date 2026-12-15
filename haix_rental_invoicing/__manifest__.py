@@ -12,5 +12,6 @@
     "depends": [
         "sale_rental",
         "l10n_br_stock_account",
+        "haix_stock",
     ],
 }

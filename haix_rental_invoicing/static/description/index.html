@@ -385,6 +385,12 @@ copied from the outgoing move.</li>
 matching fiscal quantity), so a delivery or return with more or fewer
 pieces than planned is invoiced as it was done. Cancelled moves are
 not invoiced.</li>
+<li>New option <strong>Indemnity Value</strong> in the “Default Price Unit” of the
+fiscal operation. A document made with such an operation carries the
+<strong>indemnity value</strong> of the item (from the product form,
+<tt class="docutils literal">haix_stock</tt>) instead of its cost. Items without an indemnity value
+keep the cost. Set it on the rental shipping and return operations
+only, so other shipments are not affected.</li>
 </ul>
 <p><strong>Table of contents</strong></p>
 <div class="contents local topic" id="contents">

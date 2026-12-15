@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="view_order_form" model="ir.ui.view">
+        <field name="name">sale.order.form - haix_sale_kit_project</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form" />
+        <field name="arch" type="xml">
+            <xpath
+                expr="//field[@name='order_line']/list/field[@name='product_uom_qty']"
+                position="before"
+            >
+                <field name="haix_kit_product_id" column_invisible="True" />
+                <field
+                    name="haix_bom_id"
+                    optional="show"
+                    readonly="state not in ('draft', 'sent')"
+                    options="{'no_create': True}"
+                />
+                <button
+                    name="action_haix_create_project_bom"
+                    type="object"
+                    icon="fa-sitemap"
+                    title="Create Project Composition"
+                    invisible="state not in ('draft', 'sent')"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>

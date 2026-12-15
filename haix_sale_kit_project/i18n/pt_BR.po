@@ -1,0 +1,106 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* haix_sale_kit_project
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-13 06:07+0000\n"
+"PO-Revision-Date: 2026-12-13 06:07+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+#. module: haix_sale_kit_project
+#. odoo-python
+#: code:addons/haix_sale_kit_project/models/sale_order_line.py:0
+msgid "%(product)s has no kit to copy."
+msgstr "%(product)s não tem kit para copiar."
+
+#. module: haix_sale_kit_project
+#: model:ir.model,name:haix_sale_kit_project.model_mrp_bom
+msgid "Bill of Material"
+msgstr "Lista de Materiais"
+
+#. module: haix_sale_kit_project
+#: model_terms:ir.ui.view,arch_db:haix_sale_kit_project.view_order_form
+msgid "Create Project Composition"
+msgstr "Criar Composição do Projeto"
+
+#. module: haix_sale_kit_project
+#: model_terms:ir.ui.view,arch_db:haix_sale_kit_project.view_mrp_bom_filter
+msgid "Default Compositions"
+msgstr "Composições Padrão"
+
+#. module: haix_sale_kit_project
+#: model:ir.model.fields,field_description:haix_sale_kit_project.field_sale_order_line__haix_kit_product_id
+msgid "Haix Kit Product"
+msgstr "Produto do Kit"
+
+#. module: haix_sale_kit_project
+#: model:ir.model.fields,help:haix_sale_kit_project.field_sale_order_line__haix_bom_id
+msgid ""
+"Kit used for this line instead of the default one: the fixed components plus"
+" the ones the Projects team defined for the job."
+msgstr ""
+"Kit usado nesta linha no lugar do padrão: os componentes fixos mais os que o time de Projetos definiu para a obra."
+
+#. module: haix_sale_kit_project
+#: model:ir.model,name:haix_sale_kit_project.model_procurement_group
+msgid "Procurement Group"
+msgstr "Grupo de Aquisição"
+
+#. module: haix_sale_kit_project
+#: model:ir.model.fields,field_description:haix_sale_kit_project.field_sale_order_line__haix_bom_id
+msgid "Project Composition"
+msgstr "Composição do Projeto"
+
+#. module: haix_sale_kit_project
+#: model_terms:ir.ui.view,arch_db:haix_sale_kit_project.view_mrp_bom_filter
+msgid "Project Compositions"
+msgstr "Composições de Projeto"
+
+#. module: haix_sale_kit_project
+#: model:ir.model.fields,field_description:haix_sale_kit_project.field_mrp_bom__haix_sale_line_id
+msgid "Project Sale Line"
+msgstr "Linha do Pedido do Projeto"
+
+#. module: haix_sale_kit_project
+#: model:ir.model.fields,field_description:haix_sale_kit_project.field_mrp_bom__haix_order_id
+msgid "Project Sale Order"
+msgstr "Pedido do Projeto"
+
+#. module: haix_sale_kit_project
+#: model:ir.model.fields,help:haix_sale_kit_project.field_mrp_bom__haix_sale_line_id
+msgid "Sale line this kit composition was made for."
+msgstr "Linha do pedido para a qual esta composição do kit foi feita."
+
+#. module: haix_sale_kit_project
+#: model:ir.model,name:haix_sale_kit_project.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Linha do Pedido de Venda"
+
+#. module: haix_sale_kit_project
+#. odoo-python
+#: code:addons/haix_sale_kit_project/models/sale_order_line.py:0
+msgid "The composition is defined before confirming the order."
+msgstr "A composição é definida antes de confirmar o pedido."
+
+#. module: haix_sale_kit_project
+#: model:ir.model.fields,help:haix_sale_kit_project.field_sale_order_line__haix_kit_product_id
+msgid ""
+"The product that goes to the customer: the rented product on a rental line, "
+"the product itself otherwise."
+msgstr ""
+"O produto que vai ao cliente: o produto locado numa linha de locação, senão o próprio produto."
+
+#. module: haix_sale_kit_project
+#. odoo-python
+#: code:addons/haix_sale_kit_project/models/sale_order_line.py:0
+msgid "The project composition %(bom)s is not a kit of %(product)s."
+msgstr "A composição do projeto %(bom)s não é um kit de %(product)s."

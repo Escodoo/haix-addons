@@ -40,14 +40,15 @@ o processo de locação e faturamento da Haix:
 Usage
 =====
 
-No Pedido de Venda, preencha o novo grupo "Contract and Invoicing":
+No Pedido de Venda:
 
-- Anexe o contrato assinado e, opcionalmente, o contrato no modelo
-  próprio do cliente.
-- Selecione o Contratante quando for diferente do cliente de
-  faturamento.
-- Escolha o Tipo de Faturamento (Antecipado/Medição) e, para faturamento
-  antecipado, a Data de Corte que orientará o ciclo de cobrança.
+- Selecione o Contratante (logo abaixo do Cliente) quando for diferente
+  do cliente de faturamento.
+- Escolha o Tipo de Faturamento (Adiantado/Medição, logo abaixo da
+  Distribuição Analítica) e, para faturamento adiantado, a Data de Corte
+  (acima da Data do Pedido) que orientará o ciclo de cobrança.
+- Na aba "Outras informações", logo abaixo de "Acompanhamento", anexe o
+  Contrato Assinado e, opcionalmente, o Contrato Modelo do Cliente.
 
 A confirmação do pedido (botão "Confirm") é bloqueada enquanto o campo
 Contrato Assinado estiver vazio.

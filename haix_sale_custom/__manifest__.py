@@ -13,6 +13,7 @@
     "depends": [
         "sale",
         "sale_rental",
+        "sale_analytic",
         "stock_analytic",
         "stock_picking_analytic",
         "base_partner_company_group",

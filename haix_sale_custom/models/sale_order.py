@@ -11,31 +11,35 @@ class SaleOrder(models.Model):
     _inherit = "sale.order"
 
     signed_contract = fields.Binary(
+        string="Contrato Assinado",
         attachment=True,
     )
     signed_contract_filename = fields.Char(
-        string="File Name (Signed Contract)",
+        string="Nome do Arquivo (Contrato Assinado)",
     )
     customer_contract = fields.Binary(
-        string="Customer Model Contract",
+        string="Contrato Modelo do Cliente",
         attachment=True,
     )
     customer_contract_filename = fields.Char(
-        string="File Name (Customer Model Contract)",
+        string="Nome do Arquivo (Contrato Modelo do Cliente)",
     )
     contractor_id = fields.Many2one(
         comodel_name="res.partner",
-        string="Contractor",
-        help="Person or company responsible for the negotiation, "
-        "when different from the invoicing customer.",
+        string="Contratante",
+        help="Pessoa ou empresa responsável pela negociação, quando "
+        "diferente do cliente de faturamento.",
     )
     cutoff_date = fields.Date(
-        help="Order anniversary date that drives the recurring " "billing generation.",
+        string="Data de Corte",
+        help="Data de aniversário do pedido que orienta a geração "
+        "recorrente de faturamento.",
     )
     invoicing_type = fields.Selection(
+        string="Tipo de Faturamento",
         selection=[
-            ("advance", "Advance"),
-            ("measurement", "Measurement"),
+            ("advance", "Adiantado"),
+            ("measurement", "Medição"),
         ],
     )
 
@@ -44,8 +48,8 @@ class SaleOrder(models.Model):
             if not order.signed_contract:
                 raise UserError(
                     _(
-                        "You cannot confirm order %(name)s without "
-                        "attaching the Signed Contract.",
+                        "Não é possível confirmar o pedido %(name)s sem "
+                        "anexar o Contrato Assinado.",
                         name=order.name,
                     )
                 )

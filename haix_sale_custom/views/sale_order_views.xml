@@ -5,11 +5,17 @@
         <field name="model">sale.order</field>
         <field name="inherit_id" ref="sale.view_order_form" />
         <field name="arch" type="xml">
-            <field name="payment_term_id" position="after">
-                <group string="Contract and Invoicing">
-                    <field name="contractor_id" />
-                    <field name="invoicing_type" />
-                    <field name="cutoff_date" />
+            <field name="partner_id" position="after">
+                <field name="contractor_id" />
+            </field>
+            <field name="analytic_distribution" position="after">
+                <field name="invoicing_type" />
+            </field>
+            <field name="validity_date" position="before">
+                <field name="cutoff_date" />
+            </field>
+            <group name="sale_reporting" position="after">
+                <group string="Contratos">
                     <field name="signed_contract" filename="signed_contract_filename" />
                     <field name="signed_contract_filename" invisible="1" />
                     <field
@@ -18,7 +24,7 @@
                     />
                     <field name="customer_contract_filename" invisible="1" />
                 </group>
-            </field>
+            </group>
         </field>
     </record>
 

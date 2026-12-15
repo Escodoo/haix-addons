@@ -14,7 +14,7 @@
                 <field name="haix_unique_number" />
             </xpath>
             <xpath expr="//page[@name='general_information']" position="after">
-                <page string="Rental (Haix)" name="haix_rental">
+                <page string="Rental" name="haix_rental">
                     <group>
                         <group string="Classification">
                             <field name="haix_asset_type" />

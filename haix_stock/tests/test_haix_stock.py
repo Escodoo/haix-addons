@@ -170,3 +170,44 @@ class TestHaixStock(TransactionCase):
         self.assertEqual(str(picking.scheduled_date), "2050-12-31 12:00:00")
         with self.assertRaises(AccessError):
             as_user.origin = "Outro"
+
+    def test_return_slip(self):
+        group = self.env["procurement.group"].create({"name": "Ficha Teste"})
+        self._move(self.frame, 40, self.stock, self.rental_out, group)
+        self._move(self.frame, 10, self.rental_out, self.stock, group)
+        self.env["stock.quant"]._update_available_quantity(
+            self.frame, self.rental_out, 30
+        )
+        picking = self.env["stock.picking"].create(
+            {
+                "partner_id": self.partner.id,
+                "picking_type_id": self.warehouse.in_type_id.id,
+                "location_id": self.rental_out.id,
+                "location_dest_id": self.stock.id,
+                "group_id": group.id,
+                "move_ids": [
+                    Command.create(
+                        {
+                            "name": self.frame.name,
+                            "product_id": self.frame.id,
+                            "product_uom_qty": 12,
+                            "product_uom": self.frame.uom_id.id,
+                            "location_id": self.rental_out.id,
+                            "location_dest_id": self.stock.id,
+                            "group_id": group.id,
+                        }
+                    )
+                ],
+            }
+        )
+        self.assertTrue(picking.haix_is_rental_return)
+        self.assertFalse(picking.haix_is_rental_delivery)
+        groups = picking._haix_slip_groups()
+        self.assertEqual(len(groups), 1)
+        self.assertFalse(groups[0]["kit"])
+        # 40 delivered, 10 already back: 30 still rented
+        self.assertEqual(groups[0]["lines"][0]["rented_qty"], 30)
+        html = self.env["ir.actions.report"]._render_qweb_html(
+            "haix_stock.report_return_slip", picking.ids
+        )[0]
+        self.assertIn(b"Quadro", html)

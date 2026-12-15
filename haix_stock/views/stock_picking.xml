@@ -14,10 +14,21 @@
                     string="Print Return Slip"
                     invisible="not haix_is_rental_return"
                 />
+                <button
+                    name="action_haix_print_picking_slip"
+                    type="object"
+                    string="Print Picking Slip"
+                    invisible="not haix_is_rental_delivery"
+                />
             </header>
             <field name="origin" position="before">
                 <field name="haix_is_rental_return" invisible="1" />
+                <field name="haix_is_rental_delivery" invisible="1" />
                 <field name="haix_analytic_account_id" />
+                <field
+                    name="haix_engineering_rework"
+                    invisible="not haix_is_rental_delivery"
+                />
             </field>
         </field>
     </record>
@@ -42,6 +53,11 @@
                 <field name="haix_analytic_account_id" />
             </field>
             <filter name="available" position="before">
+                <filter
+                    string="Engineering Rework"
+                    name="haix_engineering_rework"
+                    domain="[('haix_engineering_rework', '=', True)]"
+                />
                 <filter
                     string="Rental Returns"
                     name="haix_rental_return"

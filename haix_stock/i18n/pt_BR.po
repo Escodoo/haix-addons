@@ -6,10 +6,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-17 22:04+0000\n"
+"POT-Creation-Date: 2026-12-12 15:10+0000\n"
 "PO-Revision-Date: 2026-11-17 22:04+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
@@ -21,41 +22,102 @@ msgid "'Romaneio de devolucao - %s' % (object.name or '').replace('/', '_')"
 msgstr "'Romaneio de devolucao - %s' % (object.name or '').replace('/', '_')"
 
 #. module: haix_stock
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+#: model:ir.actions.report,print_report_name:haix_stock.action_report_picking_slip
+msgid "'Romaneio de separacao - %s' % (object.name or '').replace('/', '_')"
+msgstr "'Romaneio de separacao - %s' % (object.name or '').replace('/', '_')"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_header
 msgid ""
 "<br/>\n"
-"                        <strong>Order:</strong>"
+"                <strong>Address:</strong>"
 msgstr ""
 "<br/>\n"
-"                        <strong>Pedido:</strong>"
+"                <strong>Endereço:</strong>"
 
 #. module: haix_stock
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_header
 msgid ""
 "<br/>\n"
-"                        <strong>Pickup address:</strong>"
+"                <strong>Contact phone:</strong>"
 msgstr ""
 "<br/>\n"
-"                        <strong>Endereço de retirada:</strong>"
+"                <strong>Fone contato:</strong>"
 
 #. module: haix_stock
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_header
 msgid ""
 "<br/>\n"
-"                        <strong>Scheduled pickup:</strong>"
+"                <strong>Contact:</strong>"
 msgstr ""
 "<br/>\n"
-"                        <strong>Retirada programada:</strong>"
+"                <strong>Contato:</strong>"
 
 #. module: haix_stock
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
-msgid "<strong>Customer:</strong>"
-msgstr "<strong>Cliente:</strong>"
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_header
+msgid ""
+"<br/>\n"
+"                <strong>Customer:</strong>"
+msgstr ""
+"<br/>\n"
+"                <strong>Cliente:</strong>"
 
 #. module: haix_stock
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
-msgid "<strong>Lease sheet:</strong>"
-msgstr "<strong>Ficha:</strong>"
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_header
+msgid ""
+"<br/>\n"
+"                <strong>Order:</strong>"
+msgstr ""
+"<br/>\n"
+"                <strong>Pedido:</strong>"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_header
+msgid ""
+"<br/>\n"
+"                <strong>Phone:</strong>"
+msgstr ""
+"<br/>\n"
+"                <strong>Fone:</strong>"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_header
+msgid ""
+"<br/>\n"
+"                <strong>Tax ID:</strong>"
+msgstr ""
+"<br/>\n"
+"                <strong>CNPJ:</strong>"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_header
+msgid "<strong>Lease sheet</strong>"
+msgstr "<strong>Ficha</strong>"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_footer
+msgid "<strong>Notes:</strong>"
+msgstr "<strong>Observações:</strong>"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_header
+msgid "<strong>Salesperson:</strong>"
+msgstr "<strong>Vendedor:</strong>"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_header
+msgid "<strong>Scheduled date:</strong>"
+msgstr "<strong>Data prevista:</strong>"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_header
+msgid "<strong>Voucher</strong>"
+msgstr "<strong>Comprovante</strong>"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_picking_slip_document
+msgid "Already at site"
+msgstr "Já na obra"
 
 #. module: haix_stock
 #: model:ir.model.fields.selection,name:haix_stock.selection__product_template__haix_asset_type__assembly_supply
@@ -90,19 +152,60 @@ msgid "Charge Missing Items"
 msgstr "Cobrar Itens Faltantes"
 
 #. module: haix_stock
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
-msgid "Checked"
-msgstr "Conferido"
-
-#. module: haix_stock
 #: model_terms:ir.ui.view,arch_db:haix_stock.product_template_form_view
 msgid "Classification"
 msgstr "Classificação"
 
 #. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.view_sale_order_logistics_search
+msgid "Customer"
+msgstr "Cliente"
+
+#. module: haix_stock
 #: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
-msgid "Expected"
-msgstr "Previsto"
+msgid "Damaged"
+msgstr "Danificado"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_picking_slip_document
+msgid "Delivery site:"
+msgstr "Local de entrega:"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+msgid "Dirty"
+msgstr "Sujo"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_picking_slip_document
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+msgid "Equipment"
+msgstr "Equipamentos"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_picking_slip_document
+msgid "Equipment Picking Slip"
+msgstr "Romaneio de Separação de Equipamentos"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+msgid "Equipment Return Slip"
+msgstr "Romaneio para Devolução de Equipamentos"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_picking_slip_document
+msgid "From"
+msgstr "Local"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.view_sale_order_logistics_search
+msgid "Group By"
+msgstr "Agrupar por"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.view_sale_order_logistics_search
+msgid "In Approval"
+msgstr "Em Aprovação"
 
 #. module: haix_stock
 #: model:ir.model.fields,field_description:haix_stock.field_product_product__haix_qty_inspection
@@ -158,14 +261,24 @@ msgid "Lease Sheet"
 msgstr "Ficha"
 
 #. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_picking_slip_document
+msgid "Loaded"
+msgstr "Conf. carregamento"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_header
+msgid "Logo"
+msgstr "Logo"
+
+#. module: haix_stock
 #: model:ir.model.fields,field_description:haix_stock.field_stock_warehouse__haix_maintenance_location_id
 msgid "Maintenance Location"
 msgstr "Local de Manutenção"
 
 #. module: haix_stock
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
-msgid "Notes"
-msgstr "Observações"
+#: model_terms:ir.actions.act_window,help:haix_stock.action_sale_order_logistics
+msgid "No quotation waiting for approval"
+msgstr "Nenhuma cotação aguardando aprovação"
 
 #. module: haix_stock
 #: model:ir.model.fields,help:haix_stock.field_product_product__haix_unique_number
@@ -178,13 +291,39 @@ msgstr ""
 "que o nome ou a referência interna mudem."
 
 #. module: haix_stock
+#: model:ir.actions.act_window,name:haix_stock.action_sale_order_logistics
+#: model:ir.ui.menu,name:haix_stock.menu_sale_order_logistics
+msgid "Orders Awaiting Approval"
+msgstr "Pedidos Aguardando Aprovação"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_picking_slip_document
+msgid "Picked"
+msgstr "Conf. separação"
+
+#. module: haix_stock
+#: model:ir.actions.report,name:haix_stock.action_report_picking_slip
+msgid "Picking Slip"
+msgstr "Romaneio de Separação"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+msgid "Pickup site:"
+msgstr "Local de retirada:"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.view_picking_form
+msgid "Print Picking Slip"
+msgstr "Imprimir Romaneio de Separação"
+
+#. module: haix_stock
 #: model_terms:ir.ui.view,arch_db:haix_stock.view_picking_form
 msgid "Print Return Slip"
 msgstr "Imprimir Romaneio de Devolução"
 
 #. module: haix_stock
 #: model:ir.model,name:haix_stock.model_product_template
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+#: model_terms:ir.ui.view,arch_db:haix_stock.view_sale_order_logistics_search
 msgid "Product"
 msgstr "Produto"
 
@@ -194,9 +333,39 @@ msgid "Product Variant"
 msgstr "Variante do Produto"
 
 #. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+msgid "Qty picked up by driver"
+msgstr "Qtd retirada motorista"
+
+#. module: haix_stock
+#: model_terms:ir.actions.act_window,help:haix_stock.action_sale_order_logistics
+msgid ""
+"Quotations show up here before they are confirmed, so the picking can be "
+"planned in advance."
+msgstr ""
+"As cotações aparecem aqui antes da confirmação, para planejar a separação "
+"com antecedência."
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.view_sale_order_logistics_search
+msgid "Rejected"
+msgstr "Rejeitados"
+
+#. module: haix_stock
 #: model_terms:ir.ui.view,arch_db:haix_stock.product_template_form_view
-msgid "Rental (Haix)"
-msgstr "Locação (Haix)"
+msgid "Rental"
+msgstr "Locação"
+
+#. module: haix_stock
+#: model:ir.model.fields,field_description:haix_stock.field_stock_picking__haix_is_rental_delivery
+msgid "Rental Delivery"
+msgstr "Entrega de Locação"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.view_sale_order_logistics_form
+#: model_terms:ir.ui.view,arch_db:haix_stock.view_sale_order_logistics_list
+msgid "Rental End"
+msgstr "Fim da Locação"
 
 #. module: haix_stock
 #: model:ir.model.fields.selection,name:haix_stock.selection__product_template__haix_asset_type__rental_equipment
@@ -216,6 +385,18 @@ msgid "Rental Returns"
 msgstr "Devoluções de Locação"
 
 #. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.view_sale_order_logistics_form
+#: model_terms:ir.ui.view,arch_db:haix_stock.view_sale_order_logistics_list
+#: model_terms:ir.ui.view,arch_db:haix_stock.view_sale_order_logistics_search
+msgid "Rental Start"
+msgstr "Início da Locação"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+msgid "Rented"
+msgstr "Locado"
+
+#. module: haix_stock
 #: model:ir.model.fields,field_description:haix_stock.field_product_product__haix_requires_inspection
 #: model:ir.model.fields,field_description:haix_stock.field_product_template__haix_requires_inspection
 msgid "Requires Inspection"
@@ -223,7 +404,6 @@ msgstr "Exige Inspeção"
 
 #. module: haix_stock
 #: model:ir.actions.report,name:haix_stock.action_report_return_slip
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
 msgid "Return Slip"
 msgstr "Romaneio de Devolução"
 
@@ -251,14 +431,19 @@ msgstr ""
 " ao estoque."
 
 #. module: haix_stock
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
-msgid "Serial"
-msgstr "Série"
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_product
+msgid "Serial:"
+msgstr "Série:"
 
 #. module: haix_stock
 #: model:ir.model,name:haix_stock.model_stock_move
 msgid "Stock Move"
 msgstr "Movimento de Estoque"
+
+#. module: haix_stock
+#: model:ir.model,name:haix_stock.model_stock_rule
+msgid "Stock Rule"
+msgstr "Regra de Estoque"
 
 #. module: haix_stock
 #: model:ir.model.fields,field_description:haix_stock.field_product_product__haix_supplier_value
@@ -282,6 +467,16 @@ msgstr ""
 "devolução programada."
 
 #. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_picking_slip_document
+msgid "To pick"
+msgstr "Separar"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+msgid "To pick up"
+msgstr "Retirar"
+
+#. module: haix_stock
 #: model:ir.model,name:haix_stock.model_stock_picking
 msgid "Transfer"
 msgstr "Transferência"
@@ -290,11 +485,6 @@ msgstr "Transferência"
 #: model_terms:ir.ui.view,arch_db:haix_stock.product_template_form_view
 msgid "Unavailable"
 msgstr "Indisponível"
-
-#. module: haix_stock
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
-msgid "Unique No."
-msgstr "Nº Único"
 
 #. module: haix_stock
 #: model:ir.model.fields,field_description:haix_stock.field_product_product__haix_unique_number
@@ -344,22 +534,55 @@ msgstr ""
 "indisponível até ser liberado."
 
 #. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+msgid "Yard check"
+msgstr "Conf. pátio"
+
+#. module: haix_stock
 #. odoo-python
 #: code:addons/haix_stock/models/stock_picking.py:0
 msgid "You can only change the scheduled date of the rental returns."
 msgstr "Você só pode alterar a data programada das devoluções de locação."
 
 #. module: haix_stock
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_footer
 msgid "______________________________<br/>Customer"
 msgstr "______________________________<br/>Cliente"
 
 #. module: haix_stock
-#: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_footer
 msgid "______________________________<br/>Driver"
 msgstr "______________________________<br/>Motorista"
 
 #. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_footer
+msgid "______________________________<br/>Yard check"
+msgstr "______________________________<br/>Conferência no pátio"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_slip_footer
+msgid "kg"
+msgstr "kg"
+
+#. module: haix_stock
+#: model_terms:ir.ui.view,arch_db:haix_stock.report_picking_slip_document
 #: model_terms:ir.ui.view,arch_db:haix_stock.report_return_slip_document
-msgid "______________________________<br/>Receiving check"
-msgstr "______________________________<br/>Conferência no recebimento"
+msgid "x"
+msgstr "x"
+
+#. module: haix_stock
+#: model:ir.model.fields,field_description:haix_stock.field_stock_picking__haix_engineering_rework
+#: model_terms:ir.ui.view,arch_db:haix_stock.view_picking_internal_search
+msgid "Engineering Rework"
+msgstr "Retrabalho de Engenharia"
+
+#. module: haix_stock
+#: model:ir.model.fields,help:haix_stock.field_stock_picking__haix_engineering_rework
+msgid ""
+"Extra shipment sent because of an engineering mistake in a closed package. "
+"It is shown on the lease sheet but must not be charged to the customer "
+"(measurement and invoicing of the sheet ignore it)."
+msgstr ""
+"Remessa extra enviada por falha da engenharia num pacote fechado. Aparece na "
+"ficha, mas não pode ser cobrada do cliente (a medição e o faturamento da ficha "
+"a ignoram)."

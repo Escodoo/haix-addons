@@ -12,6 +12,7 @@
     "depends": [
         "sale_rental",
         "stock_analytic",
+        "sale_tier_validation",
     ],
     "data": [
         "security/haix_stock_security.xml",
@@ -22,6 +23,7 @@
         "views/stock_warehouse.xml",
         "views/stock_picking.xml",
         "views/sale_order.xml",
+        "views/sale_order_logistics.xml",
         "report/return_slip.xml",
     ],
     "post_init_hook": "post_init_hook",

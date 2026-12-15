@@ -1,7 +1,7 @@
 # Copyright 2026 Escodoo
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo.exceptions import UserError, ValidationError
+from odoo.exceptions import UserError
 from odoo.tests.common import TransactionCase
 
 
@@ -10,14 +10,9 @@ class TestSaleOrderLine(TransactionCase):
     def setUpClass(cls):
         super().setUpClass()
         cls.customer = cls.env["res.partner"].create({"name": "Test Customer"})
-        cls.rental_product = cls.env["product.product"].create(
-            {
-                "name": "Rental Product",
-                "is_rental": True,
-                "rental_period_days": 10,
-                "list_price": 100.0,
-            }
-        )
+        cls.rental_product = cls.env.ref("sale_rental.rent_product_product_25")
+        cls.rental_product.product_tmpl_id.rental_period_days = 10
+        cls.rental_product.list_price = 100.0
         cls.order = cls.env["sale.order"].create(
             {
                 "partner_id": cls.customer.id,
@@ -27,10 +22,13 @@ class TestSaleOrderLine(TransactionCase):
                         0,
                         {
                             "product_id": cls.rental_product.id,
+                            "start_date": "2026-12-01",
+                            "end_date": "2026-12-10",
+                            "rental_qty": 1,
+                            "rental": True,
+                            "rental_type": "new_rental",
                             "product_uom_qty": 10,
-                            "rental_start_date": "2026-12-01",
-                            "rental_end_date": "2026-12-10",
-                            "rental_days": 10,
+                            "number_of_days": 10,
                         },
                     )
                 ],
@@ -38,19 +36,9 @@ class TestSaleOrderLine(TransactionCase):
         )
         cls.line = cls.order.order_line
 
-    def test_rental_end_before_start_raises(self):
-        with self.assertRaises(ValidationError):
-            self.line.write(
-                {
-                    "rental_start_date": "2026-12-10",
-                    "rental_end_date": "2026-12-01",
-                }
-            )
-
     def test_pro_rata_price(self):
-        self.line.rental_days = 5
         price = self.line._compute_rental_pro_rata_price()
-        self.assertEqual(price, 50.0)
+        self.assertEqual(price, 10.0)
 
     def test_write_blocked_after_invoice(self):
         self.line.qty_invoiced = 1

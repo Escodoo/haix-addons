@@ -21,4 +21,21 @@
             </field>
         </field>
     </record>
+
+    <record id="view_order_form_haix_sale_custom_lines" model="ir.ui.view">
+        <field name="name">sale.order.form.haix.sale.custom.lines</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form" />
+        <field name="arch" type="xml">
+            <xpath
+                expr="//field[@name='order_line']/form//field[@name='price_unit']"
+                position="after"
+            >
+                <field name="rental_start_date" invisible="not product_id" />
+                <field name="rental_end_date" invisible="not product_id" />
+                <field name="rental_days" invisible="not product_id" />
+                <field name="execution_date" invisible="not product_id" />
+            </xpath>
+        </field>
+    </record>
 </odoo>

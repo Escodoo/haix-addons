@@ -12,7 +12,7 @@
     "website": "https://github.com/Escodoo/haix-addons",
     "depends": [
         "sale",
-        "sale_stock",
+        "sale_rental",
         "stock_analytic",
         "stock_picking_analytic",
         "base_partner_company_group",
@@ -22,7 +22,6 @@
         "data/ir_cron_data.xml",
         "views/sale_order_views.xml",
         "views/product_template_views.xml",
-        "report/sale_order_report_templates.xml",
     ],
     "installable": True,
 }

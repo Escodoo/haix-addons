@@ -66,28 +66,35 @@ class SaleOrder(models.Model):
 
     def _generate_rental_cycle_lines(self, today):
         self.ensure_one()
-        rental_lines = self.order_line.filtered(
-            lambda line: line.product_id.is_rental and line.rental_end_date
+        rentals = self.env["sale.rental"].search(
+            [
+                ("start_order_id", "=", self.id),
+                ("state", "in", ("ordered", "out")),
+                ("end_date", "<=", today),
+            ]
         )
-        for line in rental_lines:
+        for rental in rentals:
             has_successor = any(
-                other.rental_start_date == line.rental_end_date + relativedelta(days=1)
-                for other in rental_lines
-                if other.product_id == line.product_id
+                extension.start_date == rental.end_date + relativedelta(days=1)
+                for extension in rental.extension_order_line_ids
             )
-            if line.rental_end_date > today or has_successor:
+            if has_successor:
                 continue
-            new_start = line.rental_end_date + relativedelta(days=1)
+            new_start = rental.end_date + relativedelta(days=1)
             new_end = self.cutoff_date
             while new_end < new_start:
                 new_end += relativedelta(months=1)
             new_days = (new_end - new_start).days + 1
-            new_line = line.copy(
+            new_line = self.env["sale.order.line"].create(
                 {
-                    "rental_start_date": new_start,
-                    "rental_end_date": new_end,
-                    "rental_days": new_days,
-                    "product_uom_qty": new_days,
+                    "order_id": self.id,
+                    "product_id": rental.rental_product_id.id,
+                    "rental_type": "rental_extension",
+                    "extension_rental_id": rental.id,
+                    "rental_qty": rental.rental_qty,
+                    "start_date": new_start,
+                    "end_date": new_end,
+                    "product_uom_qty": new_days * rental.rental_qty,
                 }
             )
             new_line.price_unit = new_line._compute_rental_pro_rata_price()

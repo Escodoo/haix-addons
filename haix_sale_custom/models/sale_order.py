@@ -1,7 +1,9 @@
 # Copyright 2026 Escodoo
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import _, fields, models
+from dateutil.relativedelta import relativedelta
+
+from odoo import _, api, fields, models
 from odoo.exceptions import UserError
 
 
@@ -48,3 +50,44 @@ class SaleOrder(models.Model):
                     )
                 )
         return super().action_confirm()
+
+    @api.model
+    def _cron_generate_rental_cycle_lines(self):
+        today = fields.Date.context_today(self)
+        orders = self.search(
+            [
+                ("state", "=", "sale"),
+                ("invoicing_type", "=", "advance"),
+                ("cutoff_date", "!=", False),
+            ]
+        )
+        for order in orders:
+            order._generate_rental_cycle_lines(today)
+
+    def _generate_rental_cycle_lines(self, today):
+        self.ensure_one()
+        rental_lines = self.order_line.filtered(
+            lambda line: line.product_id.is_rental and line.rental_end_date
+        )
+        for line in rental_lines:
+            has_successor = any(
+                other.rental_start_date == line.rental_end_date + relativedelta(days=1)
+                for other in rental_lines
+                if other.product_id == line.product_id
+            )
+            if line.rental_end_date > today or has_successor:
+                continue
+            new_start = line.rental_end_date + relativedelta(days=1)
+            new_end = self.cutoff_date
+            while new_end < new_start:
+                new_end += relativedelta(months=1)
+            new_days = (new_end - new_start).days + 1
+            new_line = line.copy(
+                {
+                    "rental_start_date": new_start,
+                    "rental_end_date": new_end,
+                    "rental_days": new_days,
+                    "product_uom_qty": new_days,
+                }
+            )
+            new_line.price_unit = new_line._compute_rental_pro_rata_price()

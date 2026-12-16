@@ -23,6 +23,19 @@ class StockInvoiceOnshipping(models.TransientModel):
                 return "out_refund"
         return super()._get_invoice_type()
 
+    def _create_invoice(self, invoice_values):
+        # A shipment or a return of rented equipment has no receivable. The
+        # payment mode of the customer (a CNAB boleto that adds the invoice to
+        # a payment order) would make the posting fail.
+        invoice = super()._create_invoice(invoice_values)
+        if (
+            "payment_mode_id" in invoice._fields
+            and invoice.payment_mode_id
+            and not any(invoice.invoice_line_ids.cfop_id.mapped("finance_move"))
+        ):
+            invoice.payment_mode_id = False
+        return invoice
+
     def _group_moves(self, moves):
         # A move cancelled at validation (nothing shipped or returned) must not
         # be invoiced.

@@ -203,3 +203,24 @@ class TestRentalInvoicing(TransactionCase):
         delivery, _back = self._rental_order(delivered=2)
         invoice = self._invoice(delivery)
         self.assertEqual(invoice.invoice_line_ids.price_unit, 100.0)
+
+    def test_no_payment_mode_without_receivable(self):
+        # a customer paying by CNAB boleto: the shipment NF has no receivable,
+        # so it must not carry the payment mode (posting would fail)
+        if "customer_payment_mode_id" not in self.partner._fields:
+            self.skipTest("account_payment_partner not installed")
+        self._setup_invoicing()
+        method = self.env["account.payment.method"].search(
+            [("payment_type", "=", "inbound")], limit=1
+        )
+        self.partner.customer_payment_mode_id = self.env["account.payment.mode"].create(
+            {
+                "name": "Boleto Teste",
+                "payment_method_id": method.id,
+                "bank_account_link": "variable",
+            }
+        )
+        delivery, _back = self._rental_order(delivered=2)
+        invoice = self._invoice(delivery)
+        self.assertTrue(invoice)
+        self.assertFalse(invoice.payment_mode_id)

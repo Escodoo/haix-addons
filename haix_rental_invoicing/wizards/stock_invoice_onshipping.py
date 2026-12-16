@@ -47,6 +47,17 @@ class StockInvoiceOnshipping(models.TransientModel):
         # so a delivery with more or less than planned (an extra counterweight,
         # a missing guardrail) would be invoiced with the planned quantity.
         values = super()._get_invoice_line_values(moves, invoice_values, invoice)
+        if not values.get("analytic_distribution"):
+            # stock_picking_invoicing does not carry the analytic account to
+            # the invoice line, so the lease sheet of the order (kept on the
+            # move by stock_analytic) had to be typed again on every shipping
+            # and return invoice.
+            move = fields.first(moves)
+            distribution = (
+                move.analytic_distribution or move.sale_line_id.analytic_distribution
+            )
+            if distribution:
+                values["analytic_distribution"] = distribution
         if not moves or any(move.state != "done" for move in moves):
             return values
         done = sum(moves.mapped("quantity"))

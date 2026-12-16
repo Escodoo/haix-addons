@@ -43,6 +43,9 @@ Brazilian fiscal documents for rental deliveries and returns
    ``haix_stock``) instead of its cost. Items without an indemnity value
    keep the cost. Set it on the rental shipping and return operations
    only, so other shipments are not affected.
+-  The invoice line takes the analytic distribution of the move (the
+   lease sheet of the rental order, ``stock_analytic``), so it does not
+   have to be typed again on the shipping and return invoices.
 
 **Table of contents**
 

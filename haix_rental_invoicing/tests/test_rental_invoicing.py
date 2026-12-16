@@ -57,7 +57,7 @@ class TestRentalInvoicing(TransactionCase):
             }
         )
 
-    def _rental_order(self, delivered=2):
+    def _rental_order(self, delivered=2, analytic=None):
         order = self.env["sale.order"].create(
             {
                 "partner_id": self.partner.id,
@@ -73,6 +73,7 @@ class TestRentalInvoicing(TransactionCase):
                             "start_date": date(2026, 12, 1),
                             "end_date": date(2026, 12, 10),
                             "product_uom_qty": 20,
+                            "analytic_distribution": analytic or False,
                         },
                     )
                 ],
@@ -224,3 +225,30 @@ class TestRentalInvoicing(TransactionCase):
         invoice = self._invoice(delivery)
         self.assertTrue(invoice)
         self.assertFalse(invoice.payment_mode_id)
+
+    def test_invoice_analytic_from_order(self):
+        # the lease sheet of the order goes to the shipping and the return
+        # invoices, without being typed again
+        self._setup_invoicing()
+        self.return_operation.with_company(
+            self.env.company
+        ).journal_id = self.delivery_operation.with_company(self.env.company).journal_id
+        plan = self.env["account.analytic.plan"].create({"name": "Ficha Teste"})
+        sheet = self.env["account.analytic.account"].create(
+            {"name": "Ficha 050999", "plan_id": plan.id}
+        )
+        delivery, back = self._rental_order(
+            delivered=2, analytic={str(sheet.id): 100.0}
+        )
+        invoice = self._invoice(delivery)
+        self.assertEqual(
+            invoice.invoice_line_ids.analytic_distribution, {str(sheet.id): 100.0}
+        )
+        back.action_assign()
+        back.move_ids.quantity = 2
+        back.move_ids.picked = True
+        back.button_validate()
+        refund = self._invoice(back)
+        self.assertEqual(
+            refund.invoice_line_ids.analytic_distribution, {str(sheet.id): 100.0}
+        )

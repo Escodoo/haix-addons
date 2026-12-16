@@ -26,6 +26,13 @@ class StockPicking(models.Model):
         "package. It is shown on the lease sheet but must not be charged to "
         "the customer (measurement and invoicing of the sheet ignore it).",
     )
+    haix_order_locked = fields.Boolean(
+        string="Order Locked for Shipping",
+        copy=False,
+        help="Set when the logistics prints the picking slip. From then on only "
+        "inventory users may change the sale order, so the slip in the hands "
+        "of the checker does not go out of date.",
+    )
     haix_is_rental_delivery = fields.Boolean(
         string="Rental Delivery",
         compute="_compute_haix_is_rental_return",
@@ -77,7 +84,12 @@ class StockPicking(models.Model):
         return self.env.ref("haix_stock.action_report_return_slip").report_action(self)
 
     def action_haix_print_picking_slip(self):
+        self.filtered(lambda picking: picking.sale_id).haix_order_locked = True
         return self.env.ref("haix_stock.action_report_picking_slip").report_action(self)
+
+    def action_haix_unlock_order(self):
+        self.haix_order_locked = False
+        return True
 
     def _haix_rented_quantities(self):
         """Quantity of each product at the customer for this picking's

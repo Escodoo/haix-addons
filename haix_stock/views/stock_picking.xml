@@ -20,11 +20,24 @@
                     string="Print Picking Slip"
                     invisible="not haix_is_rental_delivery"
                 />
+                <button
+                    name="action_haix_unlock_order"
+                    type="object"
+                    string="Unlock Order"
+                    invisible="not haix_order_locked"
+                    groups="stock.group_stock_user"
+                    confirm="Sales will be able to change the order again. The printed picking slip may go out of date."
+                />
             </header>
             <field name="origin" position="before">
                 <field name="haix_is_rental_return" invisible="1" />
                 <field name="haix_is_rental_delivery" invisible="1" />
                 <field name="haix_analytic_account_id" />
+                <field
+                    name="haix_order_locked"
+                    readonly="1"
+                    invisible="not haix_order_locked"
+                />
                 <field
                     name="haix_engineering_rework"
                     invisible="not haix_is_rental_delivery"

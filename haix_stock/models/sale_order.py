@@ -3,9 +3,18 @@
 
 from collections import defaultdict
 
-from odoo import fields, models
+from odoo import api, fields, models
 from odoo.exceptions import UserError
 from odoo.tools import float_compare
+
+# Order fields that change what the warehouse has to pick or where it goes.
+LOCKED_ORDER_FIELDS = {
+    "partner_id",
+    "partner_shipping_id",
+    "warehouse_id",
+    "commitment_date",
+    "order_line",
+}
 
 
 class SaleOrderLine(models.Model):
@@ -17,6 +26,20 @@ class SaleOrderLine(models.Model):
         readonly=True,
         copy=False,
     )
+
+    @api.model_create_multi
+    def create(self, vals_list):
+        lines = super().create(vals_list)
+        lines.order_id._haix_check_logistics_lock()
+        return lines
+
+    def write(self, vals):
+        self.order_id._haix_check_logistics_lock()
+        return super().write(vals)
+
+    def unlink(self):
+        self.order_id._haix_check_logistics_lock()
+        return super().unlink()
 
     def _prepare_procurement_values(self, group_id=False):
         values = super()._prepare_procurement_values(group_id=group_id)
@@ -37,6 +60,41 @@ class SaleOrderLine(models.Model):
 
 class SaleOrder(models.Model):
     _inherit = "sale.order"
+
+    haix_logistics_locked = fields.Boolean(
+        string="Locked by Logistics",
+        compute="_compute_haix_logistics_locked",
+    )
+
+    @api.depends("picking_ids.haix_order_locked", "picking_ids.state")
+    def _compute_haix_logistics_locked(self):
+        for order in self:
+            order.haix_logistics_locked = any(
+                picking.haix_order_locked and picking.state not in ("done", "cancel")
+                for picking in order.picking_ids
+            )
+
+    def _haix_check_logistics_lock(self):
+        """Once the logistics printed the picking slip, only inventory users
+        may change the order until the delivery is done: a change made by
+        sales would not reach the slip already in the hands of the checker."""
+        if self.env.su or self.env.user.has_group("stock.group_stock_user"):
+            return
+        locked = self.filtered("haix_logistics_locked")
+        if locked:
+            raise UserError(
+                self.env._(
+                    "The order %(orders)s is being shipped: the picking slip was "
+                    "already printed and only the logistics can change it. Ask "
+                    "the logistics to unlock it in the delivery.",
+                    orders=", ".join(locked.mapped("name")),
+                )
+            )
+
+    def write(self, vals):
+        if LOCKED_ORDER_FIELDS & set(vals):
+            self._haix_check_logistics_lock()
+        return super().write(vals)
 
     def _haix_missing_rental_quantities(self):
         """Quantity of each rented product still at the customer with no

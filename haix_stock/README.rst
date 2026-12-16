@@ -42,8 +42,13 @@ Stock and rental logistics customizations for Haix, on top of
    rented kit (e.g. the swing stage) is printed with its components
    below it. The return slip has the columns picked up by the driver, to
    pick up, rented (still at the customer), yard check, damaged and
-   dirty; the picking slip has the source location and the picked and
-   loaded checks.
+   dirty; the picking slip has the product code, description, quantity,
+   source location and one blank column for the checker.
+-  **Order locked for shipping**: printing the picking slip locks the
+   sale order. Until the delivery is done, only inventory users may
+   change its lines, customer, delivery address, warehouse or delivery
+   date, and the order shows a red banner. The logistics may unlock it
+   in the delivery ("Unlock Order").
 -  **Missing items**: "Charge Missing Items" on the sale order adds an
    indemnity line for each rented item that went to the customer and did
    not come back, at its indemnity value.

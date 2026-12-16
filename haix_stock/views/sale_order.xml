@@ -16,6 +16,17 @@
                     groups="sales_team.group_sale_salesman"
                 />
             </button>
+            <sheet position="before">
+                <field name="haix_logistics_locked" invisible="1" />
+                <div
+                    class="alert alert-danger mb-0 text-center"
+                    role="alert"
+                    invisible="not haix_logistics_locked"
+                >
+                    <strong
+                >Order being shipped:</strong> the picking slip was printed. Only the logistics can change this order.
+                </div>
+            </sheet>
         </field>
     </record>
 </odoo>

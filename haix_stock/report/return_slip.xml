@@ -219,29 +219,41 @@
                 <table class="table table-sm table-bordered" style="font-size: 0.85em;">
                     <thead class="table-dark">
                         <tr>
-                            <th class="text-center" style="width: 8%;">To pick</th>
-                            <th class="text-center" style="width: 18%;">From</th>
-                            <th class="text-center" style="width: 9%;">Picked</th>
-                            <th class="text-center" style="width: 9%;">Loaded</th>
-                            <th
-                                class="text-center"
-                                style="width: 9%;"
-                            >Already at site</th>
-                            <th class="text-center">Equipment</th>
+                            <th class="text-center" style="width: 12%;">Code</th>
+                            <th class="text-center">Description</th>
+                            <th class="text-center" style="width: 9%;">Qty</th>
+                            <th class="text-center" style="width: 18%;">Location</th>
+                            <th class="text-center" style="width: 10%;">Check</th>
                         </tr>
                     </thead>
                     <tbody>
                         <t t-foreach="o._haix_slip_groups()" t-as="group">
                             <tr t-if="group['kit']" class="table-secondary">
-                                <td colspan="5" />
+                                <td
+                                    t-out="group['kit'].default_code or group['kit'].haix_unique_number or ''"
+                                />
                                 <td>
-                                    <strong>
-                                        <t t-out="'%g' % group['kit_qty']" /> x
-                                        <span t-field="group['kit'].name" />
-                                    </strong>
+                                    <strong t-field="group['kit'].name" />
                                 </td>
+                                <td class="text-center">
+                                    <strong t-out="'%g' % group['kit_qty']" />
+                                </td>
+                                <td colspan="2" />
                             </tr>
                             <tr t-foreach="group['lines']" t-as="line">
+                                <t t-set="product" t-value="line['move'].product_id" />
+                                <td
+                                    t-out="product.default_code or product.haix_unique_number or ''"
+                                />
+                                <td t-att-class="group['kit'] and 'ps-4' or ''">
+                                    <span t-field="product.name" />
+                                    <t t-if="line['lots']">
+                                        <br />
+                                        <small>Serial: <t
+                                            t-out="', '.join(line['lots'].mapped('name'))"
+                                        /></small>
+                                    </t>
+                                </td>
                                 <td class="text-center">
                                     <t t-out="'%g' % line['move'].product_uom_qty" />
                                 </td>
@@ -251,15 +263,6 @@
                                     />
                                 </td>
                                 <td />
-                                <td />
-                                <td class="text-center">
-                                    <t
-                                        t-out="line['rented_qty'] and '%g' % line['rented_qty'] or ''"
-                                    />
-                                </td>
-                                <td t-att-class="group['kit'] and 'ps-4' or ''">
-                                    <t t-call="haix_stock.report_slip_product" />
-                                </td>
                             </tr>
                         </t>
                     </tbody>

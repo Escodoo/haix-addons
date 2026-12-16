@@ -2,7 +2,7 @@
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 
 from odoo import Command
-from odoo.exceptions import AccessError
+from odoo.exceptions import AccessError, UserError
 from odoo.tests import TransactionCase, tagged
 
 
@@ -211,3 +211,76 @@ class TestHaixStock(TransactionCase):
             "haix_stock.report_return_slip", picking.ids
         )[0]
         self.assertIn(b"Quadro", html)
+
+    def test_picking_slip_columns(self):
+        self.frame.default_code = "QT-200"
+        picking = self.env["stock.picking"].create(
+            {
+                "partner_id": self.partner.id,
+                "picking_type_id": self.warehouse.out_type_id.id,
+                "location_id": self.stock.id,
+                "location_dest_id": self.rental_out.id,
+                "move_ids": [
+                    Command.create(
+                        {
+                            "name": self.frame.name,
+                            "product_id": self.frame.id,
+                            "product_uom_qty": 40,
+                            "product_uom": self.frame.uom_id.id,
+                            "location_id": self.stock.id,
+                            "location_dest_id": self.rental_out.id,
+                        }
+                    )
+                ],
+            }
+        )
+        html = self.env["ir.actions.report"]._render_qweb_html(
+            "haix_stock.report_picking_slip", picking.ids
+        )[0]
+        self.assertIn(b"QT-200", html)
+        self.assertIn(b"Quadro", html)
+        self.assertIn(b"Check", html)
+        self.assertNotIn(b">Loaded<", html)
+        self.assertNotIn(b">Already at site<", html)
+
+    def test_order_locked_after_picking_slip(self):
+        salesman = self.env["res.users"].create(
+            {
+                "name": "Projetos",
+                "login": "projetos_haix_test",
+                "email": "projetos@example.com",
+                "groups_id": [
+                    Command.set([self.env.ref("sales_team.group_sale_salesman").id])
+                ],
+            }
+        )
+        order = self.env["sale.order"].create(
+            {
+                "partner_id": self.partner.id,
+                "warehouse_id": self.warehouse.id,
+                "user_id": salesman.id,
+                "order_line": [
+                    Command.create({"product_id": self.frame.id, "product_uom_qty": 40})
+                ],
+            }
+        )
+        order.action_confirm()
+        delivery = order.picking_ids
+        line = order.order_line.with_user(salesman)
+        # before the slip is printed, sales still changes the order
+        line.product_uom_qty = 42
+        delivery.action_haix_print_picking_slip()
+        self.assertTrue(delivery.haix_order_locked)
+        self.assertTrue(order.haix_logistics_locked)
+        with self.assertRaises(UserError):
+            line.product_uom_qty = 45
+        with self.assertRaises(UserError):
+            order.with_user(salesman).write(
+                {"order_line": [Command.create({"product_id": self.screw.id})]}
+            )
+        # the logistics changes it, and may unlock it for sales
+        order.order_line.product_uom_qty = 45
+        delivery.action_haix_unlock_order()
+        self.assertFalse(order.haix_logistics_locked)
+        line.product_uom_qty = 46
+        self.assertEqual(order.order_line.product_uom_qty, 46)

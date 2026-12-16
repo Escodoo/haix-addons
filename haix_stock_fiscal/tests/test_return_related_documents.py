@@ -71,3 +71,72 @@ class TestReturnRelatedDocuments(TransactionCase):
             {"move_type": "out_refund", "partner_id": self.partner.id}
         )
         self.assertFalse(invoice._get_return_origin_documents())
+
+    def _chained_pickings(self):
+        stock = (
+            self.env["stock.warehouse"]
+            .search([("company_id", "=", self.env.company.id)], limit=1)
+            .lot_stock_id
+        )
+        site = self.env["stock.location"].create(
+            {"name": "Obra", "usage": "internal", "location_id": stock.location_id.id}
+        )
+        product = self.env["product.product"].create(
+            {"name": "Equipamento", "is_storable": True}
+        )
+        picking_type = self.env.ref("stock.picking_type_internal")
+
+        def picking(source, destination, origin_moves=None):
+            return self.env["stock.picking"].create(
+                {
+                    "picking_type_id": picking_type.id,
+                    "location_id": source.id,
+                    "location_dest_id": destination.id,
+                    "move_ids": [
+                        (
+                            0,
+                            0,
+                            {
+                                "name": product.name,
+                                "product_id": product.id,
+                                "product_uom_qty": 1,
+                                "product_uom": product.uom_id.id,
+                                "location_id": source.id,
+                                "location_dest_id": destination.id,
+                                "move_orig_ids": [
+                                    (6, 0, origin_moves.ids if origin_moves else [])
+                                ],
+                            },
+                        )
+                    ],
+                }
+            )
+
+        shipment = picking(stock, site)
+        return shipment, picking(site, stock, shipment.move_ids)
+
+    def test_chained_return_finds_the_shipment(self):
+        # the rental return is made by a push rule: it is chained to the
+        # shipment (move_orig_ids), not linked by origin_returned_move_id
+        shipment, back = self._chained_pickings()
+        shipment_invoice = self.env["account.move"].create(
+            {
+                "move_type": "out_invoice",
+                "partner_id": self.partner.id,
+                "document_type_id": self.nfe.id,
+                "fiscal_operation_id": self.env.ref(
+                    "l10n_br_fiscal.fo_simples_remessa"
+                ).id,
+                "picking_ids": [(6, 0, shipment.ids)],
+            }
+        )
+        shipment_invoice.state = "posted"
+        invoice = self._return_invoice()
+        invoice.picking_ids = back
+        self.assertEqual(
+            invoice._get_return_origin_documents(),
+            shipment_invoice.fiscal_document_id,
+        )
+        # an invoice that is not a return does not follow the chain
+        invoice.move_type = "out_invoice"
+        self.assertFalse(invoice._get_return_origin_documents())

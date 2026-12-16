@@ -4,6 +4,7 @@
 from odoo import _, models
 
 INVALID_EDOC_STATES = ("cancelada", "denegada", "inutilizada")
+REFUND_ORIGIN_TYPES = {"out_refund": "out_invoice", "in_refund": "in_invoice"}
 
 
 class AccountMove(models.Model):
@@ -12,8 +13,20 @@ class AccountMove(models.Model):
     def _get_return_origin_documents(self):
         """Fiscal documents of the shipments returned by this invoice pickings."""
         self.ensure_one()
-        origin_moves = self.picking_ids.move_ids.origin_returned_move_id
-        origin_invoices = origin_moves.picking_id.invoice_ids.filtered(
+        moves = self.picking_ids.move_ids
+        origin_invoices = moves.origin_returned_move_id.picking_id.invoice_ids
+        origin_type = REFUND_ORIGIN_TYPES.get(self.move_type)
+        if origin_type:
+            # A return made by a push rule (the rental return, from the customer
+            # site back to the warehouse) is not linked to the shipment by
+            # origin_returned_move_id, only chained to it.
+            chained = moves.move_orig_ids.filtered(
+                lambda move: move.location_dest_id in moves.location_id
+            )
+            origin_invoices |= chained.picking_id.invoice_ids.filtered(
+                lambda inv: inv.move_type == origin_type
+            )
+        origin_invoices = origin_invoices.filtered(
             lambda inv: inv.state == "posted" and inv != self
         )
         return origin_invoices.fiscal_document_id

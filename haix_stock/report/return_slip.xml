@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="action_report_return_slip" model="ir.actions.report">
+        <field name="name">Return Slip</field>
+        <field name="model">stock.picking</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">haix_stock.report_return_slip</field>
+        <field name="report_file">haix_stock.report_return_slip</field>
+        <field
+            name="print_report_name"
+        >'Romaneio de devolucao - %s' % (object.name or '').replace('/', '_')</field>
+        <field name="binding_model_id" ref="stock.model_stock_picking" />
+        <field name="binding_type">report</field>
+    </record>
+
+    <record id="action_report_picking_slip" model="ir.actions.report">
+        <field name="name">Picking Slip</field>
+        <field name="model">stock.picking</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">haix_stock.report_picking_slip</field>
+        <field name="report_file">haix_stock.report_picking_slip</field>
+        <field
+            name="print_report_name"
+        >'Romaneio de separacao - %s' % (object.name or '').replace('/', '_')</field>
+        <field name="binding_model_id" ref="stock.model_stock_picking" />
+        <field name="binding_type">report</field>
+    </record>
+
+    <!-- Header shared by both slips, in the layout of the paper slip used by
+         Haix: document and lease sheet numbers on the right, customer and
+         site data below the title. -->
+    <template id="report_slip_header">
+        <t t-set="customer" t-value="o.partner_id.commercial_partner_id" />
+        <t t-set="order" t-value="o.sale_id" />
+        <table class="table table-sm table-borderless mb-1">
+            <tr>
+                <td style="width: 20%;">
+                    <img
+                        t-if="o.company_id.logo"
+                        t-att-src="image_data_uri(o.company_id.logo)"
+                        style="max-height: 70px;"
+                        alt="Logo"
+                    />
+                </td>
+                <td class="text-center" style="width: 55%;">
+                    <strong t-field="o.company_id.name" />
+                    <div
+                        t-field="o.company_id.partner_id"
+                        t-options="{'widget': 'contact', 'fields': ['address', 'phone'], 'no_marker': True}"
+                    />
+                </td>
+                <td class="text-center border" style="width: 25%;">
+                    <strong>Voucher</strong>
+                    <div t-field="o.name" />
+                    <strong>Lease sheet</strong>
+                    <div t-field="o.haix_analytic_account_id" />
+                </td>
+            </tr>
+        </table>
+        <h4
+            class="text-center text-uppercase p-1"
+            style="background-color: #212529; color: #ffffff;"
+            t-out="title"
+        />
+        <div class="row mb-2" style="font-size: 0.9em;">
+            <div class="col-7">
+                <strong>Scheduled date:</strong>
+                <span t-field="o.scheduled_date" />
+                <br />
+                <strong>Customer:</strong>
+                <span t-field="customer.name" />
+                <br />
+                <strong>Address:</strong>
+                <span
+                    t-field="o.partner_id.commercial_partner_id"
+                    t-options="{'widget': 'contact', 'fields': ['address'], 'no_marker': True, 'no_tag_br': True}"
+                />
+                <br />
+                <strong>Tax ID:</strong>
+                <span t-field="customer.vat" />
+                <br />
+                <strong t-out="site_label" />
+                <span
+                    t-field="o.partner_id"
+                    t-options="{'widget': 'contact', 'fields': ['address'], 'no_marker': True, 'no_tag_br': True}"
+                />
+                <br />
+                <strong>Contact:</strong>
+                <span t-field="o.partner_id.name" />
+            </div>
+            <div class="col-5">
+                <strong>Salesperson:</strong>
+                <span t-field="order.user_id" />
+                <br />
+                <strong>Order:</strong>
+                <span t-field="o.origin" />
+                <br />
+                <strong>Phone:</strong>
+                <span t-field="customer.phone" />
+                <br />
+                <strong>Contact phone:</strong>
+                <span t-out="o.partner_id.phone or o.partner_id.mobile" />
+            </div>
+        </div>
+    </template>
+
+    <template id="report_slip_product">
+        <t t-if="line['move'].product_id.haix_unique_number">
+            [<span t-field="line['move'].product_id.haix_unique_number" />]
+        </t>
+        <span t-field="line['move'].product_id.name" />
+        <t t-if="line['lots']">
+            <br />
+            <small>Serial: <t t-out="', '.join(line['lots'].mapped('name'))" /></small>
+        </t>
+    </template>
+
+    <template id="report_slip_footer">
+        <p class="mt-2" style="font-size: 0.9em;">
+            <strong>Notes:</strong>
+            <span t-field="o.note" />
+            <t t-set="weight" t-value="o._haix_slip_weight()" />
+            <t t-if="weight">
+                / <t t-out="'%.2f' % weight" /> kg
+            </t>
+        </p>
+        <div class="row mt-5">
+            <div class="col-4 text-center">
+                ______________________________<br />Driver
+            </div>
+            <div class="col-4 text-center">
+                ______________________________<br />Customer
+            </div>
+            <div class="col-4 text-center">
+                ______________________________<br />Yard check
+            </div>
+        </div>
+    </template>
+
+    <template id="report_return_slip_document">
+        <t t-call="web.basic_layout">
+            <t
+                t-set="o"
+                t-value="o.with_context(lang=o.partner_id.lang or o.env.lang)"
+            />
+            <div class="page">
+                <t t-set="title">Equipment Return Slip</t>
+                <t t-set="site_label">Pickup site:</t>
+                <t t-call="haix_stock.report_slip_header" />
+                <table class="table table-sm table-bordered" style="font-size: 0.85em;">
+                    <thead class="table-dark">
+                        <tr>
+                            <th
+                                class="text-center"
+                                style="width: 9%;"
+                            >Qty picked up by driver</th>
+                            <th class="text-center" style="width: 8%;">To pick up</th>
+                            <th class="text-center" style="width: 8%;">Rented</th>
+                            <th class="text-center" style="width: 9%;">Yard check</th>
+                            <th class="text-center" style="width: 9%;">Damaged</th>
+                            <th class="text-center" style="width: 7%;">Dirty</th>
+                            <th class="text-center">Equipment</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <t t-foreach="o._haix_slip_groups()" t-as="group">
+                            <tr t-if="group['kit']" class="table-secondary">
+                                <td colspan="6" />
+                                <td>
+                                    <strong>
+                                        <t t-out="'%g' % group['kit_qty']" /> x
+                                        <span t-field="group['kit'].name" />
+                                    </strong>
+                                </td>
+                            </tr>
+                            <tr t-foreach="group['lines']" t-as="line">
+                                <td />
+                                <td class="text-center">
+                                    <t t-out="'%g' % line['move'].product_uom_qty" />
+                                </td>
+                                <td class="text-center">
+                                    <t t-out="'%g' % line['rented_qty']" />
+                                </td>
+                                <td />
+                                <td />
+                                <td />
+                                <td t-att-class="group['kit'] and 'ps-4' or ''">
+                                    <t t-call="haix_stock.report_slip_product" />
+                                </td>
+                            </tr>
+                        </t>
+                    </tbody>
+                </table>
+                <t t-call="haix_stock.report_slip_footer" />
+            </div>
+        </t>
+    </template>
+
+    <template id="report_return_slip">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="haix_stock.report_return_slip_document" />
+            </t>
+        </t>
+    </template>
+
+    <template id="report_picking_slip_document">
+        <t t-call="web.basic_layout">
+            <t
+                t-set="o"
+                t-value="o.with_context(lang=o.partner_id.lang or o.env.lang)"
+            />
+            <div class="page">
+                <t t-set="title">Equipment Picking Slip</t>
+                <t t-set="site_label">Delivery site:</t>
+                <t t-call="haix_stock.report_slip_header" />
+                <table class="table table-sm table-bordered" style="font-size: 0.85em;">
+                    <thead class="table-dark">
+                        <tr>
+                            <th class="text-center" style="width: 12%;">Code</th>
+                            <th class="text-center">Description</th>
+                            <th class="text-center" style="width: 9%;">Qty</th>
+                            <th class="text-center" style="width: 18%;">Location</th>
+                            <th class="text-center" style="width: 10%;">Check</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <t t-foreach="o._haix_slip_groups()" t-as="group">
+                            <tr t-if="group['kit']" class="table-secondary">
+                                <td
+                                    t-out="group['kit'].default_code or group['kit'].haix_unique_number or ''"
+                                />
+                                <td>
+                                    <strong t-field="group['kit'].name" />
+                                </td>
+                                <td class="text-center">
+                                    <strong t-out="'%g' % group['kit_qty']" />
+                                </td>
+                                <td colspan="2" />
+                            </tr>
+                            <tr t-foreach="group['lines']" t-as="line">
+                                <t t-set="product" t-value="line['move'].product_id" />
+                                <td
+                                    t-out="product.default_code or product.haix_unique_number or ''"
+                                />
+                                <td t-att-class="group['kit'] and 'ps-4' or ''">
+                                    <span t-field="product.name" />
+                                    <t t-if="line['lots']">
+                                        <br />
+                                        <small>Serial: <t
+                                            t-out="', '.join(line['lots'].mapped('name'))"
+                                        /></small>
+                                    </t>
+                                </td>
+                                <td class="text-center">
+                                    <t t-out="'%g' % line['move'].product_uom_qty" />
+                                </td>
+                                <td>
+                                    <t
+                                        t-out="', '.join(line['move'].move_line_ids.location_id.mapped('name')) or line['move'].location_id.name"
+                                    />
+                                </td>
+                                <td />
+                            </tr>
+                        </t>
+                    </tbody>
+                </table>
+                <t t-call="haix_stock.report_slip_footer" />
+            </div>
+        </t>
+    </template>
+
+    <template id="report_picking_slip">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="haix_stock.report_picking_slip_document" />
+            </t>
+        </t>
+    </template>
+</odoo>

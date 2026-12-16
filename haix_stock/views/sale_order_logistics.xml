@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <!-- Logistics view of the quotations still waiting for approval, so the
+         warehouse can plan the picking before the order is confirmed. Stock
+         users already read sale.order through sale_stock. -->
+    <record id="view_sale_order_logistics_list" model="ir.ui.view">
+        <field name="name">sale.order.logistics.list.haix</field>
+        <field name="model">sale.order</field>
+        <field name="priority">100</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0" default_order="default_start_date, id">
+                <field name="name" />
+                <field name="partner_id" />
+                <field name="partner_shipping_id" optional="show" />
+                <field name="default_start_date" string="Rental Start" />
+                <field name="default_end_date" string="Rental End" optional="show" />
+                <field name="commitment_date" optional="hide" />
+                <field name="user_id" optional="show" widget="many2one_avatar_user" />
+                <field
+                    name="validation_status"
+                    widget="badge"
+                    decoration-warning="validation_status in ('waiting', 'pending')"
+                    decoration-danger="validation_status == 'rejected'"
+                    decoration-success="validation_status == 'validated'"
+                />
+                <field name="state" widget="badge" optional="hide" />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_sale_order_logistics_form" model="ir.ui.view">
+        <field name="name">sale.order.logistics.form.haix</field>
+        <field name="model">sale.order</field>
+        <field name="priority">100</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0" delete="0">
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" readonly="1" />
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="partner_id" readonly="1" />
+                            <field name="partner_shipping_id" readonly="1" />
+                            <field name="user_id" readonly="1" />
+                        </group>
+                        <group>
+                            <field
+                                name="default_start_date"
+                                string="Rental Start"
+                                readonly="1"
+                            />
+                            <field
+                                name="default_end_date"
+                                string="Rental End"
+                                readonly="1"
+                            />
+                            <field name="commitment_date" readonly="1" />
+                            <field name="validation_status" readonly="1" />
+                        </group>
+                    </group>
+                    <field name="order_line" readonly="1">
+                        <list>
+                            <field name="product_id" />
+                            <field name="name" optional="hide" />
+                            <field name="product_uom_qty" />
+                            <field name="product_uom" groups="uom.group_uom" />
+                            <field
+                                name="analytic_distribution"
+                                widget="analytic_distribution"
+                                optional="show"
+                            />
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_sale_order_logistics_search" model="ir.ui.view">
+        <field name="name">sale.order.logistics.search.haix</field>
+        <field name="model">sale.order</field>
+        <field name="priority">100</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name" />
+                <field name="partner_id" />
+                <field
+                    name="order_line"
+                    string="Product"
+                    filter_domain="[('order_line.product_id', 'ilike', self)]"
+                />
+                <filter
+                    name="filter_in_approval"
+                    string="In Approval"
+                    domain="[('validation_status', 'in', ('waiting', 'pending'))]"
+                />
+                <filter
+                    name="filter_rejected"
+                    string="Rejected"
+                    domain="[('validation_status', '=', 'rejected')]"
+                />
+                <separator />
+                <filter
+                    name="filter_start_date"
+                    string="Rental Start"
+                    date="default_start_date"
+                />
+                <group expand="0" string="Group By">
+                    <filter
+                        name="group_start_date"
+                        string="Rental Start"
+                        context="{'group_by': 'default_start_date:week'}"
+                    />
+                    <filter
+                        name="group_partner"
+                        string="Customer"
+                        context="{'group_by': 'partner_id'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_sale_order_logistics" model="ir.actions.act_window">
+        <field name="name">Orders Awaiting Approval</field>
+        <field name="res_model">sale.order</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('state', 'in', ('draft', 'sent'))]</field>
+        <field name="context">{'create': False}</field>
+        <field name="search_view_id" ref="view_sale_order_logistics_search" />
+        <field
+            name="view_ids"
+            eval="[
+                Command.clear(),
+                Command.create({'view_mode': 'list', 'view_id': ref('view_sale_order_logistics_list')}),
+                Command.create({'view_mode': 'form', 'view_id': ref('view_sale_order_logistics_form')}),
+            ]"
+        />
+        <field name="help" type="html">
+            <p
+                class="o_view_nocontent_smiling_face"
+            >No quotation waiting for approval</p>
+            <p
+            >Quotations show up here before they are confirmed, so the picking can be planned in advance.</p>
+        </field>
+    </record>
+
+    <menuitem
+        id="menu_sale_order_logistics"
+        action="action_sale_order_logistics"
+        parent="stock.menu_stock_warehouse_mgmt"
+        groups="stock.group_stock_user"
+        sequence="2"
+    />
+</odoo>

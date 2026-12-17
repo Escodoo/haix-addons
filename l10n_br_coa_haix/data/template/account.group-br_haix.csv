@@ -1,0 +1,172 @@
+id,code_prefix_start,name,parent_id
+haix_group_1,1.,ATIVO,
+haix_group_1_1,1.1.,ATIVO CIRCULANTE,haix_group_1
+haix_group_1_1_1,1.1.1.,DISPONÍVEL,haix_group_1_1
+haix_group_1_1_1_01,1.1.1.01.,CAIXA,haix_group_1_1_1
+haix_group_1_1_1_02,1.1.1.02.,BANCOS CONTA MOVIMENTO,haix_group_1_1_1
+haix_group_1_1_1_03,1.1.1.03.,APLICAÇÕES FINANCEIRAS LIQUIDEZ IMEDIATA,haix_group_1_1_1
+haix_group_1_1_2,1.1.2.,CLIENTES,haix_group_1_1
+haix_group_1_1_2_01,1.1.2.01.,CLIENTES A RECEBER,haix_group_1_1_2
+haix_group_1_1_3,1.1.3.,OUTROS CRÉDITOS,haix_group_1_1
+haix_group_1_1_3_01,1.1.3.01.,ADIANTAMENTO FORNECEDORES,haix_group_1_1_3
+haix_group_1_1_3_02,1.1.3.02.,ADIANTAMENTO FUNCIONÁRIOS,haix_group_1_1_3
+haix_group_1_1_3_03,1.1.3.03.,ADIANTAMENTOS SÓCIOS,haix_group_1_1_3
+haix_group_1_1_3_04,1.1.3.04.,TRIBUTOS A RECUPERAR/COMPENSAR,haix_group_1_1_3
+haix_group_1_1_4,1.1.4.,ESTOQUE,haix_group_1_1
+haix_group_1_1_4_01,1.1.4.01.,MERCADORIAS PARA LOCAÇÃO,haix_group_1_1_4
+haix_group_1_1_5,1.1.5.,DESPESAS PAGAS ANTECIPADAMENTE,haix_group_1_1
+haix_group_1_1_5_01,1.1.5.01.,DESPESAS DE MESES SEGUINTES,haix_group_1_1_5
+haix_group_1_1_6,1.1.6.,OUTROS CRÉDITOS,haix_group_1_1
+haix_group_1_1_6_01,1.1.6.01.,OUTROS CRÉDITOS,haix_group_1_1_6
+haix_group_1_2,1.2.,ATIVO NÃO-CIRCULANTE,haix_group_1
+haix_group_1_2_1,1.2.1.,ATIVO REALIZÁVEL A LONGO PRAZO,haix_group_1_2
+haix_group_1_2_1_01,1.2.1.01.,CLIENTES A RECEBER LP,haix_group_1_2_1
+haix_group_1_2_1_02,1.2.1.02.,(-) PROVISÃO DEVEDORES DUVIDOSOS LP,haix_group_1_2_1
+haix_group_1_2_2,1.2.2.,OUTROS CRÉDITOS,haix_group_1_2
+haix_group_1_2_2_01,1.2.2.01.,OUTROS CRÉDITOS,haix_group_1_2_2
+haix_group_1_2_2_02,1.2.2.02.,"SÓCIOS, ADMINISTRADORES E PESSOAS LIGADAS",haix_group_1_2_2
+haix_group_1_2_3,1.2.3.,INVESTIMENTOS,haix_group_1_2
+haix_group_1_2_3_01,1.2.3.01.,CONTROLADAS E COLIGADAS - EQUIV. PATRIM.,haix_group_1_2_3
+haix_group_1_2_4,1.2.4.,IMOBILIZADO,haix_group_1_2
+haix_group_1_2_4_01,1.2.4.01.,EQUIPAMENTOS LOCAÇÃO,haix_group_1_2_4
+haix_group_1_2_4_02,1.2.4.02.,VEÍCULOS,haix_group_1_2_4
+haix_group_1_2_4_03,1.2.4.03.,OUTRAS IMOBILIZAÇÕES,haix_group_1_2_4
+haix_group_1_2_4_04,1.2.4.04.,IMOBILIZADO EM ANDAMENTO,haix_group_1_2_4
+haix_group_1_2_4_05,1.2.4.05.,(-) DEPRECIAÇÕES E AMORTIZAÇÕES ACUMULADAS,haix_group_1_2_4
+haix_group_2,2.,PASSIVO,
+haix_group_2_1,2.1.,PASSIVO CIRCULANTE,haix_group_2
+haix_group_2_1_1,2.1.1.,EMPRÉSTIMOS E FINANCIAMENTOS,haix_group_2_1
+haix_group_2_1_1_01,2.1.1.01.,CAPITAL DE GIRO,haix_group_2_1_1
+haix_group_2_1_1_02,2.1.1.02.,ANTECIPAÇÃO DE RECEBÍVEIS,haix_group_2_1_1
+haix_group_2_1_1_03,2.1.1.03.,CONTA GARANTIDA E CHEQUE ESPECIAL,haix_group_2_1_1
+haix_group_2_1_1_04,2.1.1.04.,OUTROS EMPRÉSTIMOS,haix_group_2_1_1
+haix_group_2_1_1_05,2.1.1.05.,CARTÕES DE CRÉDITO,haix_group_2_1_1
+haix_group_2_1_2,2.1.2.,FORNECEDORES,haix_group_2_1
+haix_group_2_1_2_01,2.1.2.01.,FORNECEDORES - A PAGAR,haix_group_2_1_2
+haix_group_2_1_3,2.1.3.,OBRIGAÇÕES TRIBUTÁRIAS,haix_group_2_1
+haix_group_2_1_3_01,2.1.3.01.,IMPOSTOS E CONTRIBUIÇÕES - A RECOLHER,haix_group_2_1_3
+haix_group_2_1_3_02,2.1.3.02.,IMPOSTOS E CONTRIBUIÇÕES PARCELADOS,haix_group_2_1_3
+haix_group_2_1_4,2.1.4.,OBRIGAÇÕES TRABALHISTAS E PREVIDENCIÁRIAS,haix_group_2_1
+haix_group_2_1_4_01,2.1.4.01.,OBRIGAÇÕES PESSOAL - A PAGAR,haix_group_2_1_4
+haix_group_2_1_4_02,2.1.4.02.,OBRIGAÇÕES SOCIAIS - A RECOLHER,haix_group_2_1_4
+haix_group_2_1_4_03,2.1.4.03.,ACORDOS TRABALHISTAS - A PAGAR,haix_group_2_1_4
+haix_group_2_1_4_04,2.1.4.04.,PROVISÕES FOLHA DE PAGAMENTO - A PAGAR,haix_group_2_1_4
+haix_group_2_1_5,2.1.5.,ADIANTAMENTOS,haix_group_2_1
+haix_group_2_1_5_01,2.1.5.01.,ADIANTAMENTO CLIENTES,haix_group_2_1_5
+haix_group_2_1_6,2.1.6.,OUTRAS OBRIGAÇÕES,haix_group_2_1
+haix_group_2_1_6_01,2.1.6.01.,OUTRAS CONTAS - A PAGAR,haix_group_2_1_6
+haix_group_2_1_7,2.1.7.,DIVIDENDOS E JUROS SOBRE CAPITAL PRÓPRIO,haix_group_2_1
+haix_group_2_1_7_01,2.1.7.01.,DIVIDENDOS A PAGAR,haix_group_2_1_7
+haix_group_2_1_7_02,2.1.7.02.,JUROS SOBRE CAPITAL PRÓPRIO A PAGAR,haix_group_2_1_7
+haix_group_2_2,2.2.,PASSIVO NÃO-CIRCULANTE,haix_group_2
+haix_group_2_2_1,2.2.1.,PASSIVO EXIGÍVEL A LONGO PRAZO,haix_group_2_2
+haix_group_2_2_1_01,2.2.1.01.,EMPRÉSTIMOS E FINANCIAMENTOS LP,haix_group_2_2_1
+haix_group_2_2_1_02,2.2.1.02.,OBRIGAÇÕES TRIBUTÁRIAS LP,haix_group_2_2_1
+haix_group_2_3,2.3.,PATRIMÔNIO LÍQUIDO,haix_group_2
+haix_group_2_3_1,2.3.1.,CAPITAL SOCIAL,haix_group_2_3
+haix_group_2_3_1_01,2.3.1.01.,CAPITAL SUBSCRITO,haix_group_2_3_1
+haix_group_2_3_1_02,2.3.1.02.,(-) CAPITAL A INTEGRALIZAR,haix_group_2_3_1
+haix_group_2_3_2,2.3.2.,RESERVAS,haix_group_2_3
+haix_group_2_3_2_01,2.3.2.01.,RESERVAS DE LUCROS,haix_group_2_3_2
+haix_group_2_3_3,2.3.3.,LUCROS OU PREJUÍZOS ACUMULADOS,haix_group_2_3
+haix_group_2_3_3_01,2.3.3.01.,LUCROS OU PREJUÍZOS ACUMULADOS,haix_group_2_3_3
+haix_group_3,3.,RECEITAS,
+haix_group_3_1,3.1.,RECEITA OPERACIONAL,haix_group_3
+haix_group_3_1_1,3.1.1.,RECEITA LOCAÇÃO E SERVIÇOS,haix_group_3_1
+haix_group_3_1_1_01,3.1.1.01.,RECEITA LOCAÇÃO,haix_group_3_1_1
+haix_group_3_1_1_02,3.1.1.02.,RECEITA SERVIÇOS,haix_group_3_1_1
+haix_group_3_1_2,3.1.2.,RECEITA VENDA ATIVOS,haix_group_3_1
+haix_group_3_1_2_01,3.1.2.01.,RECEITA VENDA ATIVO IMOBILIZADO,haix_group_3_1_2
+haix_group_3_1_3,3.1.3.,OUTRAS RECEITAS OPERACIONAIS,haix_group_3_1
+haix_group_3_1_3_01,3.1.3.01.,REVERSÃO DE PROVISÕES,haix_group_3_1_3
+haix_group_3_1_3_02,3.1.3.02.,EQUIVALÊNCIA PATRIMONIAL,haix_group_3_1_3
+haix_group_3_1_4,3.1.4.,(-) DEDUÇÕES DA RECEITA BRUTA,haix_group_3_1
+haix_group_3_1_4_01,3.1.4.01.,(-) CANCELAMENTOS E DEVOLUÇÕES,haix_group_3_1_4
+haix_group_3_1_4_02,3.1.4.02.,(-) DESCONTOS INCONDICIONAIS,haix_group_3_1_4
+haix_group_3_1_4_03,3.1.4.03.,(-) IMPOSTOS SOBRE VENDAS E SERVIÇOS,haix_group_3_1_4
+haix_group_4,4.,CUSTOS E DESPESAS,
+haix_group_4_1,4.1.,CUSTOS LOCAÇÃO,haix_group_4
+haix_group_4_1_1,4.1.1.,CUSTOS PESSOAL,haix_group_4_1
+haix_group_4_1_1_01,4.1.1.01.,CUSTOS PESSOAL,haix_group_4_1_1
+haix_group_4_1_2,4.1.2.,CUSTOS SUBCONTRATAÇÃO / SERVIÇOS TERCEIROS,haix_group_4_1
+haix_group_4_1_2_01,4.1.2.01.,CUSTOS SUBCONTRATAÇÃO / SERVIÇOS TERCEIROS,haix_group_4_1_2
+haix_group_4_1_3,4.1.3.,CUSTOS INSUMOS E SERVIÇOS,haix_group_4_1
+haix_group_4_1_3_01,4.1.3.01.,CUSTOS FERRAMENTAS,haix_group_4_1_3
+haix_group_4_1_3_02,4.1.3.02.,CUSTOS MANUTENÇÃO EQUIPAMENTOS,haix_group_4_1_3
+haix_group_4_1_3_03,4.1.3.03.,CUSTOS VEÍCULOS / FROTA,haix_group_4_1_3
+haix_group_4_1_3_04,4.1.3.04.,CUSTOS TECNOLOGIA,haix_group_4_1_3
+haix_group_4_1_3_05,4.1.3.05.,CUSTOS VIAGENS,haix_group_4_1_3
+haix_group_4_1_3_06,4.1.3.06.,CUSTOS LOGÍSTICA E FRETES,haix_group_4_1_3
+haix_group_4_1_3_07,4.1.3.07.,CUSTOS FRETES TERCEIROS,haix_group_4_1_3
+haix_group_4_1_3_08,4.1.3.08.,CUSTOS ART E PROJETOS,haix_group_4_1_3
+haix_group_4_1_3_09,4.1.3.09.,CUSTOS SEGURANÇA DO TRABALHO,haix_group_4_1_3
+haix_group_4_1_3_10,4.1.3.10.,CUSTOS SEGUROS EQUIPAMENTOS,haix_group_4_1_3
+haix_group_4_1_4,4.1.4.,CUSTOS SUBLOCAÇÃO EQUIPAMENTOS,haix_group_4_1
+haix_group_4_1_4_01,4.1.4.01.,CUSTOS SUBLOCAÇÃO EQUIPAMENTOS,haix_group_4_1_4
+haix_group_4_1_4_02,4.1.4.02.,CUSTOS INDENIZAÇÃO SUBLOCAÇÃO EQUIPAMENTOS,haix_group_4_1_4
+haix_group_4_1_5,4.1.5.,CUSTOS DEPRECIAÇÃO EQUIPAMENTOS,haix_group_4_1
+haix_group_4_1_5_01,4.1.5.01.,CUSTOS DEPRECIAÇÃO EQUIPAMENTOS,haix_group_4_1_5
+haix_group_4_1_6,4.1.6.,(-) DEDUÇÕES DE IMPOSTOS SOBRE CUSTOS,haix_group_4_1
+haix_group_4_1_6_01,4.1.6.01.,(-) DEDUÇÕES DE IMPOSTOS SOBRE CUSTOS,haix_group_4_1_6
+haix_group_4_2,4.2.,DESPESAS OPERACIONAIS,haix_group_4
+haix_group_4_2_1,4.2.1.,DESPESAS PESSOAL,haix_group_4_2
+haix_group_4_2_1_01,4.2.1.01.,DESPESAS FOLHA DE PAGAMENTO,haix_group_4_2_1
+haix_group_4_2_1_02,4.2.1.02.,DESPESAS PROVISÕES FOLHA DE PAGAMENTO,haix_group_4_2_1
+haix_group_4_2_1_03,4.2.1.03.,DESPESAS ENCARGOS SOCIAIS E TRABALHISTAS,haix_group_4_2_1
+haix_group_4_2_1_04,4.2.1.04.,DESPESAS BENEFÍCIOS,haix_group_4_2_1
+haix_group_4_2_1_05,4.2.1.05.,DESPESAS PROCESSOS TRABALHISTAS,haix_group_4_2_1
+haix_group_4_2_1_06,4.2.1.06.,OUTRAS DESPESAS PESSOAL,haix_group_4_2_1
+haix_group_4_2_2,4.2.2.,DESPESAS COMERCIAL / MARKETING,haix_group_4_2
+haix_group_4_2_2_01,4.2.2.01.,DESPESAS PESSOAL COMERCIAL/MARKETING,haix_group_4_2_2
+haix_group_4_2_2_02,4.2.2.02.,DESPESAS PESSOAL SERV. TERCEIROS COMERCIAL/MARKETING,haix_group_4_2_2
+haix_group_4_2_2_03,4.2.2.03.,DESPESAS VIAGENS COMERCIAL/MARKETING,haix_group_4_2_2
+haix_group_4_2_2_04,4.2.2.04.,DESPESAS VEÍCULOS COMERCIAL/MARKETING,haix_group_4_2_2
+haix_group_4_2_2_05,4.2.2.05.,OUTRAS DESPESAS COMERCIAL/MARKETING,haix_group_4_2_2
+haix_group_4_2_2_06,4.2.2.06.,DESPESAS MARKETING,haix_group_4_2_2
+haix_group_4_2_2_07,4.2.2.07.,DESPESAS TECNOLOGIA COMERCIAL/MARKETING,haix_group_4_2_2
+haix_group_4_2_3,4.2.3.,DESPESAS ADMINISTRATIVAS,haix_group_4_2
+haix_group_4_2_3_01,4.2.3.01.,DESPESAS PESSOAL CORPORATIVO,haix_group_4_2_3
+haix_group_4_2_3_02,4.2.3.02.,DESPESAS OCUPAÇÃO CORPORATIVO,haix_group_4_2_3
+haix_group_4_2_3_03,4.2.3.03.,DESPESAS TECNOLOGIA CORPORATIVO,haix_group_4_2_3
+haix_group_4_2_3_04,4.2.3.04.,DESPESAS TELECOM CORPORATIVO,haix_group_4_2_3
+haix_group_4_2_3_05,4.2.3.05.,DESPESAS SERVIÇOS TERCEIROS CORPORATIVO,haix_group_4_2_3
+haix_group_4_2_3_06,4.2.3.06.,DESPESAS GERAIS CORPORATIVO,haix_group_4_2_3
+haix_group_4_2_3_07,4.2.3.07.,DESPESAS VIAGENS CORPORATIVO,haix_group_4_2_3
+haix_group_4_2_3_08,4.2.3.08.,DESPESAS VEÍCULOS CORPORATIVO,haix_group_4_2_3
+haix_group_4_2_3_09,4.2.3.09.,DESPESAS RECURSOS HUMANOS,haix_group_4_2_3
+haix_group_4_2_3_10,4.2.3.10.,(-) DEDUÇÕES DE IMPOSTOS SOBRE DESPESAS,haix_group_4_2_3
+haix_group_4_2_3_11,4.2.3.11.,OUTRAS DESPESAS OPERACIONAIS,haix_group_4_2_3
+haix_group_5,5.,RESULTADO FINANCEIRO,
+haix_group_5_1,5.1.,RECEITAS FINANCEIRAS,haix_group_5
+haix_group_5_1_1,5.1.1.,"RECEITAS JUROS, MULTAS E DESCONTOS",haix_group_5_1
+haix_group_5_1_1_01,5.1.1.01.,JUROS E MULTAS RECEBIDOS,haix_group_5_1_1
+haix_group_5_1_2,5.1.2.,RECEITAS VARIAÇÕES CAMBIAIS E MONETÁRIAS,haix_group_5_1
+haix_group_5_1_2_01,5.1.2.01.,RECEITAS VARIAÇÕES CAMBIAIS E MONETÁRIAS,haix_group_5_1_2
+haix_group_5_2,5.2.,DESPESAS FINANCEIRAS,haix_group_5
+haix_group_5_2_1,5.2.1.,"DESPESAS JUROS, MULTAS E DESCONTOS",haix_group_5_2
+haix_group_5_2_1_01,5.2.1.01.,JUROS EMPRÉSTIMOS,haix_group_5_2_1
+haix_group_5_2_1_02,5.2.1.02.,JUROS E MULTAS FORNECEDORES,haix_group_5_2_1
+haix_group_5_2_1_03,5.2.1.03.,JUROS E MULTAS IMPOSTOS,haix_group_5_2_1
+haix_group_5_2_1_04,5.2.1.04.,DESCONTOS FINANCEIROS CONCEDIDOS,haix_group_5_2_1
+haix_group_5_2_1_05,5.2.1.05.,SEGUROS EMPRÉSTIMOS,haix_group_5_2_1
+haix_group_5_2_2,5.2.2.,DESPESAS VARIAÇÕES CAMBIAIS E MONETÁRIAS,haix_group_5_2
+haix_group_5_2_2_01,5.2.2.01.,DESPESAS VARIAÇÕES CAMBIAIS E MONETÁRIAS,haix_group_5_2_2
+haix_group_5_2_3,5.2.3.,"DESPESAS TARIFAS BANCÁRIAS, BOLETOS E CARTÕES",haix_group_5_2
+haix_group_5_2_3_01,5.2.3.01.,TARIFAS BANCÁRIAS,haix_group_5_2_3
+haix_group_5_2_3_02,5.2.3.02.,TARIFAS BOLETOS E CARTÕES,haix_group_5_2_3
+haix_group_6,6.,RESULTADO NÃO OPERACIONAL,
+haix_group_6_1,6.1.,RESULTADO NÃO OPERACIONAL,haix_group_6
+haix_group_6_1_1,6.1.1.,RESULTADO ATIVO IMOBILIZADO,haix_group_6_1
+haix_group_6_1_1_01,6.1.1.01.,VENDA ATIVO IMOBILIZADO,haix_group_6_1_1
+haix_group_6_1_1_02,6.1.1.02.,BAIXA ATIVO IMOBILIZADO,haix_group_6_1_1
+haix_group_6_1_2,6.1.2.,OUTROS RESULTADOS NÃO OPERACIONAIS,haix_group_6_1
+haix_group_6_1_2_01,6.1.2.01.,RECEITAS NÃO OPERACIONAIS,haix_group_6_1_2
+haix_group_7,7.,IMPOSTOS SOBRE O RESULTADO,
+haix_group_7_1,7.1.,IRPJ E CSLL,haix_group_7
+haix_group_7_1_1,7.1.1.,IRPJ E CSLL,haix_group_7_1
+haix_group_7_1_1_01,7.1.1.01.,PROVISÃO IRPJ E CSLL,haix_group_7_1_1
+haix_group_8,8.,CONTAS DE APURAÇÃO,
+haix_group_8_1,8.1.,APURAÇÃO DO RESULTADO DO EXERCÍCIO,haix_group_8
+haix_group_8_1_1,8.1.1.,APURAÇÃO DO RESULTADO DO EXERCÍCIO,haix_group_8_1
+haix_group_8_1_1_01,8.1.1.01.,APURAÇÃO DO RESULTADO DO EXERCÍCIO,haix_group_8_1_1
+haix_group_8_1_1_02,8.1.1.02.,DISTRIBUIÇÃO DE LUCROS,haix_group_8_1_1

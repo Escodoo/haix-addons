@@ -1,0 +1,652 @@
+id,code,name,note,account_type,reconcile
+account_template_haix_1_1_1_01_000001,1.1.1.01.000001,CAIXA GERAL,,asset_cash,0
+account_template_haix_1_1_1_01_000002,1.1.1.01.000002,VALORES TRANSITORIOS,,asset_current,1
+account_template_haix_1_1_1_02_000001,1.1.1.02.000001,BANCO DO BRASIL | AG 3567-X C.C. 70996-4 | HAIX SP,,asset_cash,0
+account_template_haix_1_1_1_02_000002,1.1.1.02.000002,BANCO DO BRASIL| C.C.20050-6 | HAIX MG,,asset_cash,0
+account_template_haix_1_1_1_02_000003,1.1.1.02.000003,BANCO DO BRASIL| C.C.80996-9 | HAIX ENG,,asset_cash,0
+account_template_haix_1_1_1_02_000004,1.1.1.02.000004,BANCO ITAÚ| AG 7457 C.C. 03759-1 | HAIX SP,,asset_cash,0
+account_template_haix_1_1_1_02_000005,1.1.1.02.000005,BANCO ITAÚ| AG 7457 C.C. 09386-7 | HAIX SP,,asset_cash,0
+account_template_haix_1_1_1_02_000006,1.1.1.02.000006,BANCO ITAÚ| C.C. 099538-4 | 4CT,,asset_cash,0
+account_template_haix_1_1_1_02_000007,1.1.1.02.000007,BANCO ITAÚ| C.C. 12006-6 | HAIX ENG,,asset_cash,0
+account_template_haix_1_1_1_02_000008,1.1.1.02.000008,BANCO ITAÚ| AG 7457 C.C. 09162-2 | HAIX SP,,asset_cash,0
+account_template_haix_1_1_1_02_000009,1.1.1.02.000009,BANCO ITAÚ C.C. 14013,,asset_cash,0
+account_template_haix_1_1_1_02_000010,1.1.1.02.000010,BANCO ITAÚ | C.C 0099292-7 | HAIX FILIAL,,asset_cash,0
+account_template_haix_1_1_1_02_000011,1.1.1.02.000011,BANCO ITAÚ |CC 13102-2 | HAIX MG,,asset_cash,0
+account_template_haix_1_1_1_02_000012,1.1.1.02.000012,SICOOB| AG 5032 C.C. 25814-8,,asset_cash,0
+account_template_haix_1_1_1_02_000013,1.1.1.02.000013,BANCO DAYCOVAL| AG 0001-9 C.C. 000610325-3,,asset_cash,0
+account_template_haix_1_1_1_02_000014,1.1.1.02.000014,BANCO DAYCOVAL| AG 0001-9 C.C. 15009574-1,,asset_cash,0
+account_template_haix_1_1_1_02_000015,1.1.1.02.000015,BANCO DAYCOVAL| AG 0001-9 C.C. 1500957-4,,asset_cash,0
+account_template_haix_1_1_1_02_000016,1.1.1.02.000016,BANCO DAYCOVAL| AG 0001-9 C.C. 000867933-0,,asset_cash,0
+account_template_haix_1_1_1_02_000017,1.1.1.02.000017,BANCO DAYCOVAL | INV 15010874-01 | HAIX MG,,asset_cash,0
+account_template_haix_1_1_1_02_000018,1.1.1.02.000018,BANCO DAYCOVAL| C.C. 1501087-4 | HAIX MG,,asset_cash,0
+account_template_haix_1_1_1_02_000019,1.1.1.02.000019,BANCO DAYCOVAL| C.C 00150901-8 | HAIX FILIAL,,asset_cash,0
+account_template_haix_1_1_1_02_000020,1.1.1.02.000020,BANCO DAYCOVAL| C.C. 614118-0 | HAIX MG,,asset_cash,0
+account_template_haix_1_1_1_02_000021,1.1.1.02.000021,SICOOB| AG 5032 C.C. 0067131-2,,asset_cash,0
+account_template_haix_1_1_1_02_000022,1.1.1.02.000022,BANCO SANTANDER| AG 2058 C.C. 13000043-2,,asset_cash,0
+account_template_haix_1_1_1_02_000023,1.1.1.02.000023,SANTANDER| C.C. 13006196-0 | HAIX MG,,asset_cash,0
+account_template_haix_1_1_1_02_000024,1.1.1.02.000024,BANCO SANTANDER CC 13000042-5,,asset_cash,0
+account_template_haix_1_1_1_02_000025,1.1.1.02.000025,BANCO SANTANDER 13000042-5,,asset_cash,0
+account_template_haix_1_1_1_02_000026,1.1.1.02.000026,BANCO ABC| AG 1 C.C. 2323849-8,,asset_cash,0
+account_template_haix_1_1_1_02_000027,1.1.1.02.000027,BANCO ABC| AG 1 C.C. 2325872-3,,asset_cash,0
+account_template_haix_1_1_1_02_000028,1.1.1.02.000028,BANCO ABC| AG 1 C.C. 1,,asset_cash,0
+account_template_haix_1_1_1_02_000029,1.1.1.02.000029,BANCO ABC| AG 1 C.C. 6617003225,,asset_cash,0
+account_template_haix_1_1_1_02_000030,1.1.1.02.000030,BANCO ABC | CC 0023261368 |HAIX SP,,asset_cash,0
+account_template_haix_1_1_1_02_000031,1.1.1.02.000031,BANCO ABC VCL| 23382920,,asset_cash,0
+account_template_haix_1_1_1_02_000032,1.1.1.02.000032,BANCO FIBRA | CC 6748209 | HAIX MG,,asset_cash,0
+account_template_haix_1_1_1_02_000033,1.1.1.02.000033,BANCO C6| C.C.1560 | HAIX ENG,,asset_cash,0
+account_template_haix_1_1_1_02_000034,1.1.1.02.000034,CEF | CC 2848-6 | HAIX MG,,asset_cash,0
+account_template_haix_1_1_1_02_000035,1.1.1.02.000035,BANCO INTER | CC 28393176 | HAIX ENG,,asset_cash,0
+account_template_haix_1_1_1_02_000036,1.1.1.02.000036,BANCO INTER C.C. 49600066-7,,asset_cash,0
+account_template_haix_1_1_1_02_000037,1.1.1.02.000037,BANCO INTER | AG 0001-9 C.C. 55569455-0 | HAIX FILIAL,,asset_cash,0
+account_template_haix_1_1_1_02_000038,1.1.1.02.000038,BANCO INTER | AG 0001-9 C.C. 55568019-3 | HAIX MG,,asset_cash,0
+account_template_haix_1_1_1_02_000039,1.1.1.02.000039,BANCO INTER | AG 0001-9 C.C. 55544209-8 | HAIX 4CT,,asset_cash,0
+account_template_haix_1_1_1_02_000040,1.1.1.02.000040,BANCO XP | CC 11260414 | HAIX MG,,asset_cash,0
+account_template_haix_1_1_1_02_000041,1.1.1.02.000041,BANCO CLARA |128007899 | HAIX SP,,asset_cash,0
+account_template_haix_1_1_1_02_000099,1.1.1.02.000099,CONTA TRANSITÓRIA TRANSFERÊNCIA ENTRE CONTAS,,asset_current,1
+account_template_haix_1_1_1_03_000001,1.1.1.03.000001,BANCO XP CC 11260414 | HAIX MG,,asset_current,0
+account_template_haix_1_1_1_03_000002,1.1.1.03.000002,APLICAÇÃO FINANCEIRA - BANCO XP HAIX,,asset_current,0
+account_template_haix_1_1_1_03_000003,1.1.1.03.000003,APLICAÇÃO FINANCEIRA - BANCO DO BRASIL 80996-9,,asset_current,0
+account_template_haix_1_1_1_03_000004,1.1.1.03.000004,BANCO ITAÚ | CC 13102-2 | HAIX MG,,asset_current,0
+account_template_haix_1_1_1_03_000005,1.1.1.03.000005,BANCO ABC HAIX SP CC 0023238498,,asset_current,0
+account_template_haix_1_1_1_03_000006,1.1.1.03.000006,ITAU HAIX SP CC 03759-1,,asset_current,0
+account_template_haix_1_1_1_03_000007,1.1.1.03.000007,BANCO BTG - DEBENTURE CEMIG DSITRIBUIÇÃO,,asset_current,0
+account_template_haix_1_1_1_03_000008,1.1.1.03.000008,BANCO ABC HAIX SP CC 0023238498 APLIC,,asset_current,0
+account_template_haix_1_1_1_03_000009,1.1.1.03.000009,APLICAÇÃO FINANCEIRA - ITAU HAIX,,asset_current,0
+account_template_haix_1_1_1_03_000010,1.1.1.03.000010,APLICAÇÃO FINANCEIRA - BB 2050 6 - HAIX MG,,asset_current,0
+account_template_haix_1_1_1_03_000011,1.1.1.03.000011,BANCO SANTANDER| AG 2058 C.C. 13000043-2 - APLIC,,asset_current,0
+account_template_haix_1_1_1_03_000012,1.1.1.03.000012,BANCO SANTANDER 13000042-5 - APLIC,,asset_current,0
+account_template_haix_1_1_1_03_000013,1.1.1.03.000013,BANCO ITAÚ| C.C. 12006-6 - APLIC,,asset_current,0
+account_template_haix_1_1_1_03_000014,1.1.1.03.000014,BANCO ITAÚ| C.C. 099538-4 - APLIC,,asset_current,0
+account_template_haix_1_1_1_03_000015,1.1.1.03.000015,APLICAÇÂO SANTANDER 13006196-0 | HAIX MG,,asset_current,0
+account_template_haix_1_1_1_03_000016,1.1.1.03.000016,APLICAÇÃO FINANCEIRA - BB HAIX SP,,asset_current,0
+account_template_haix_1_1_1_03_000017,1.1.1.03.000017,APLICAÇÃO FINANCEIRA - BANCO DO BRASIL 20050-6 | HAIX MG,,asset_current,0
+account_template_haix_1_1_1_03_000018,1.1.1.03.000018,APLICAÇÃO FINANCEIRA - BANCO DO BRASIL 80996-9 | HAIX ENG,,asset_current,0
+account_template_haix_1_1_1_03_000019,1.1.1.03.000019,APLICAÇÃO DAYCOVAL| AG 0001-9 C.C. 15009574-1,,asset_current,0
+account_template_haix_1_1_1_03_000020,1.1.1.03.000020,APLICAÇÃO FINANCEIRA - BANCO DO BRASIL 70996-4 | HAIX SP,,asset_current,0
+account_template_haix_1_1_2_01_000001,1.1.2.01.000001,CLIENTES,,asset_receivable,1
+account_template_haix_1_1_2_01_000002,1.1.2.01.000002,(-) PROVISÃO DEVEDORES DUVIDOSOS,,asset_current,0
+account_template_haix_1_1_3_01_000001,1.1.3.01.000001,ADIANTAMENTOS A FORNECEDORES,,asset_current,1
+account_template_haix_1_1_3_02_000001,1.1.3.02.000001,ADIANTAMENTO DE SALÁRIO,,asset_current,0
+account_template_haix_1_1_3_02_000002,1.1.3.02.000002,ADIANTAMENTO DE 13º SALÁRIO,,asset_current,0
+account_template_haix_1_1_3_02_000003,1.1.3.02.000003,ADIANTAMENTO DE FÉRIAS,,asset_current,0
+account_template_haix_1_1_3_02_000004,1.1.3.02.000004,EMPRÉSTIMO A COLABORADORES,,asset_current,0
+account_template_haix_1_1_3_03_000001,1.1.3.03.000001,ADIANTAMENTO DISTRIB LUCRO,,asset_current,0
+account_template_haix_1_1_3_04_000001,1.1.3.04.000001,IRRF SOBRE APLICAÇÕES FINANCEIRAS A RECUPERAR,,asset_current,0
+account_template_haix_1_1_3_04_000002,1.1.3.04.000002,ICMS A RECUPERAR,,asset_current,0
+account_template_haix_1_1_3_04_000003,1.1.3.04.000003,IRRF A RECUPERAR,,asset_current,0
+account_template_haix_1_1_3_04_000004,1.1.3.04.000004,IMPOSTO DE RENDA PAGO POR ESTIMATIVA,,asset_current,0
+account_template_haix_1_1_3_04_000005,1.1.3.04.000005,CONTRIBUIÇÃO SOCIAL PAGA ESTIMATIVA,,asset_current,0
+account_template_haix_1_1_3_04_000006,1.1.3.04.000006,TRIBUTOS PAGOS A MAIOR OU INDEVIDAMENTE,,asset_current,0
+account_template_haix_1_1_3_04_000007,1.1.3.04.000007,CONTRIBUIÇÃO SOCIAL RETIDO A COMPENSAR,,asset_current,0
+account_template_haix_1_1_3_04_000008,1.1.3.04.000008,COFINS RETIDO A COMPENSAR,,asset_current,0
+account_template_haix_1_1_3_04_000009,1.1.3.04.000009,PIS RETIDO A COMPENSAR,,asset_current,0
+account_template_haix_1_1_3_04_000010,1.1.3.04.000010,INSS A COMPENSAR,,asset_current,0
+account_template_haix_1_1_3_04_000011,1.1.3.04.000011,CONTRIBUIÇÕES FEDERAIS RETIDAS A COMPENSAR,,asset_current,0
+account_template_haix_1_1_3_04_000012,1.1.3.04.000012,COFINS A RECUPERAR,,asset_current,0
+account_template_haix_1_1_3_04_000013,1.1.3.04.000013,PIS A RECUPERAR,,asset_current,0
+account_template_haix_1_1_3_04_000014,1.1.3.04.000014,COFINS A RECUPERAR - CRÉDITO PRESUMIDO,,asset_current,0
+account_template_haix_1_1_3_04_000015,1.1.3.04.000015,PIS RECUPERAR - CRÉDITO PRESUMIDO,,asset_current,0
+account_template_haix_1_1_3_04_000016,1.1.3.04.000016,ISS A RECUPERAR,,asset_current,0
+account_template_haix_1_1_3_04_000017,1.1.3.04.000017,IRRF SOBRE APLICAÇÃO FINANCEIRA,,asset_current,0
+account_template_haix_1_1_3_04_000018,1.1.3.04.000018,IRPJ SALDO NEGATIVO,,asset_current,0
+account_template_haix_1_1_3_04_000019,1.1.3.04.000019,CSLL SALDO NEGATIVO,,asset_current,0
+account_template_haix_1_1_4_01_000001,1.1.4.01.000001,IMPORTAÇÃO EM ANDAMENTO,,asset_current,0
+account_template_haix_1_1_4_01_000002,1.1.4.01.000002,ESTOQUE EM PODER DE TERCEIROS,,asset_current,0
+account_template_haix_1_1_4_01_000003,1.1.4.01.000003,(-) BENS COMODATO,,asset_current,0
+account_template_haix_1_1_5_01_000001,1.1.5.01.000001,PRÊMIOS DE SEGUROS A APROPRIAR,,asset_prepayments,0
+account_template_haix_1_1_5_01_000002,1.1.5.01.000002,ASSINATURAS E ANUIDADES,,asset_prepayments,0
+account_template_haix_1_1_5_01_000003,1.1.5.01.000003,IPTU,,asset_prepayments,0
+account_template_haix_1_1_6_01_000001,1.1.6.01.000001,HAIX PREST SERVIÇOS SP,,asset_current,0
+account_template_haix_1_1_6_01_000002,1.1.6.01.000002,HAIX - 4CT PARTICIPAÇÕES,,asset_current,0
+account_template_haix_1_1_6_01_000003,1.1.6.01.000003,HAIX LOCAÇÃO EQUIPAMENTOS SP,,asset_current,0
+account_template_haix_1_1_6_01_000004,1.1.6.01.000004,HAIX LOC EQUIPTOS MG,,asset_current,0
+account_template_haix_1_2_2_01_000001,1.2.2.01.000001,EMPRESTIMO ALT BANK,,asset_non_current,0
+account_template_haix_1_2_2_01_000002,1.2.2.01.000002,EMPRÉSTIMOS A RECEBER TERCEIROS,,asset_non_current,0
+account_template_haix_1_2_2_01_000003,1.2.2.01.000003,ACORDOS PROCESSUAIS TRABALHISTAS,,asset_non_current,0
+account_template_haix_1_2_2_01_000004,1.2.2.01.000004,CONSÓRCIO CAOA,,asset_non_current,0
+account_template_haix_1_2_2_01_000005,1.2.2.01.000005,CONSÓRCIOS DE BENS,,asset_non_current,0
+account_template_haix_1_2_2_02_000001,1.2.2.02.000001,JOSE EUSTAQUIO DE MOURA TAVARES,,asset_non_current,0
+account_template_haix_1_2_2_02_000002,1.2.2.02.000002,MIRIAM COSTA TAVARES,,asset_non_current,0
+account_template_haix_1_2_2_02_000003,1.2.2.02.000003,ANA FLAVIA COSTA TAVARES,,asset_non_current,0
+account_template_haix_1_2_2_02_000004,1.2.2.02.000004,ADRIANA COSTA TAVARES LAGES,,asset_non_current,0
+account_template_haix_1_2_2_02_000005,1.2.2.02.000005,RODRIGO RAMIRES,,asset_non_current,0
+account_template_haix_1_2_3_01_000001,1.2.3.01.000001,PARTICIPAÇÃO EM CONTROLADAS - HAIX LOCAÇÃO SP,,asset_non_current,0
+account_template_haix_1_2_3_01_000002,1.2.3.01.000002,PARTICIPAÇÃO EM CONTROLADAS - HAIX LOCAÇÃO MG,,asset_non_current,0
+account_template_haix_1_2_3_01_000003,1.2.3.01.000003,PARTICIPAÇÃO EM CONTROLADAS - HAIX ENGENHARIA,,asset_non_current,0
+account_template_haix_1_2_4_01_000001,1.2.4.01.000001,ANCORAGENS E LINHAS VIDA,,asset_fixed,0
+account_template_haix_1_2_4_01_000002,1.2.4.01.000002,ANDAIME TUBULAR,,asset_fixed,0
+account_template_haix_1_2_4_01_000003,1.2.4.01.000003,BALANCIM ELÉTRICO,,asset_fixed,0
+account_template_haix_1_2_4_01_000004,1.2.4.01.000004,BALANCIM MANIVELA,,asset_fixed,0
+account_template_haix_1_2_4_01_000005,1.2.4.01.000005,ELEVAÇÃO CARGA,,asset_fixed,0
+account_template_haix_1_2_4_01_000006,1.2.4.01.000006,FACHADEIRO,,asset_fixed,0
+account_template_haix_1_2_4_01_000007,1.2.4.01.000007,GERADOR SOLAR,,asset_fixed,0
+account_template_haix_1_2_4_01_000008,1.2.4.01.000008,MULTIDIRECIONAL,,asset_fixed,0
+account_template_haix_1_2_4_01_000009,1.2.4.01.000009,ESCADA DE ACESSO,,asset_fixed,0
+account_template_haix_1_2_4_01_000010,1.2.4.01.000010,PLATAFORMA AÉREA,,asset_fixed,0
+account_template_haix_1_2_4_01_000011,1.2.4.01.000011,TUBO EQUIPADO,,asset_fixed,0
+account_template_haix_1_2_4_02_000001,1.2.4.02.000001,VEÍCULOS,,asset_fixed,0
+account_template_haix_1_2_4_03_000001,1.2.4.03.000001,INSTALAÇÕES,,asset_fixed,0
+account_template_haix_1_2_4_03_000002,1.2.4.03.000002,COMPUTADORES E ACESSORIOS,,asset_fixed,0
+account_template_haix_1_2_4_03_000003,1.2.4.03.000003,MÁQUINAS E EQUIPAMENTOS,,asset_fixed,0
+account_template_haix_1_2_4_03_000004,1.2.4.03.000004,MARCAS E PATENTES,,asset_fixed,0
+account_template_haix_1_2_4_03_000005,1.2.4.03.000005,SOFTWARE OU PROGRAMAS DE COMPUTADOR,,asset_fixed,0
+account_template_haix_1_2_4_03_000006,1.2.4.03.000006,OUTROS ATIVOS,,asset_fixed,0
+account_template_haix_1_2_4_05_000001,1.2.4.05.000001,DEPRECIAÇÃO - ANCORAGENS E LINHAS VIDA,,asset_fixed,0
+account_template_haix_1_2_4_05_000002,1.2.4.05.000002,DEPRECIAÇÃO - ANDAIME TUBULAR,,asset_fixed,0
+account_template_haix_1_2_4_05_000003,1.2.4.05.000003,DEPRECIAÇÃO - BALANCIM ELÉTRICO,,asset_fixed,0
+account_template_haix_1_2_4_05_000004,1.2.4.05.000004,DEPRECIAÇÃO - BALANCIM MANIVELA,,asset_fixed,0
+account_template_haix_1_2_4_05_000005,1.2.4.05.000005,DEPRECIAÇÃO - ELEVAÇÃO CARGA,,asset_fixed,0
+account_template_haix_1_2_4_05_000006,1.2.4.05.000006,DEPRECIAÇÃO - FACHADEIRO,,asset_fixed,0
+account_template_haix_1_2_4_05_000007,1.2.4.05.000007,DEPRECIAÇÃO - GERADOR SOLAR,,asset_fixed,0
+account_template_haix_1_2_4_05_000008,1.2.4.05.000008,DEPRECIAÇÃO - MULTIDIRECIONAL,,asset_fixed,0
+account_template_haix_1_2_4_05_000009,1.2.4.05.000009,DEPRECIAÇÃO - ESCADA DE ACESSO,,asset_fixed,0
+account_template_haix_1_2_4_05_000010,1.2.4.05.000010,DEPRECIAÇÃO - PLATAFORMA AÉREA,,asset_fixed,0
+account_template_haix_1_2_4_05_000011,1.2.4.05.000011,DEPRECIAÇÃO - TUBO EQUIPADO,,asset_fixed,0
+account_template_haix_1_2_4_05_000012,1.2.4.05.000012,DEPRECIAÇÃO - INSTALAÇÕES,,asset_fixed,0
+account_template_haix_1_2_4_05_000013,1.2.4.05.000013,DEPRECIAÇÃO - COMPUTADORES E ACESSORIOS,,asset_fixed,0
+account_template_haix_1_2_4_05_000014,1.2.4.05.000014,DEPRECIAÇÃO - MÁQUINAS E EQUIPAMENTOS,,asset_fixed,0
+account_template_haix_1_2_4_05_000015,1.2.4.05.000015,DEPRECIAÇÃO - MARCAS E PATENTES,,asset_fixed,0
+account_template_haix_1_2_4_05_000016,1.2.4.05.000016,DEPRECIAÇÃO - SOFTWARE OU PROGRAMAS DE COMPUTADOR,,asset_fixed,0
+account_template_haix_1_2_4_05_000017,1.2.4.05.000017,DEPRECIAÇÃO - OUTROS ATIVOS,,asset_fixed,0
+account_template_haix_2_1_1_01_000001,2.1.1.01.000001,BANCO ABC BRASIL | CAGIRO Nº 16277824,,liability_current,0
+account_template_haix_2_1_1_01_000002,2.1.1.01.000002,(-) BANCO ABC BRASIL | ENCARGOS CAGIRO Nº 16277824,,liability_current,0
+account_template_haix_2_1_1_01_000003,2.1.1.01.000003,BANCO ABC BRASIL | CAGIRO Nº 18099326,,liability_current,0
+account_template_haix_2_1_1_01_000004,2.1.1.01.000004,(-) BANCO ABC BRASIL | ENCARGOS CAGIRO Nº 18099326,,liability_current,0
+account_template_haix_2_1_1_01_000005,2.1.1.01.000005,AUDAX | CAPITAL DE GIRO Nº 16548,,liability_current,0
+account_template_haix_2_1_1_01_000006,2.1.1.01.000006,BANCO DO BRASIL | BB GIRO Nº 030015817,,liability_current,0
+account_template_haix_2_1_1_01_000007,2.1.1.01.000007,BANCO DO BRASIL | CDC Nº 030018347,,liability_current,0
+account_template_haix_2_1_1_01_000008,2.1.1.01.000008,(-) BANCO DO BRASIL | ENCARGOS CDC Nº 030018347,,liability_current,0
+account_template_haix_2_1_1_01_000009,2.1.1.01.000009,"BANCO DO BRASIL | FINIMP R$ 690.000,00",,liability_current,0
+account_template_haix_2_1_1_01_000010,2.1.1.01.000010,"BANCO DO BRASIL | FINIMP R$ 322.993,50",,liability_current,0
+account_template_haix_2_1_1_01_000011,2.1.1.01.000011,BANCO DO BRASIL | EMPRÉSTIMO Nº 030.015.453 56 X 473,,liability_current,0
+account_template_haix_2_1_1_01_000012,2.1.1.01.000012,BANCO DO BRASIL | BB GIRO Nº 030.015.595,,liability_current,0
+account_template_haix_2_1_1_01_000013,2.1.1.01.000013,BANCO DO BRASIL | BB GIRO Nº 030.016.432,,liability_current,0
+account_template_haix_2_1_1_01_000014,2.1.1.01.000014,BANCO DO BRASIL | BB GIRO PROGER,,liability_current,0
+account_template_haix_2_1_1_01_000015,2.1.1.01.000015,BANCO DO BRASIL | CAPITAL DE GIRO Nº 30018029,,liability_current,0
+account_template_haix_2_1_1_01_000016,2.1.1.01.000016,BANCO DO BRASIL | CAPITAL DE GIRO Nº 699809543,,liability_current,0
+account_template_haix_2_1_1_01_000017,2.1.1.01.000017,BANCO DO BRASIL | EMPRÉSTIMO Nº 030.016.373,,liability_current,0
+account_template_haix_2_1_1_01_000018,2.1.1.01.000018,BANCO DO BRASIL | EMPRÉSTIMO Nº 030.016.769,,liability_current,0
+account_template_haix_2_1_1_01_000019,2.1.1.01.000019,BANCO DO BRASIL | CAPITAL DE GIRO Nº 030.017.566,,liability_current,0
+account_template_haix_2_1_1_01_000020,2.1.1.01.000020,BANCO DO BRASIL | BB GIRO Nº 030015301,,liability_current,0
+account_template_haix_2_1_1_01_000021,2.1.1.01.000021,BANCO DO BRASIL | BB GIRO Nº 30015453 | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_01_000022,2.1.1.01.000022,BANCO DO BRASIL | BB PRONAMP Nº 30016373 | HAIX SERVIÇOS,,liability_current,0
+account_template_haix_2_1_1_01_000023,2.1.1.01.000023,BANCO DO BRASIL | FGI Nº 699.810.293 | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_01_000024,2.1.1.01.000024,(-) BANCO DO BRASIL | ENCARGOS FGI Nº 699.810.293 | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_01_000025,2.1.1.01.000025,BANCO DO BRASIL | EMPRÉSTIMO Nº 202507020570 | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_01_000026,2.1.1.01.000026,BANCO DO BRASIL | EMPRÉSTIMO Nº 2025070200057 | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_01_000027,2.1.1.01.000027,BANCO DO BRASIL | EMPRÉSTIMO Nº 2025040800905 | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_01_000028,2.1.1.01.000028,BANCO DO BRASIL | BB FGI Nº 699810447 | HAIX SERVIÇOS,,liability_current,0
+account_template_haix_2_1_1_01_000029,2.1.1.01.000029,BANCO DO BRASIL | BB GIRO Nº 69981061 | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_01_000030,2.1.1.01.000030,BANCO DO BRASIL | CAPITAL DE GIRO Nº 699810447,,liability_current,0
+account_template_haix_2_1_1_01_000031,2.1.1.01.000031,BANCO DO BRASIL | BB GIRO PEAC FGI Nº 699810619,,liability_current,0
+account_template_haix_2_1_1_01_000032,2.1.1.01.000032,BANCO DO BRASIL | CAPITAL DE GIRO PEAC FGI Nº 699810614,,liability_current,0
+account_template_haix_2_1_1_01_000033,2.1.1.01.000033,BANCO BMW | FINANCIAMENTO BMW X1,,liability_current,0
+account_template_haix_2_1_1_01_000034,2.1.1.01.000034,(-) BANCO BMW | ENCARGOS FINANCIAMENTO BMW X1,,liability_current,0
+account_template_haix_2_1_1_01_000035,2.1.1.01.000035,BANCO DAYCOVAL | LEASING Nº 32889,,liability_current,0
+account_template_haix_2_1_1_01_000036,2.1.1.01.000036,BANCO DAYCOVAL | LEASING Nº 00A0033146,,liability_current,0
+account_template_haix_2_1_1_01_000037,2.1.1.01.000037,BANCO DAYCOVAL | CDC Nº 00A003314 | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_01_000038,2.1.1.01.000038,(-) BANCO DAYCOVAL | ENCARGOS EMPRÉSTIMO,,liability_current,0
+account_template_haix_2_1_1_01_000039,2.1.1.01.000039,BANCO ITAÚ | CONTRATO Nº 051397196-0,,liability_current,0
+account_template_haix_2_1_1_01_000040,2.1.1.01.000040,(-) BANCO ITAÚ | ENCARGOS CONTRATO Nº 051397196-0,,liability_current,0
+account_template_haix_2_1_1_01_000041,2.1.1.01.000041,BANCO ITAÚ | CONTRATO Nº 2867659233,,liability_current,0
+account_template_haix_2_1_1_01_000042,2.1.1.01.000042,(-) BANCO ITAÚ | ENCARGOS CONTRATO Nº 28676559233,,liability_current,0
+account_template_haix_2_1_1_01_000043,2.1.1.01.000043,BANCO ITAÚ | CDC Nº 38908417-9 (PLATAFORMA),,liability_current,0
+account_template_haix_2_1_1_01_000044,2.1.1.01.000044,(-) BANCO ITAÚ | ENCARGOS CDC Nº 38908417-9 (PLATAFORMA),,liability_current,0
+account_template_haix_2_1_1_01_000045,2.1.1.01.000045,BANCO ITAÚ | CDC Nº 21754661,,liability_current,0
+account_template_haix_2_1_1_01_000046,2.1.1.01.000046,(-) BANCO ITAÚ | ENCARGOS CDC Nº 21754661,,liability_current,0
+account_template_haix_2_1_1_01_000047,2.1.1.01.000047,BANCO ITAÚ | CDC Nº 059952647-2,,liability_current,0
+account_template_haix_2_1_1_01_000048,2.1.1.01.000048,(-) BANCO ITAÚ | ENCARGOS CDC Nº 059952647-2,,liability_current,0
+account_template_haix_2_1_1_01_000049,2.1.1.01.000049,BANCO ITAÚ | CDC Nº 18346449-4,,liability_current,0
+account_template_haix_2_1_1_01_000050,2.1.1.01.000050,(-) BANCO ITAÚ | ENCARGOS CDC Nº 18346449-4,,liability_current,0
+account_template_haix_2_1_1_01_000051,2.1.1.01.000051,BANCO ITAÚ | CDC Nº 21267317-2,,liability_current,0
+account_template_haix_2_1_1_01_000052,2.1.1.01.000052,BANCO ITAÚ | FGI Nº 3354488359,,liability_current,0
+account_template_haix_2_1_1_01_000053,2.1.1.01.000053,(-) BANCO ITAÚ | ENCARGOS FGI Nº 3354488359,,liability_current,0
+account_template_haix_2_1_1_01_000054,2.1.1.01.000054,BANCO ITAÚ | CONTRATO Nº 09964700,,liability_current,0
+account_template_haix_2_1_1_01_000055,2.1.1.01.000055,(-) BANCO ITAÚ | ENCARGOS CONTRATO Nº 09964700,,liability_current,0
+account_template_haix_2_1_1_01_000056,2.1.1.01.000056,BANCO ITAÚ | OPERAÇÃO Nº 2225468863,,liability_current,0
+account_template_haix_2_1_1_01_000057,2.1.1.01.000057,BANCO ITAÚ | CAPITAL DE GIRO Nº 222383822,,liability_current,0
+account_template_haix_2_1_1_01_000058,2.1.1.01.000058,BANCO ITAÚ | GIRO PRONAMP Nº 1812242608,,liability_current,0
+account_template_haix_2_1_1_01_000059,2.1.1.01.000059,BANCO ITAÚ | CONTRATO Nº 2252960295,,liability_current,0
+account_template_haix_2_1_1_01_000060,2.1.1.01.000060,BANCO ITAÚ | FGI Nº 2223838224 | HAIX ENG,,liability_current,0
+account_template_haix_2_1_1_01_000061,2.1.1.01.000061,BANCO ITAÚ | CCB Nº 41569102 | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_01_000062,2.1.1.01.000062,BANCO SAFRA | CCB Nº 109700135357,,liability_current,0
+account_template_haix_2_1_1_01_000063,2.1.1.01.000063,(-) BANCO SAFRA | ENCARGOS CCB Nº 109700135357,,liability_current,0
+account_template_haix_2_1_1_01_000064,2.1.1.01.000064,BANCO SANTANDER | FGI Nº 33205830 | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_01_000065,2.1.1.01.000065,(-) BANCO SANTANDER | ENCARGOS FGI Nº 33205830 | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_01_000066,2.1.1.01.000066,SICOOB | CAPITAL DE GIRO Nº 532824 | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_01_000067,2.1.1.01.000067,SICOOB | CCB Nº 532824,,liability_current,0
+account_template_haix_2_1_1_02_000001,2.1.1.02.000001,DESCONTO DUPLICATA FIBRA | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_02_000002,2.1.1.02.000002,DESCONTO DUPLICATA AUDAX | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_02_000003,2.1.1.02.000003,DESCONTO DUPLICATA AUDAX | FILIAL MG,,liability_current,0
+account_template_haix_2_1_1_02_000004,2.1.1.02.000004,DESCONTO DUPLICATA OLAM | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_02_000005,2.1.1.02.000005,DESCONTO DUPLICAtA OLAM | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_02_000006,2.1.1.02.000006,DESCONTO DUPLICATA HOPE | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_02_000007,2.1.1.02.000007,DESCONTO DUPLICATA DAYCOVAL | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_02_000008,2.1.1.02.000008,DESCONTO DUPLICATA DAYCOVAL | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_02_000009,2.1.1.02.000009,DESCONTO DUPLICATA DAYCOVAL | FILIAL MG,,liability_current,0
+account_template_haix_2_1_1_03_000001,2.1.1.03.000001,BANCO ITAÚ | CONTA GARANTIDA Nº 09162-2,,liability_current,0
+account_template_haix_2_1_1_03_000005,2.1.1.03.000005,BANCO ITAÚ | CTG 09162-2 | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_03_000006,2.1.1.03.000006,BANCO ITAÚ | CTG 131022-1 | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_03_000011,2.1.1.03.000011,BANCO ITAÚ | CHEQUE ESPECIAL | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_03_000012,2.1.1.03.000012,BANCO ITAÚ | CHEQUE ESPECIAL | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_03_000013,2.1.1.03.000013,BANCO ITAÚ | CHEQUE ESPECIAL | HAIX ENG,,liability_current,0
+account_template_haix_2_1_1_03_000014,2.1.1.03.000014,BANCO ITAÚ | CHEQUE ESPECIAL | 4CT,,liability_current,0
+account_template_haix_2_1_1_03_000002,2.1.1.03.000002,BANCO ABC BRASIL | CTG 6617003225 | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_03_000008,2.1.1.03.000008,BANCO ABC BRASIL| AG 1 C.C. 2325872-3,,liability_current,0
+account_template_haix_2_1_1_03_000010,2.1.1.03.000010,BANCO ABC BRASIL| AG 1 C.C. 2323849-8,,liability_current,0
+account_template_haix_2_1_1_03_000003,2.1.1.03.000003,BANCO DAYCOVAL | CTG 610325-3 | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_03_000004,2.1.1.03.000004,BANCO DAYCOVAL | CTG 610596 -5 | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_03_000015,2.1.1.03.000015,BANCO DAYCOVAL | CHEQUE ESPECIAL | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_03_000007,2.1.1.03.000007,BANCO SANTANDER |CHEQUE ESPECIAL | 13000042-5,,liability_current,0
+account_template_haix_2_1_1_03_000009,2.1.1.03.000009,BANCO SANTANDER | CHEQUE ESPECIAL | C.C. 13006196-0,,liability_current,0
+account_template_haix_2_1_1_03_000020,2.1.1.03.000020,BANCO SANTANDER |CHEQUE ESPECIAL | HAIX ENG,,liability_current,0
+account_template_haix_2_1_1_03_000016,2.1.1.03.000016,BANCO BANCO C6 | CHEQUE ESPECIAL | HAIX ENG,,liability_current,0
+account_template_haix_2_1_1_03_000017,2.1.1.03.000017,BANCO DO BRASIL | CHEQUE ESPECIAL | HAIX SP,,liability_current,0
+account_template_haix_2_1_1_03_000018,2.1.1.03.000018,BANCO DO BRASIL | CHEQUE ESPECIAL | HAIX MG,,liability_current,0
+account_template_haix_2_1_1_03_000019,2.1.1.03.000019,BANCO DO BRASIL | CHEQUE ESPECIAL | HAIX ENG,,liability_current,0
+account_template_haix_2_1_1_04_000001,2.1.1.04.000001,MOVA,,liability_current,0
+account_template_haix_2_1_1_05_000001,2.1.1.05.000001,EDENRED,,liability_credit_card,0
+account_template_haix_2_1_1_05_000002,2.1.1.05.000002,BANCO DO BRASIL CARTÃO FINAL 0752 - HAIX ENG,,liability_credit_card,0
+account_template_haix_2_1_1_05_000003,2.1.1.05.000003,CARTÃO ITAU HAIX LOCAÇÃO,,liability_credit_card,0
+account_template_haix_2_1_1_05_000004,2.1.1.05.000004,CARTÃO ITAU HAIX ENGENHARIA,,liability_credit_card,0
+account_template_haix_2_1_1_05_000005,2.1.1.05.000005,CARTÃO BB HAIX LOCAÇÃO,,liability_credit_card,0
+account_template_haix_2_1_1_05_000006,2.1.1.05.000006,CARTÃO BB HAIX ENGENHARIA,,liability_credit_card,0
+account_template_haix_2_1_1_05_000007,2.1.1.05.000007,CARTÃO BB HAIX MG,,liability_credit_card,0
+account_template_haix_2_1_1_05_000008,2.1.1.05.000008,CARTÃO C6 | HAIX ENG,,liability_credit_card,0
+account_template_haix_2_1_1_05_000009,2.1.1.05.000009,BANCO DO BRASIL FINAL 0752 | HAIX ENG,,liability_credit_card,0
+account_template_haix_2_1_1_05_000010,2.1.1.05.000010,BANCO DO BRASIL FINAL 6789 | HAIX ENG,,liability_credit_card,0
+account_template_haix_2_1_1_05_000011,2.1.1.05.000011,BANCO DO BRASIL FINAL 9945 | HAIX SP,,liability_credit_card,0
+account_template_haix_2_1_1_05_000012,2.1.1.05.000012,CARTÃO ITAU HAIX LOCAÇÃO - 7027,,liability_credit_card,0
+account_template_haix_2_1_1_05_000013,2.1.1.05.000013,BANCO DO BRASIL CARTÃO FINAL 1030 - HAIX MG,,liability_credit_card,0
+account_template_haix_2_1_1_05_000014,2.1.1.05.000014,A DEFINIR,,liability_credit_card,0
+account_template_haix_2_1_1_05_000015,2.1.1.05.000015,CARTÃO ITAU HAIX LOCAÇÃO - 7228,,liability_credit_card,0
+account_template_haix_2_1_1_05_000016,2.1.1.05.000016,CARTÃO BANCO DO BRASIL HAIX ENGENHARIA - 4667,,liability_credit_card,0
+account_template_haix_2_1_1_05_000017,2.1.1.05.000017,CARTÃO ITAÚ HAIX ENGENHARIA - 7670,,liability_credit_card,0
+account_template_haix_2_1_1_05_000018,2.1.1.05.000018,BANCO DO BRASIL CARTÃO FINAL 2354 - HAIX MG,,liability_credit_card,0
+account_template_haix_2_1_1_05_000019,2.1.1.05.000019,CARTÃO BB HAIX MG - 2354,,liability_credit_card,0
+account_template_haix_2_1_1_05_000020,2.1.1.05.000020,CARTAO DE CREDITO CLARA | HAIX SP,,liability_credit_card,0
+account_template_haix_2_1_2_01_000001,2.1.2.01.000001,FORNECEDORES CONTAS A PAGAR,,liability_payable,1
+account_template_haix_2_1_3_01_000001,2.1.3.01.000001,IRPJ A RECOLHER - LUCRO REAL,,liability_current,0
+account_template_haix_2_1_3_01_000002,2.1.3.01.000002,CSLL A RECOLHER - LUCRO REAL,,liability_current,0
+account_template_haix_2_1_3_01_000003,2.1.3.01.000003,IRRF 1708 RETIDO A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000004,2.1.3.01.000004,IRRF 8045 S/ ALUGUEL A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000007,2.1.3.01.000007,CRF 5952 (PIS COFINS CSLL) RETIDO A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000005,2.1.3.01.000005,PIS A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000006,2.1.3.01.000006,COFINS A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000009,2.1.3.01.000009,IPI A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000010,2.1.3.01.000010,ICMS A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000011,2.1.3.01.000011,ICMS ANTECIPADO A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000012,2.1.3.01.000012,ICMS ANTECIPAÇÃO TOTAL ST A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000013,2.1.3.01.000013,SUBSTITUIÇÃO TRIBUTÁRIA A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000014,2.1.3.01.000014,ICMS DIFERENCIAL DE ALIQUOTA A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000017,2.1.3.01.000017,ISS A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000018,2.1.3.01.000018,ISS RETIDO A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000019,2.1.3.01.000019,INSS RETIDO A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_01_000020,2.1.3.01.000020,INSS RECEITA BRUTA A RECOLHER,,liability_current,0
+account_template_haix_2_1_3_02_000001,2.1.3.02.000001,PARCELAMENTO ICMS | CP,,liability_current,0
+account_template_haix_2_1_3_02_000002,2.1.3.02.000002,(-) ENCARGOS PARCELAMENTO ICMS | CP,,liability_current,0
+account_template_haix_2_1_3_02_000003,2.1.3.02.000003,PARCELAMENTO SIMPLES NACIONAL RELP Nº 9131 | CP,,liability_current,0
+account_template_haix_2_1_3_02_000004,2.1.3.02.000004,(-) ENCARGOS PARC. SIMPLES NACIONAL RELP Nº 9131 | CP,,liability_current,0
+account_template_haix_2_1_3_02_000005,2.1.3.02.000005,PARCELAMENTO SIMPLIFICADO FEDERAL| CP,,liability_current,0
+account_template_haix_2_1_3_02_000006,2.1.3.02.000006,(-) ENCARGOS PARCELAMENTO SIMPLIFICADO FEDERAL| CP,,liability_current,0
+account_template_haix_2_1_4_01_000001,2.1.4.01.000001,SALÁRIOS A PAGAR,,liability_current,0
+account_template_haix_2_1_4_01_000002,2.1.4.01.000002,PRÓ-LABORE A PAGAR,,liability_current,0
+account_template_haix_2_1_4_01_000003,2.1.4.01.000003,GRATIFICAÇÕES A PAGAR,,liability_current,0
+account_template_haix_2_1_4_01_000004,2.1.4.01.000004,FÉRIAS A PAGAR,,liability_current,0
+account_template_haix_2_1_4_01_000005,2.1.4.01.000005,RESCISÕES A PAGAR,,liability_current,0
+account_template_haix_2_1_4_01_000006,2.1.4.01.000006,13º SALÁRIO A PAGAR,,liability_current,0
+account_template_haix_2_1_4_01_000007,2.1.4.01.000007,PENSÃO A PAGAR,,liability_current,0
+account_template_haix_2_1_4_01_000008,2.1.4.01.000008,BENEFICIOS A PAGAR,,liability_current,0
+account_template_haix_2_1_4_01_000009,2.1.4.01.000009,EMPRÉSTIMO CONSIGNADO,,liability_current,0
+account_template_haix_2_1_4_02_000001,2.1.4.02.000001,INSS A RECOLHER,,liability_current,0
+account_template_haix_2_1_4_02_000002,2.1.4.02.000002,FGTS A RECOLHER,,liability_current,0
+account_template_haix_2_1_4_02_000003,2.1.4.02.000003,IRRF S/ FOLHA A RECOLHER,,liability_current,0
+account_template_haix_2_1_4_03_000001,2.1.4.03.000001,PROCESSOS TRABALHISTAS A PAGAR,,liability_current,0
+account_template_haix_2_1_4_04_000001,2.1.4.04.000001,PROVISÃO - 13º SALÁRIO - A PAGAR,,liability_current,0
+account_template_haix_2_1_4_04_000002,2.1.4.04.000002,PROVISÃO - FÉRIAS - A PAGAR,,liability_current,0
+account_template_haix_2_1_4_04_000003,2.1.4.04.000003,PROVISÃO - 1/3 FÉRIAS - A PAGAR,,liability_current,0
+account_template_haix_2_1_4_04_000004,2.1.4.04.000004,PROVISÃO INSS - 13º SALÁRIO - A PAGAR,,liability_current,0
+account_template_haix_2_1_4_04_000005,2.1.4.04.000005,PROVISÃO INSS - FÉRIAS - A PAGAR,,liability_current,0
+account_template_haix_2_1_4_04_000006,2.1.4.04.000006,PROVISÃO FGTS - 13º SALÁRIO - A PAGAR,,liability_current,0
+account_template_haix_2_1_4_04_000007,2.1.4.04.000007,PROVISÃO FGTS - FÉRIAS - A PAGAR,,liability_current,0
+account_template_haix_2_1_5_01_000001,2.1.5.01.000001,ADIANTAMENTO CLIENTES,,liability_current,1
+account_template_haix_2_1_6_01_000001,2.1.6.01.000001,HAIX - 4CT PARTICIPAÇÕES,,liability_current,0
+account_template_haix_2_1_6_01_000002,2.1.6.01.000002,HAIX PREST SERVIÇOS SP,,liability_current,0
+account_template_haix_2_1_6_01_000003,2.1.6.01.000003,HAIX LOC EQUIPTOS MG,,liability_current,0
+account_template_haix_2_1_6_01_000004,2.1.6.01.000004,RESCISÃO CONTRATO DE ALUGUEL,,liability_current,0
+account_template_haix_2_1_6_01_000005,2.1.6.01.000005,ALUGUEIS A PAGAR,,liability_current,0
+account_template_haix_2_1_6_01_000006,2.1.6.01.000006,MERCADORIAS EM DEMONSTRAÇÃO A REEMBOLSAR,,liability_current,0
+account_template_haix_2_1_6_01_000007,2.1.6.01.000007,IMOBILIZADO DE TERCEIROS A REEMBOLSAR,,liability_current,0
+account_template_haix_2_1_6_01_000008,2.1.6.01.000008,EMPRÉSTIMO A PAGAR - TERCEIROS,,liability_current,0
+account_template_haix_2_1_6_01_000009,2.1.6.01.000009,HAIX LOC EQUIPTOS SP,,liability_current,0
+account_template_haix_2_1_6_01_000010,2.1.6.01.000010,OUTRAS CONTAS A PAGAR,,liability_current,0
+account_template_haix_2_1_6_01_000011,2.1.6.01.000011,HONORÁRIOS CONTÁBEIS A PAGAR,,liability_current,0
+account_template_haix_2_1_6_01_000012,2.1.6.01.000012,ANA FLAVIA COSTA TAVARES,,liability_current,0
+account_template_haix_2_1_7_01_000001,2.1.7.01.000001,DIVIDENDOS A PAGAR,,liability_current,0
+account_template_haix_2_1_7_02_000001,2.1.7.02.000001,JUROS SOBRE CAPITAL PRÓPRIO A PAGAR,,liability_current,0
+account_template_haix_2_2_1_01_000001,2.2.1.01.000001,Banco BMW - Fianciamento BMW X1,,liability_non_current,0
+account_template_haix_2_2_1_01_000002,2.2.1.01.000002,Banco do Itaú S/A - Nº 2867659233,,liability_non_current,0
+account_template_haix_2_2_1_01_000003,2.2.1.01.000003,Banco Itaú CDC 38908417-9 (Plataforma),,liability_non_current,0
+account_template_haix_2_2_1_01_000004,2.2.1.01.000004,Banco Itaú S/A - CDC 21754661,,liability_non_current,0
+account_template_haix_2_2_1_01_000005,2.2.1.01.000005,Banco Itaú S/A - CDC Nº 059952647-2,,liability_non_current,0
+account_template_haix_2_2_1_01_000006,2.2.1.01.000006,Banco Itaú S/A - CDC Nº 18346449-4,,liability_non_current,0
+account_template_haix_2_2_1_01_000007,2.2.1.01.000007,Banco Itaú S/A Nº 09964700,,liability_non_current,0
+account_template_haix_2_2_1_01_000008,2.2.1.01.000008,Banco Safra S/A CCB Nº 109700135357,,liability_non_current,0
+account_template_haix_2_2_1_01_000009,2.2.1.01.000009,(-) Encargos Banco do Itaú S/A - Nº 09964700,,liability_non_current,0
+account_template_haix_2_2_1_01_000010,2.2.1.01.000010,(-) Encargos Fin. Banco Itaú - CDC Nº 18346449-4,,liability_non_current,0
+account_template_haix_2_2_1_01_000011,2.2.1.01.000011,Encargos Financ. Banco do Itaú - Nº 2252960295,,liability_non_current,0
+account_template_haix_2_2_1_01_000012,2.2.1.01.000012,(-) Encargos Financeiros BMW X1,,liability_non_current,0
+account_template_haix_2_2_1_01_000013,2.2.1.01.000013,Banco ABC Brasil - CAGIRO Nº 16277824 LP,,liability_non_current,0
+account_template_haix_2_2_1_01_000014,2.2.1.01.000014,Banco do Brasil S/A - CDC nº 030018347 LP,,liability_non_current,0
+account_template_haix_2_2_1_01_000015,2.2.1.01.000015,Banco Itau S/A - FGI nº 3354488359 - LP,,liability_non_current,0
+account_template_haix_2_2_1_01_000016,2.2.1.01.000016,(-) Encargos Banco Itau S/A - FGI nº 3354488359,,liability_non_current,0
+account_template_haix_2_2_1_01_000017,2.2.1.01.000017,Empréstimo Banco Santander FGI 33205830,,liability_non_current,0
+account_template_haix_2_2_1_01_000018,2.2.1.01.000018,Banco do Brasil S/A - Capital de Giro Nº 30018029,,liability_non_current,0
+account_template_haix_2_2_1_01_000019,2.2.1.01.000019,Banco do Brasil S/A - Capital de Giro Nº 699809543,,liability_non_current,0
+account_template_haix_2_2_1_01_000020,2.2.1.01.000020,Empréstimo Banco do Brasil Nº 030.015.453 56 X 473,,liability_non_current,0
+account_template_haix_2_2_1_01_000021,2.2.1.01.000021,Empréstimo BB Giro Nº 030.016.432,,liability_non_current,0
+account_template_haix_2_2_1_01_000022,2.2.1.01.000022,(-) Encargos Financeiros Empréstimo Banco Daycoval,,liability_non_current,0
+account_template_haix_2_2_1_01_000023,2.2.1.01.000023,Empréstimo Banco do Brasil FGI 699810293,,liability_non_current,0
+account_template_haix_2_2_1_01_000024,2.2.1.01.000024,Empréstimo BB 030.016.373,,liability_non_current,0
+account_template_haix_2_2_1_01_000025,2.2.1.01.000025,Empréstimo BB Nº 030.016.769,,liability_non_current,0
+account_template_haix_2_2_1_01_000026,2.2.1.01.000026,EMPRÉSTIMO CCB - 532824,,liability_non_current,0
+account_template_haix_2_2_1_01_000027,2.2.1.01.000027,(-) ENCAGOS FINANCEIROS EMPRÉSTIMO CCB - 532824,,liability_non_current,0
+account_template_haix_2_2_1_01_000028,2.2.1.01.000028,BANCO ITAU CCB 41569102 | HAIX SP,,liability_non_current,0
+account_template_haix_2_2_1_01_000029,2.2.1.01.000029,EMPRÉSTIMO BB 202507020570 | HAIX SP,,liability_non_current,0
+account_template_haix_2_2_1_01_000030,2.2.1.01.000030,EMPRÉSTIMO BB 2025070200057 | HAIX SP,,liability_non_current,0
+account_template_haix_2_2_1_01_000031,2.2.1.01.000031,EMPRÉSTIMO BB 2025040800905 | HAIX SP,,liability_non_current,0
+account_template_haix_2_2_1_01_000032,2.2.1.01.000032,BANCO ABC BRASIL - CAGIRO Nº 18099326 LP,,liability_non_current,0
+account_template_haix_2_2_1_01_000033,2.2.1.01.000033,SANTANDER | FGI 33205830 | HAIX SP LP,,liability_non_current,0
+account_template_haix_2_2_1_01_000034,2.2.1.01.000034,ENCARGO FIN. SANTANDER | FGI 33205830 | HAIX SP LP,,liability_non_current,0
+account_template_haix_2_2_1_01_000035,2.2.1.01.000035,BANCO ABC - 18099326,,liability_non_current,0
+account_template_haix_2_2_1_01_000036,2.2.1.01.000036,ENCARGOS FIN. BANCO ABC - 18099326 LP,,liability_non_current,0
+account_template_haix_2_2_1_01_000037,2.2.1.01.000037,ENCARGOS FIN. BANCO ABC - 18099326 CP,,liability_non_current,0
+account_template_haix_2_2_1_01_000038,2.2.1.01.000038,Banco do Brasil S/A - Capital de Giro Nº 699810447,,liability_non_current,0
+account_template_haix_2_2_1_01_000039,2.2.1.01.000039,BANCO DO BRASIL | BB GIRO Nº 699810614 | HAIX ENG,,liability_non_current,0
+account_template_haix_2_2_1_02_000001,2.2.1.02.000001,PARCELAMENTO ICMS | LP,,liability_non_current,0
+account_template_haix_2_2_1_02_000002,2.2.1.02.000002,(-) ENCARGOS PARCELAMENTO ICMS | LP,,liability_non_current,0
+account_template_haix_2_2_1_02_000003,2.2.1.02.000003,PARCELAMENTO SIMPLES NACIONAL RELP Nº 9131 | LP,,liability_non_current,0
+account_template_haix_2_2_1_02_000004,2.2.1.02.000004,(-) ENCARGOS PARC. SIMPLES NACIONAL RELP Nº 9131 | LP,,liability_non_current,0
+account_template_haix_2_2_1_02_000005,2.2.1.02.000005,PARCELAMENTO SIMPLIFICADO FEDERAL | LP,,liability_non_current,0
+account_template_haix_2_2_1_02_000006,2.2.1.02.000006,(-) ENCARGOS PARCELAMENTO SIMPLIFICADO FEDERAL | LP,,liability_non_current,0
+account_template_haix_2_3_1_01_000001,2.3.1.01.000001,CAPITAL SOCIAL,,equity,0
+account_template_haix_2_3_1_01_000002,2.3.1.01.000002,APORTE PARA FUTURO AUMENTO DE CAPITAL,,equity,0
+account_template_haix_2_3_1_02_000001,2.3.1.02.000001,CAPITAL A INTEGRALIZAR,,equity,0
+account_template_haix_2_3_2_01_000001,2.3.2.01.000001,RESERVA DE LUCROS A REALIZAR,,equity,0
+account_template_haix_2_3_3_01_000001,2.3.3.01.000001,LUCROS ACUMULADOS,,equity,0
+account_template_haix_2_3_3_01_000002,2.3.3.01.000002,(-) PREJUÍZOS ACUMULADOS,,equity,0
+account_template_haix_2_3_3_01_000003,2.3.3.01.000003,RESULTADO DO EXERCÍCIO EM CURSO,,equity_unaffected,0
+account_template_haix_2_3_3_01_000004,2.3.3.01.000004,LUCRO DO EXERCÍCIO EM CURSO,,equity,0
+account_template_haix_2_3_3_01_000005,2.3.3.01.000005,(-) PREJUÍZO DO EXERCÍCIO EM CURSO,,equity,0
+account_template_haix_2_3_3_01_000006,2.3.3.01.000006,AJUSTES DE EXERCICIOS ANTERIORES,,equity,0
+account_template_haix_3_1_1_01_000001,3.1.1.01.000001,LOCAÇÃO DE EQUIPAMENTOS,,income,0
+account_template_haix_3_1_1_02_000001,3.1.1.02.000001,SERVIÇO DE FRETE,,income,0
+account_template_haix_3_1_1_02_000002,3.1.1.02.000002,SERVIÇO DE MONTAGEM E DESMONTAGEM,,income,0
+account_template_haix_3_1_1_02_000003,3.1.1.02.000003,SERVIÇOS DE ART,,income,0
+account_template_haix_3_1_1_02_000004,3.1.1.02.000004,ASSISTÊNCIA TÉCNICA / MANUTENÇÃO,,income,0
+account_template_haix_3_1_1_02_000005,3.1.1.02.000005,MOBILIZAÇÃO / DESMOBILIZAÇÃO,,income,0
+account_template_haix_3_1_1_02_000006,3.1.1.02.000006,ESTADIA / ALIMENTAÇÃO,,income,0
+account_template_haix_3_1_2_01_000001,3.1.2.01.000001,INDENIZAÇÃO EQUIPAMENTOS,,income,0
+account_template_haix_3_1_2_01_000002,3.1.2.01.000002,VENDA ATIVO IMOBILIZADO,,income,0
+account_template_haix_3_1_2_01_000003,3.1.2.01.000003,VENDA DE SUCATA,,income,0
+account_template_haix_3_1_3_01_000001,3.1.3.01.000001,RECUP. CRÉDITOS CONSIDERADOS INCOBRÁVEIS,,income_other,0
+account_template_haix_3_1_3_02_000001,3.1.3.02.000001,RECEITA DE EQUIVALÊNCIA PATRIMONIAL,,income_other,0
+account_template_haix_3_1_3_02_000002,3.1.3.02.000002,DIVIDENDOS E LUCROS RECEBIDOS,,income_other,0
+account_template_haix_3_1_4_01_000001,3.1.4.01.000001,(-) DEVOLUÇÃO DE VENDAS,,income,0
+account_template_haix_3_1_4_01_000002,3.1.4.01.000002,(-) ANULAÇÃO DE VALOR REF. VENDA SERVIÇOS,,income,0
+account_template_haix_3_1_4_02_000001,3.1.4.02.000001,(-) DESCONTO VENDA DE PRODUTOS,,income,0
+account_template_haix_3_1_4_02_000002,3.1.4.02.000002,(-) DESCONTO VENDA SERVIÇOS,,income,0
+account_template_haix_3_1_4_03_000001,3.1.4.03.000001,(-) ISS,,income,0
+account_template_haix_3_1_4_03_000002,3.1.4.03.000002,(-) COFINS,,income,0
+account_template_haix_3_1_4_03_000003,3.1.4.03.000003,(-) PIS,,income,0
+account_template_haix_3_1_4_03_000004,3.1.4.03.000004,(-) INSS RECEITA BRUTA,,income,0
+account_template_haix_3_1_4_03_000005,3.1.4.03.000005,(-) IPI,,income,0
+account_template_haix_3_1_4_03_000006,3.1.4.03.000006,(-) ICMS,,income,0
+account_template_haix_3_1_4_03_000007,3.1.4.03.000007,(-) ICMS DIFERENCIAL,,income,0
+account_template_haix_4_1_1_01_000001,4.1.1.01.000001,CUSTOS PESSOAL OPERAÇÃO - FOLHA,,expense_direct_cost,0
+account_template_haix_4_1_1_01_000002,4.1.1.01.000002,CUSTOS PESSOAL OPERAÇÃO - BENEFICIOS E OUTROS,,expense_direct_cost,0
+account_template_haix_4_1_2_01_000001,4.1.2.01.000001,SUBCONTRATAÇÃO MÃO DE OBRA,,expense_direct_cost,0
+account_template_haix_4_1_2_01_000002,4.1.2.01.000002,SERVIÇOS TERCEIROS,,expense_direct_cost,0
+account_template_haix_4_1_3_01_000001,4.1.3.01.000001,FERRAMENTAS,,expense_direct_cost,0
+account_template_haix_4_1_3_02_000001,4.1.3.02.000001,PEÇAS MANUTENÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_02_000002,4.1.3.02.000002,LOCAÇÃO EQUIP. MANUTENÇÂO,,expense_direct_cost,0
+account_template_haix_4_1_3_02_000003,4.1.3.02.000003,INSUMOS DE MANUTENÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_02_000004,4.1.3.02.000004,INSUMO PINTURA EQUIPAMENTOS,,expense_direct_cost,0
+account_template_haix_4_1_3_02_000005,4.1.3.02.000005,LUBRIFICANTES EQUIPAMENTOS,,expense_direct_cost,0
+account_template_haix_4_1_3_03_000001,4.1.3.03.000001,ALUGUEL VEÍCULOS OPERAÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_03_000002,4.1.3.03.000002,ESTACIONAMENTO E PEDÁGIOS OPERAÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_03_000003,4.1.3.03.000003,IPVA - DPVAT - LICENCIAMENTO OPERAÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_03_000004,4.1.3.03.000004,MANUTENÇÃO VEÍCULOS OPERAÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_03_000005,4.1.3.03.000005,MULTAS VEÍCULOS OPERAÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_03_000006,4.1.3.03.000006,COMBUSTÍVEL VEÍCULOS FROTA/OPERAÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_03_000007,4.1.3.03.000007,SEGURO DA FROTA,,expense_direct_cost,0
+account_template_haix_4_1_3_04_000001,4.1.3.04.000001,SOFTWARE OPERAÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_04_000002,4.1.3.04.000002,HARDWARE OPERAÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_04_000003,4.1.3.04.000003,SERVIÇOS DE TI OPERAÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_04_000004,4.1.3.04.000004,TELECOM OPERAÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_05_000001,4.1.3.05.000001,CUSTO HOSPEDAGEM OPERAÇÂO,,expense_direct_cost,0
+account_template_haix_4_1_3_05_000002,4.1.3.05.000002,PASSAGENS AÉREAS E RODOVIÁRIAS OPERAÇÂO,,expense_direct_cost,0
+account_template_haix_4_1_3_05_000003,4.1.3.05.000003,TAXI OU APP 99 OPERAÇÃO,,expense_direct_cost,0
+account_template_haix_4_1_3_06_000001,4.1.3.06.000001,LOCAÇÃO DE EMPILHADEIRA,,expense_direct_cost,0
+account_template_haix_4_1_3_06_000002,4.1.3.06.000002,COMBUSTÍVEL EMPILHADEIRA,,expense_direct_cost,0
+account_template_haix_4_1_3_06_000003,4.1.3.06.000003,INSUMOS LOGÍSTICA,,expense_direct_cost,0
+account_template_haix_4_1_3_06_000004,4.1.3.06.000004,MANUTENÇÃO CARGA E DESCARGA / LOGÍSTICA,,expense_direct_cost,0
+account_template_haix_4_1_3_07_000001,4.1.3.07.000001,COMBUSTÍVEL DE TERCEIRO (CARRETOS),,expense_direct_cost,0
+account_template_haix_4_1_3_07_000002,4.1.3.07.000002,SERV FRETES E CARRETOS TERCEIROS,,expense_direct_cost,0
+account_template_haix_4_1_3_07_000003,4.1.3.07.000003,SERV FRETES INTERESTADUAIS,,expense_direct_cost,0
+account_template_haix_4_1_3_08_000001,4.1.3.08.000001,ART E PROJETOS,,expense_direct_cost,0
+account_template_haix_4_1_3_09_000001,4.1.3.09.000001,UNIFORMES,,expense_direct_cost,0
+account_template_haix_4_1_3_09_000002,4.1.3.09.000002,MATERIAIS DE SEGURANÇA / EPIs,,expense_direct_cost,0
+account_template_haix_4_1_3_09_000003,4.1.3.09.000003,"HIGIENIZAÇÃO, LAVAGEM DE UNIFORMES E EPI´S",,expense_direct_cost,0
+account_template_haix_4_1_3_09_000004,4.1.3.09.000004,PROGRAMAS DE SIPAT,,expense_direct_cost,0
+account_template_haix_4_1_3_09_000005,4.1.3.09.000005,SEGURANÇA DO TRABALHO E CIPA,,expense_direct_cost,0
+account_template_haix_4_1_3_09_000006,4.1.3.09.000006,TREINAMENTO SEGURANÇA TRABALHO,,expense_direct_cost,0
+account_template_haix_4_1_3_10_000001,4.1.3.10.000001,SEGURO EQUIPAMENTOS,,expense_direct_cost,0
+account_template_haix_4_1_4_01_000001,4.1.4.01.000001,SUBLOCAÇÃO MULTIDIRECIONAL,,expense_direct_cost,0
+account_template_haix_4_1_4_01_000002,4.1.4.01.000002,SUBLOCAÇÃO ESCADA DE ACESSO,,expense_direct_cost,0
+account_template_haix_4_1_4_01_000003,4.1.4.01.000003,SUBLOCAÇÃO DE BALANCIM ELÉTRICO,,expense_direct_cost,0
+account_template_haix_4_1_4_01_000004,4.1.4.01.000004,SUBLOCAÇÃO DE ELEVAÇÃO DE CARGA,,expense_direct_cost,0
+account_template_haix_4_1_4_01_000005,4.1.4.01.000005,SUBLOCAÇÃO DE ANDAIME TUBULAR,,expense_direct_cost,0
+account_template_haix_4_1_4_01_000006,4.1.4.01.000006,SUBLOCAÇÃO DE PLATAFORMA AÉREA,,expense_direct_cost,0
+account_template_haix_4_1_4_01_000007,4.1.4.01.000007,SUBLOCAÇÃO DE EMPILHADEIRA,,expense_direct_cost,0
+account_template_haix_4_1_4_01_000008,4.1.4.01.000008,SUBLOCAÇÃO DE CONTAINER,,expense_direct_cost,0
+account_template_haix_4_1_4_02_000001,4.1.4.02.000001,INDENIZAÇÃO DE MUTIDIRECIONAL,,expense_direct_cost,0
+account_template_haix_4_1_4_02_000002,4.1.4.02.000002,INDENIZAÇÃO DE BALANCIM ELÉTRICO,,expense_direct_cost,0
+account_template_haix_4_1_5_01_000001,4.1.5.01.000001,DEPRECIAÇÃO - MULTIDIRECIONAL,,expense_depreciation,0
+account_template_haix_4_1_5_01_000002,4.1.5.01.000002,DEPRECIAÇÃO - ESCADA DE ACESSO,,expense_depreciation,0
+account_template_haix_4_1_5_01_000003,4.1.5.01.000003,DEPRECIAÇÃO - BALANCIM ELÉTRICO,,expense_depreciation,0
+account_template_haix_4_1_5_01_000004,4.1.5.01.000004,DEPRECIAÇÃO - ELEVAÇÃO DE CARGA,,expense_depreciation,0
+account_template_haix_4_1_5_01_000005,4.1.5.01.000005,DEPRECIAÇÃO - PLATAFORMA AÉREA,,expense_depreciation,0
+account_template_haix_4_1_5_01_000006,4.1.5.01.000006,DEPRECIAÇÃO - ANDAIME TUBULAR,,expense_depreciation,0
+account_template_haix_4_1_5_01_000007,4.1.5.01.000007,DEPRECIAÇÃO - GERADOR SOLAR,,expense_depreciation,0
+account_template_haix_4_1_5_01_000008,4.1.5.01.000008,DEPRECIAÇÃO,,expense_depreciation,0
+account_template_haix_4_1_6_01_000001,4.1.6.01.000001,(-) PIS/PASEP,,expense_direct_cost,0
+account_template_haix_4_1_6_01_000002,4.1.6.01.000002,(-) COFINS,,expense_direct_cost,0
+account_template_haix_4_2_1_01_000001,4.2.1.01.000001,SALÁRIOS,,expense,0
+account_template_haix_4_2_1_01_000002,4.2.1.01.000002,HORAS EXTRAS,,expense,0
+account_template_haix_4_2_1_01_000003,4.2.1.01.000003,ADICIONAL NOTURNO,,expense,0
+account_template_haix_4_2_1_01_000004,4.2.1.01.000004,AUXILIO DOENÇA,,expense,0
+account_template_haix_4_2_1_01_000005,4.2.1.01.000005,RESCISÃO CONTRATUAL,,expense,0
+account_template_haix_4_2_1_01_000006,4.2.1.01.000006,GRATIFICAÇÕES E BONIFICAÇÃO,,expense,0
+account_template_haix_4_2_1_01_000007,4.2.1.01.000007,PERICULOSIDADE,,expense,0
+account_template_haix_4_2_1_01_000008,4.2.1.01.000008,INSALUBRIDADE,,expense,0
+account_template_haix_4_2_1_01_000009,4.2.1.01.000009,ESTAGIÁRIOS,,expense,0
+account_template_haix_4_2_1_01_000010,4.2.1.01.000010,JOVEM APRENDIZ,,expense,0
+account_template_haix_4_2_1_01_000011,4.2.1.01.000011,BANCO DE HORAS,,expense,0
+account_template_haix_4_2_1_01_000012,4.2.1.01.000012,AJUDA DE CUSTO,,expense,0
+account_template_haix_4_2_1_01_000013,4.2.1.01.000013,AUXILIO CRECHE,,expense,0
+account_template_haix_4_2_1_01_000014,4.2.1.01.000014,COMISSÕES PAGAS,,expense,0
+account_template_haix_4_2_1_01_000015,4.2.1.01.000015,PRÓ-LABORE,,expense,0
+account_template_haix_4_2_1_01_000016,4.2.1.01.000016,SALÁRIO MATERNIDADE,,expense,0
+account_template_haix_4_2_1_01_000017,4.2.1.01.000017,OUTROS FOLHA DE PAGAMENTO,,expense,0
+account_template_haix_4_2_1_02_000001,4.2.1.02.000001,PROVISÃO - 13 SALÁRIO,,expense,0
+account_template_haix_4_2_1_02_000002,4.2.1.02.000002,PROVISÃO - FÉRIAS,,expense,0
+account_template_haix_4_2_1_02_000003,4.2.1.02.000003,PROVISÃO - 1/3 FÉRIAS,,expense,0
+account_template_haix_4_2_1_02_000004,4.2.1.02.000004,PROVISÃO INSS - 13º SALÁRIO,,expense,0
+account_template_haix_4_2_1_02_000005,4.2.1.02.000005,PROVISÃO INSS - FÉRIAS,,expense,0
+account_template_haix_4_2_1_02_000006,4.2.1.02.000006,PROVISÃO FGTS - 13º SALÁRIO,,expense,0
+account_template_haix_4_2_1_02_000007,4.2.1.02.000007,PROVISÃO FGTS - FÉRIAS,,expense,0
+account_template_haix_4_2_1_03_000001,4.2.1.03.000001,INSS S/ SALÁRIOS,,expense,0
+account_template_haix_4_2_1_03_000002,4.2.1.03.000002,INSS S/ PRÓ LABORE,,expense,0
+account_template_haix_4_2_1_03_000003,4.2.1.03.000003,INSS PATRONAL E TERCEIROS,,expense,0
+account_template_haix_4_2_1_03_000004,4.2.1.03.000004,INSS - 13º SALÁRIO,,expense,0
+account_template_haix_4_2_1_03_000005,4.2.1.03.000005,INSS - FÉRIAS,,expense,0
+account_template_haix_4_2_1_03_000006,4.2.1.03.000006,FGTS - 13º SALÁRIO,,expense,0
+account_template_haix_4_2_1_03_000007,4.2.1.03.000007,FGTS - FÉRIAS,,expense,0
+account_template_haix_4_2_1_03_000008,4.2.1.03.000008,IRRF S/ SALÁRIO,,expense,0
+account_template_haix_4_2_1_03_000009,4.2.1.03.000009,IRRF S/ PRÓ-LABORE,,expense,0
+account_template_haix_4_2_1_03_000010,4.2.1.03.000010,IRRF S/ 13º SALÁRIO,,expense,0
+account_template_haix_4_2_1_03_000011,4.2.1.03.000011,IRRF S/ FÉRIAS,,expense,0
+account_template_haix_4_2_1_04_000001,4.2.1.04.000001,VALE REFEIÇÃO,,expense,0
+account_template_haix_4_2_1_04_000002,4.2.1.04.000002,DESCONTO VALE REFEIÇÂO,,expense,0
+account_template_haix_4_2_1_04_000003,4.2.1.04.000003,VALE TRANSPORTE,,expense,0
+account_template_haix_4_2_1_04_000004,4.2.1.04.000004,DESCONTO VALE TRANSPORTE,,expense,0
+account_template_haix_4_2_1_04_000005,4.2.1.04.000005,ASSISTÊNCIA MÉDICA,,expense,0
+account_template_haix_4_2_1_04_000006,4.2.1.04.000006,DESCONTO ASSISTÊNCIA MÉDICA,,expense,0
+account_template_haix_4_2_1_04_000007,4.2.1.04.000007,CO-PARTICIPAÇÃO ASSISTÊNCIA MÉDICA,,expense,0
+account_template_haix_4_2_1_04_000008,4.2.1.04.000008,ASSISTÊNCIA ODONTOLÓGICA,,expense,0
+account_template_haix_4_2_1_04_000009,4.2.1.04.000009,DESCONTO ASSISTÊNCIA ODONTOLÓGICA,,expense,0
+account_template_haix_4_2_1_04_000010,4.2.1.04.000010,CONVÊNIO FARMÁRCIA,,expense,0
+account_template_haix_4_2_1_04_000011,4.2.1.04.000011,DESCONTO CONVÊNIO FARMÁRCIA,,expense,0
+account_template_haix_4_2_1_04_000012,4.2.1.04.000012,VALE REFEIÇÃO (OBRA),,expense,0
+account_template_haix_4_2_1_04_000013,4.2.1.04.000013,AUXILIO HOME OFFICE,,expense,0
+account_template_haix_4_2_1_04_000014,4.2.1.04.000014,AUXILIO MOTORISTA,,expense,0
+account_template_haix_4_2_1_04_000015,4.2.1.04.000015,AUXILIO MOBILIDADE,,expense,0
+account_template_haix_4_2_1_04_000016,4.2.1.04.000016,CONTRIBUIÇÃO ASSISTENCIAL,,expense,0
+account_template_haix_4_2_1_04_000017,4.2.1.04.000017,CURSOS E FACULDADES,,expense,0
+account_template_haix_4_2_1_04_000018,4.2.1.04.000018,GYMPASS,,expense,0
+account_template_haix_4_2_1_04_000019,4.2.1.04.000019,SEGURO DE VIDA FUNCIONÁRIOS,,expense,0
+account_template_haix_4_2_1_05_000001,4.2.1.05.000001,ADVOGADO TRABALHISTA,,expense,0
+account_template_haix_4_2_1_05_000002,4.2.1.05.000002,CUSTOS JURÍDICOS TRABALHISTAS,,expense,0
+account_template_haix_4_2_1_05_000003,4.2.1.05.000003,PROCESSOS TRABALHISTAS,,expense,0
+account_template_haix_4_2_1_06_000001,4.2.1.06.000001,TEMPORÁRIOS,,expense,0
+account_template_haix_4_2_1_06_000002,4.2.1.06.000002,CONTRIBUIÇÃO SINDICAL PATRONAL,,expense,0
+account_template_haix_4_2_2_01_000001,4.2.2.01.000001,DESPESAS PESSOAL COMERCIAL,,expense,0
+account_template_haix_4_2_2_01_000002,4.2.2.01.000002,DESPESAS PESSOAL MARKETING,,expense,0
+account_template_haix_4_2_2_02_000001,4.2.2.02.000001,COMISSÕES VENDAS COMERCIAL,,expense,0
+account_template_haix_4_2_2_02_000002,4.2.2.02.000002,SERVIÇOS TERCEIROS COMERCIAL,,expense,0
+account_template_haix_4_2_2_02_000003,4.2.2.02.000003,SERVIÇOS TERCEIROS MARKETING,,expense,0
+account_template_haix_4_2_2_03_000001,4.2.2.03.000001,PASSAGENS COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_03_000002,4.2.2.03.000002,HOSPEDAGEM COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_03_000003,4.2.2.03.000003,REFEIÇÕES COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_03_000004,4.2.2.03.000004,TAXI 99 COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_04_000001,4.2.2.04.000001,ALUGUEL DE VEÍCULOS COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_04_000002,4.2.2.04.000002,ESTACIONAMENTO E PEDÁGIOS CCOMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_04_000003,4.2.2.04.000003,IPVA - DPVAT - LICENCIAMENTO COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_04_000004,4.2.2.04.000004,MANUTENÇÃO DE VEÍCULOS COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_04_000005,4.2.2.04.000005,ESTACIONAMENTO E PEDÁGIOS COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_04_000006,4.2.2.04.000006,COMBUSTÍVEL COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_05_000001,4.2.2.05.000001,CONFRATERNIZAÇÃO COMERCIAL,,expense,0
+account_template_haix_4_2_2_06_000001,4.2.2.06.000001,AGÊNCIA E FORNECEDORES,,expense,0
+account_template_haix_4_2_2_06_000002,4.2.2.06.000002,MATERIAL GRÁFICO,,expense,0
+account_template_haix_4_2_2_06_000003,4.2.2.06.000003,BRINDES MARKETING,,expense,0
+account_template_haix_4_2_2_06_000004,4.2.2.06.000004,EVENTOS MARKETING,,expense,0
+account_template_haix_4_2_2_06_000005,4.2.2.06.000005,SITE E DOMÍNIOS,,expense,0
+account_template_haix_4_2_2_06_000006,4.2.2.06.000006,FEIRAS DE NEGÓCIO,,expense,0
+account_template_haix_4_2_2_06_000007,4.2.2.06.000007,MÍDIAS SOCIAIS,,expense,0
+account_template_haix_4_2_2_06_000008,4.2.2.06.000008,"PUBLICIDADE ONLINE (GOOGLE, META)",,expense,0
+account_template_haix_4_2_2_06_000009,4.2.2.06.000009,AÇÕES DE ENDOMARKETING,,expense,0
+account_template_haix_4_2_2_07_000001,4.2.2.07.000001,SOFTWARE COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_07_000002,4.2.2.07.000002,HARDWARE COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_07_000003,4.2.2.07.000003,SERVIÇOS DE TI COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_2_07_000004,4.2.2.07.000004,TELECOM COMERCIAL/MARKETING,,expense,0
+account_template_haix_4_2_3_01_000001,4.2.3.01.000001,DESPESAS PESSOAL ADMINISTRATIVO,,expense,0
+account_template_haix_4_2_3_02_000001,4.2.3.02.000001,"ALUGUEL, IPTU E IRPJ SOBRE O ALUGUEL",,expense,0
+account_template_haix_4_2_3_02_000002,4.2.3.02.000002,ENERGIA ELÉTRICA,,expense,0
+account_template_haix_4_2_3_02_000003,4.2.3.02.000003,ÁGUA E ESGOTO,,expense,0
+account_template_haix_4_2_3_02_000004,4.2.3.02.000004,SEGURO IMÓVEIS,,expense,0
+account_template_haix_4_2_3_02_000005,4.2.3.02.000005,SERVIÇOS DE LIMPEZA / DIARISTA,,expense,0
+account_template_haix_4_2_3_02_000006,4.2.3.02.000006,PORTARIA / SEGURANÇA,,expense,0
+account_template_haix_4_2_3_02_000007,4.2.3.02.000007,MANUTENÇÃO PREDIAL,,expense,0
+account_template_haix_4_2_3_02_000008,4.2.3.02.000008,OBRAS E REFORMAS,,expense,0
+account_template_haix_4_2_3_03_000001,4.2.3.03.000001,LOCAÇÃO DE SOFTWARE,,expense,0
+account_template_haix_4_2_3_03_000002,4.2.3.03.000002,SERVIÇOS DE TI,,expense,0
+account_template_haix_4_2_3_03_000003,4.2.3.03.000003,SUPRIMENTOS INFORMÁTICA,,expense,0
+account_template_haix_4_2_3_03_000004,4.2.3.03.000004,LOCAÇÃO DE HARDWARE,,expense,0
+account_template_haix_4_2_3_04_000001,4.2.3.04.000001,TELEFONIA FIXA,,expense,0
+account_template_haix_4_2_3_04_000002,4.2.3.04.000002,TELEFONIA MÓVEL,,expense,0
+account_template_haix_4_2_3_04_000003,4.2.3.04.000003,INTERNET,,expense,0
+account_template_haix_4_2_3_05_000001,4.2.3.05.000001,HONORÁRIOS ADVOCATÍCIOS,,expense,0
+account_template_haix_4_2_3_05_000002,4.2.3.05.000002,ASSESSORIA CONTÁBIL,,expense,0
+account_template_haix_4_2_3_05_000003,4.2.3.05.000003,CONSULTORIAS CORPORATIVO,,expense,0
+account_template_haix_4_2_3_06_000001,4.2.3.06.000001,MATERIAL DE ESCRITÓRIO E SUPRIMENTOS,,expense,0
+account_template_haix_4_2_3_06_000002,4.2.3.06.000002,MATERIAL DE HIGIENE E LIMPEZA,,expense,0
+account_template_haix_4_2_3_06_000003,4.2.3.06.000003,TAXA DE FISCALIZAÇÃO ESTABELECIMENTO,,expense,0
+account_template_haix_4_2_3_06_000004,4.2.3.06.000004,CONSULTAS CADASTRAIS,,expense,0
+account_template_haix_4_2_3_06_000005,4.2.3.06.000005,ASSOCIAÇÕES COMERCIAIS,,expense,0
+account_template_haix_4_2_3_06_000006,4.2.3.06.000006,CONFRATERNIZAÇÃO,,expense,0
+account_template_haix_4_2_3_06_000007,4.2.3.06.000007,"CORREIO, MALOTES E DESPACHOS",,expense,0
+account_template_haix_4_2_3_06_000008,4.2.3.06.000008,REGISTRO DE MARCAS E PATENTES,,expense,0
+account_template_haix_4_2_3_06_000009,4.2.3.06.000009,BENS PEQUENO VALOR,,expense,0
+account_template_haix_4_2_3_06_000010,4.2.3.06.000010,CUSTAS JUDICIAIS E COM CARTÓRIO,,expense,0
+account_template_haix_4_2_3_06_000011,4.2.3.06.000011,OUTRAS DESPESAS GERAIS,,expense,0
+account_template_haix_4_2_3_06_000012,4.2.3.06.000012,DESPESA COM DOAÇÃO,,expense,0
+account_template_haix_4_2_3_06_000099,4.2.3.06.000099,DESPESAS INDEDUTÍVEIS,,expense,0
+account_template_haix_4_2_3_07_000001,4.2.3.07.000001,TÁXI E PEQUENAS ENTREGAS CORPORATIVO,,expense,0
+account_template_haix_4_2_3_07_000002,4.2.3.07.000002,PASSAGENS AÉREAS / RODOVIÁRIAS CORPORATIVO,,expense,0
+account_template_haix_4_2_3_07_000003,4.2.3.07.000003,HOSPEDAGEM CORPORATIVO,,expense,0
+account_template_haix_4_2_3_07_000004,4.2.3.07.000004,TAXI OU APP 99 CORPORATIVO,,expense,0
+account_template_haix_4_2_3_08_000001,4.2.3.08.000001,ALUGUEL DE VEÍCULOS CORPORATIVO,,expense,0
+account_template_haix_4_2_3_08_000002,4.2.3.08.000002,ESTACIONAMENTO E PEDÁGIOS CORPORATIVO,,expense,0
+account_template_haix_4_2_3_08_000003,4.2.3.08.000003,IPVA - DPVAT - LICENCIAMENTO CORPORATIVO,,expense,0
+account_template_haix_4_2_3_08_000004,4.2.3.08.000004,MANUTENÇÃO DE VEÍCULOS CORPORATIVO,,expense,0
+account_template_haix_4_2_3_08_000005,4.2.3.08.000005,MULTAS DE TRÂNSITO CORPORATIVO,,expense,0
+account_template_haix_4_2_3_08_000006,4.2.3.08.000006,COMBUSTÍVEL - CORPORATIVO,,expense,0
+account_template_haix_4_2_3_09_000001,4.2.3.09.000001,SAÚDE OCUPACIONAL,,expense,0
+account_template_haix_4_2_3_09_000002,4.2.3.09.000002,TREINAMENTO E CURSOS,,expense,0
+account_template_haix_4_2_3_09_000003,4.2.3.09.000003,EVENTOS INTERNOS RH,,expense,0
+account_template_haix_4_2_3_09_000004,4.2.3.09.000004,DESPESAS RECRUTAMENTO E SELEÇÃO,,expense,0
+account_template_haix_4_2_3_09_000005,4.2.3.09.000005,ASSESSORIA EM RH,,expense,0
+account_template_haix_4_2_3_10_000001,4.2.3.10.000001,(-) PIS/PASEP,,expense,0
+account_template_haix_4_2_3_10_000002,4.2.3.10.000002,(-) COFINS,,expense,0
+account_template_haix_4_2_3_11_000001,4.2.3.11.000001,DESPESA DE EQUIVALÊNCIA PATRIMONIAL,,expense,0
+account_template_haix_5_1_1_01_000001,5.1.1.01.000001,JUROS/MULTAS CLIENTES,,income_other,0
+account_template_haix_5_1_1_01_000002,5.1.1.01.000002,DESCONTOS FINANCEIROS OBTIDOS,,income_other,0
+account_template_haix_5_1_1_01_000003,5.1.1.01.000003,JUROS APLICAÇÕES FINANCEIRAS,,income_other,0
+account_template_haix_5_1_2_01_000001,5.1.2.01.000001,VARIAÇÃO CAMBIAL ATIVA,,income_other,0
+account_template_haix_5_1_2_01_000002,5.1.2.01.000002,VARIAÇÃO MONETÁRIA ATIVA,,income_other,0
+account_template_haix_5_2_1_01_000001,5.2.1.01.000001,JUROS EMPRÉSTIMOS,,expense,0
+account_template_haix_5_2_1_01_000002,5.2.1.01.000002,TARIFAS EMPRÉSTIMOS,,expense,0
+account_template_haix_5_2_1_01_000003,5.2.1.01.000003,IOF EMPRÉSTIMOS,,expense,0
+account_template_haix_5_2_1_02_000001,5.2.1.02.000001,JUROS E MULTAS FORNECEDORES,,expense,0
+account_template_haix_5_2_1_03_000001,5.2.1.03.000001,JUROS IMPOSTOS EM ATRASO,,expense,0
+account_template_haix_5_2_1_03_000002,5.2.1.03.000002,MULTAS IMPOSTOS EM ATRASO,,expense,0
+account_template_haix_5_2_1_04_000001,5.2.1.04.000001,DESCONTOS FINANCEIROS CONCEDIDOS,,expense,0
+account_template_haix_5_2_1_05_000001,5.2.1.05.000001,SEGURO PRESTAMISTA,,expense,0
+account_template_haix_5_2_2_01_000001,5.2.2.01.000001,VARIAÇÃO CAMBIAL PASSIVA,,expense,0
+account_template_haix_5_2_2_01_000002,5.2.2.01.000002,VARIAÇÃO MONETÁRIA PASSIVA,,expense,0
+account_template_haix_5_2_3_01_000001,5.2.3.01.000001,TARIFA MANUTENÇÃO CONTA,,expense,0
+account_template_haix_5_2_3_01_000002,5.2.3.01.000002,"TARIFAS TED, DOC, PIX",,expense,0
+account_template_haix_5_2_3_01_000003,5.2.3.01.000003,OUTRAS TARIFAS BANCÁRIAS,,expense,0
+account_template_haix_5_2_3_02_000001,5.2.3.02.000001,TARIFAS BOLETOS,,expense,0
+account_template_haix_5_2_3_02_000002,5.2.3.02.000002,TARIFAS RECEBIMENTO CARTÃO DÉBITO,,expense,0
+account_template_haix_5_2_3_02_000003,5.2.3.02.000003,TARIFAS RECEBIMENTO CARTÃO CRÉDITO,,expense,0
+account_template_haix_6_1_1_01_000001,6.1.1.01.000001,VENDA ATIVO IMOBILIZADO,,income_other,0
+account_template_haix_6_1_1_01_000002,6.1.1.01.000002,VENDA ANCORAGENS E LINHAS VIDA,,income_other,0
+account_template_haix_6_1_1_01_000003,6.1.1.01.000003,VENDA ANDAIME TUBULAR,,income_other,0
+account_template_haix_6_1_1_01_000004,6.1.1.01.000004,VENDA BALANCIM ELÉTRICO,,income_other,0
+account_template_haix_6_1_1_01_000005,6.1.1.01.000005,VENDA BALANCIM MANIVELA,,income_other,0
+account_template_haix_6_1_1_01_000006,6.1.1.01.000006,VENDA ELEVAÇÃO CARGA,,income_other,0
+account_template_haix_6_1_1_01_000007,6.1.1.01.000007,VENDA FACHADEIRO,,income_other,0
+account_template_haix_6_1_1_01_000008,6.1.1.01.000008,VENDA GERADOR SOLAR,,income_other,0
+account_template_haix_6_1_1_01_000009,6.1.1.01.000009,VENDA MULTIDIRECIONAL,,income_other,0
+account_template_haix_6_1_1_01_000010,6.1.1.01.000010,VENDA PLATAFORMA AÉREA,,income_other,0
+account_template_haix_6_1_1_01_000011,6.1.1.01.000011,VENDA OUTROS ATIVOS,,income_other,0
+account_template_haix_6_1_1_02_000001,6.1.1.02.000001,BAIXA ATIVO IMOBILIZADO,,expense,0
+account_template_haix_6_1_1_02_000002,6.1.1.02.000002,BAIXA ANCORAGENS E LINHAS VIDA,,expense,0
+account_template_haix_6_1_1_02_000003,6.1.1.02.000003,BAIXA ANDAIME TUBULAR,,expense,0
+account_template_haix_6_1_1_02_000004,6.1.1.02.000004,BAIXA BALANCIM ELÉTRICO,,expense,0
+account_template_haix_6_1_1_02_000005,6.1.1.02.000005,BAIXA BALANCIM MANIVELA,,expense,0
+account_template_haix_6_1_1_02_000006,6.1.1.02.000006,BAIXA ELEVAÇÃO CARGA,,expense,0
+account_template_haix_6_1_1_02_000007,6.1.1.02.000007,BAIXA FACHADEIRO,,expense,0
+account_template_haix_6_1_1_02_000008,6.1.1.02.000008,BAIXA GERADOR SOLAR,,expense,0
+account_template_haix_6_1_1_02_000009,6.1.1.02.000009,BAIXA MULTIDIRECIONAL,,expense,0
+account_template_haix_6_1_1_02_000010,6.1.1.02.000010,BAIXA PLATAFORMA AÉREA,,expense,0
+account_template_haix_6_1_1_02_000011,6.1.1.02.000011,BAIXA OUTROS ATIVOS,,expense,0
+account_template_haix_6_1_2_01_000001,6.1.2.01.000001,RECEITA DE BONIFICAÇÃO,,income_other,0
+account_template_haix_7_1_1_01_000001,7.1.1.01.000001,PROVISAO IRPJ,,expense,0
+account_template_haix_7_1_1_01_000002,7.1.1.01.000002,PROVISAO CSLL,,expense,0
+account_template_haix_7_1_1_01_000003,7.1.1.01.000003,IMPOSTO DE RENDA,,expense,0
+account_template_haix_7_1_1_01_000004,7.1.1.01.000004,CONTRIBUIÇÃO SOCIAL,,expense,0
+account_template_haix_8_1_1_01_000001,8.1.1.01.000001,RESULTADO DO EXERCÍCIO,,equity,0
+account_template_haix_8_1_1_02_000001,8.1.1.02.000001,DISTRIBUIÇÃO DE LUCROS,,equity,0

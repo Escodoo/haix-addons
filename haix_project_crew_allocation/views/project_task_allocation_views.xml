@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Escodoo
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="project_task_allocation_view_form" model="ir.ui.view">
+        <field
+            name="name"
+        >project.task.allocation.form - haix_project_crew_allocation</field>
+        <field name="model">project.task.allocation</field>
+        <field
+            name="inherit_id"
+            ref="project_crew_allocation.project_task_allocation_view_form"
+        />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='employee_id']" position="after">
+                <field name="job_id" invisible="not job_id" />
+            </xpath>
+            <xpath expr="//field[@name='task_id']" position="after">
+                <field
+                    name="attribute_ids"
+                    widget="many2many_tags"
+                    options="{'color_field': 'color', 'no_create': True}"
+                />
+            </xpath>
+            <xpath expr="//field[@name='note']" position="after">
+                <notebook>
+                    <page string="Costs" name="costs">
+                        <field name="currency_id" invisible="1" />
+                        <field name="cost_ids">
+                            <list editable="bottom">
+                                <field name="cost_type_id" readonly="state == 'sent'" />
+                                <field name="partner_id" readonly="state == 'sent'" />
+                                <field
+                                    name="reimbursement"
+                                    readonly="state == 'sent'"
+                                />
+                                <field name="name" readonly="state == 'sent'" />
+                                <field name="currency_id" column_invisible="True" />
+                                <field
+                                    name="amount"
+                                    sum="Total"
+                                    readonly="state == 'sent'"
+                                />
+                                <field
+                                    name="state"
+                                    widget="badge"
+                                    decoration-warning="state == 'draft'"
+                                    decoration-success="state == 'sent'"
+                                />
+                            </list>
+                        </field>
+                        <separator
+                            string="Other Costs of the Day"
+                            invisible="not day_cost_ids"
+                        />
+                        <field
+                            name="day_cost_ids"
+                            readonly="1"
+                            invisible="not day_cost_ids"
+                        >
+                            <list>
+                                <field name="shift_id" />
+                                <field name="task_id" />
+                                <field name="cost_type_id" />
+                                <field name="partner_id" />
+                                <field name="name" />
+                                <field name="currency_id" column_invisible="True" />
+                                <field name="amount" sum="Total" />
+                            </list>
+                        </field>
+                    </page>
+                </notebook>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="project_task_allocation_view_list" model="ir.ui.view">
+        <field
+            name="name"
+        >project.task.allocation.list - haix_project_crew_allocation</field>
+        <field name="model">project.task.allocation</field>
+        <field
+            name="inherit_id"
+            ref="project_crew_allocation.project_task_allocation_view_list"
+        />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='employee_id']" position="after">
+                <field name="job_id" optional="show" />
+            </xpath>
+            <xpath expr="//field[@name='team_id']" position="after">
+                <field
+                    name="attribute_ids"
+                    widget="many2many_tags"
+                    options="{'color_field': 'color'}"
+                    optional="show"
+                />
+                <field name="currency_id" column_invisible="True" />
+                <field name="cost_amount" sum="Total" optional="show" />
+            </xpath>
+        </field>
+    </record>
+
+    <record id="project_task_allocation_view_search" model="ir.ui.view">
+        <field
+            name="name"
+        >project.task.allocation.search - haix_project_crew_allocation</field>
+        <field name="model">project.task.allocation</field>
+        <field
+            name="inherit_id"
+            ref="project_crew_allocation.project_task_allocation_view_search"
+        />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='partner_id']" position="after">
+                <field name="attribute_ids" />
+                <field name="job_id" />
+            </xpath>
+            <filter name="group_project" position="after">
+                <filter
+                    name="group_task"
+                    string="Task"
+                    context="{'group_by': 'task_id'}"
+                />
+                <filter
+                    name="group_job"
+                    string="Job Position"
+                    context="{'group_by': 'job_id'}"
+                />
+            </filter>
+        </field>
+    </record>
+</odoo>

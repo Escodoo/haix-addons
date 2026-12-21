@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Escodoo
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo noupdate="1">
+    <record id="attribute_transfer" model="project.allocation.attribute">
+        <field name="name">Transfer Allowance</field>
+        <field name="color">4</field>
+    </record>
+    <record id="attribute_hazard" model="project.allocation.attribute">
+        <field name="name">Hazard Pay</field>
+        <field name="color">1</field>
+    </record>
+    <record id="attribute_unhealthy" model="project.allocation.attribute">
+        <field name="name">Unhealthy Work Pay</field>
+        <field name="color">2</field>
+    </record>
+    <record id="attribute_night" model="project.allocation.attribute">
+        <field name="name">Night Shift Allowance</field>
+        <field name="color">8</field>
+    </record>
+</odoo>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Escodoo
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo noupdate="1">
+    <record id="cost_type_lodging" model="project.allocation.cost.type">
+        <field name="name">Lodging</field>
+        <field name="sequence">10</field>
+        <field name="rule">day</field>
+        <field name="partner_required" eval="True" />
+    </record>
+    <record id="cost_type_breakfast" model="project.allocation.cost.type">
+        <field name="name">Breakfast</field>
+        <field name="sequence">20</field>
+        <field name="rule">shift</field>
+    </record>
+    <record id="cost_type_lunch" model="project.allocation.cost.type">
+        <field name="name">Lunch</field>
+        <field name="sequence">30</field>
+        <field name="rule">shift</field>
+    </record>
+    <record id="cost_type_dinner" model="project.allocation.cost.type">
+        <field name="name">Dinner</field>
+        <field name="sequence">40</field>
+        <field name="rule">shift</field>
+    </record>
+    <record id="cost_type_transport" model="project.allocation.cost.type">
+        <field name="name">Transport</field>
+        <field name="sequence">50</field>
+        <field name="rule">single</field>
+        <field name="partner_required" eval="True" />
+    </record>
+</odoo>
